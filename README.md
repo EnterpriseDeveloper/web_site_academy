@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bildungsakademie Kiel (Next.js)
 
-## Getting Started
+Pixel-faithful migration of [bildungsakademie-kiel.de](https://www.bildungsakademie-kiel.de/) from Webflow into Next.js.
 
-First, run the development server:
+## Run
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Production:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## What’s included
 
-## Learn More
+- All 13 Webflow pages (routes match the live site)
+- Local copies of CSS, images, fonts, PDFs, and Webflow/GSAP scripts under `public/assets`
+- Page HTML/text/styles extracted into `content/pages.json` and `content/site.json`
 
-To learn more about Next.js, take a look at the following resources:
+## Re-import from Webflow
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Refresh HTML into `/tmp/bak-scrape/*.html` (and `site.css`)
+2. Run:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+python3 scripts/import-webflow.py
+```
 
-## Deploy on Vercel
+## Note on forms
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Contact forms still use the original Webflow/Turnstile markup. Submissions need a new backend (or Webflow form endpoint wiring) before they work on a non-Webflow host.

@@ -1,0 +1,43 @@
+{
+  "css": "/assets/bildungsakademie-kiel-komplett-neu.webflow.shared.0ef3a61ea.css",
+  "wfSite": "6a86fdbbc0531eb12c057e04",
+  "description": "Deutsch lernen, sich weiterbilden, neue Perspektiven finden: Die Bildungsakademie Kiel begleitet dich persönlich — an drei Standorten in Kiel und Hamburg.",
+  "icons": [
+    {
+      "rel": "icon",
+      "url": "/assets/6aa016676e2bacc37e3de07b_Logo%20BAK%20geschnitten%20.png",
+      "sizes": "32x32",
+      "media": "(prefers-color-scheme: light)"
+    },
+    {
+      "rel": "icon",
+      "url": "/assets/6aa016676e2bacc37e3de07b_Logo%20BAK%20geschnitten%20.png",
+      "sizes": "32x32",
+      "media": "(prefers-color-scheme: dark)"
+    },
+    {
+      "rel": "icon",
+      "url": "/assets/6aa0166760796ba23be19b33_Logo%20BAK%20geschnitten%20.png",
+      "sizes": "48x48",
+      "media": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "url": "/assets/6aa01667fe1de4e6c8666e65_Logo%20BAK%20geschnitten%20.png",
+      "sizes": "180x180",
+      "media": ""
+    },
+    {
+      "rel": "icon",
+      "url": "/assets/6aa016672f6c8b5023a4e4a2_Logo%20BAK%20geschnitten%20.png",
+      "sizes": "192x192",
+      "media": ""
+    },
+    {
+      "rel": "icon",
+      "url": "/assets/6aa016674fdc523b514ddea2_Logo%20BAK%20geschnitten%20.png",
+      "sizes": "512x512",
+      "media": ""
+    }
+  ]
+}
