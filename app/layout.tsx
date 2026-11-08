@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
-import { site } from "@/lib/webflow";
+import { Footer } from "@/components/Footer";
+import { Header } from "@/components/Header";
+import { SiteEffects } from "@/components/SiteEffects";
+import { site } from "@/lib/site";
+import "@/styles/site-effects.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -9,35 +13,31 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description: site.description,
-  icons: site.icons.map((icon) => ({
-    rel: icon.rel,
-    url: icon.url,
-    sizes: icon.sizes || undefined,
-    media: icon.media || undefined,
-    type: "image/png",
-  })),
+  icons: [
+    {
+      rel: "icon",
+      url: "/assets/6aa016676e2bacc37e3de07b_Logo%20BAK%20geschnitten%20.png",
+      sizes: "32x32",
+    },
+    {
+      rel: "apple-touch-icon",
+      url: "/assets/6aa01667fe1de4e6c8666e65_Logo%20BAK%20geschnitten%20.png",
+      sizes: "180x180",
+    },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="de" data-wf-site={site.wfSite} suppressHydrationWarning>
+    <html lang="de">
       <head>
         <link rel="stylesheet" href={site.css} />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);`,
-          }}
-        />
-        <script
-          id="Cookiebot"
-          src="https://consent.cookiebot.com/uc.js"
-          data-cbid="ce12d357-3c57-4db6-8777-248a7b239f38"
-          type="text/javascript"
-          async
-        />
       </head>
       <body className="body" suppressHydrationWarning>
-        {children}
+        <Header />
+        <main id="inhalt">{children}</main>
+        <Footer />
+        <SiteEffects />
       </body>
     </html>
   );

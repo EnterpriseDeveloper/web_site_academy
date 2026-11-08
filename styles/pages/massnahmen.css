@@ -1,0 +1,103 @@
+html.w-mod-js:not(.w-mod-ix3) :is([data-wf-target*='["6a870412b4563c73191fff6f","16e3109e-fa9a-ca8d-67f2-2588b3bc597c"]'], [data-wf-target*='["6a870412b4563c73191fff6f","efd23567-f625-b30c-7b19-ef335078b98a"]'], [data-wf-target*='["6a870412b4563c73191fff6f","6a41d35e-850f-534c-e898-9a338ef0100e"]'], [data-wf-target*='["6a870412b4563c73191fff6f","c64ce446-8aaf-5424-05ec-c8a4fc95a61b"]'], [data-wf-target*='["6a870412b4563c73191fff6f","ff29e610-5883-4547-3474-28b316e9601d"]'], [data-wf-target*='["6a870412b4563c73191fff6f","dbd134a4-ee60-fd89-43c0-672ec1db73d8"]']) {visibility: hidden !important;}
+
+
+@keyframes bakNavDropdownIn{
+from{opacity:0;transform:translateY(-6px);}
+to{opacity:1;transform:translateY(0);}
+}
+.dropdown-list{animation:bakNavDropdownIn 0.2s ease;}
+.nav-wrap.is-open .nav-mobile{opacity:1;visibility:visible;transform:translateY(0);}
+.nav-wrap.is-open .nav-burger{background-color:#EAF3FA;border-color:#5BB8E8;}
+.nav-wrap.is-open .nav-burger-line:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-wrap.is-open .nav-burger-line:nth-child(2){opacity:0;}
+.nav-wrap.is-open .nav-burger-line:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.nav-burger:focus-visible,.nav-mobile-link:focus-visible,.nav-mobile-cta:focus-visible{outline:3px solid #5BB8E8;outline-offset:2px;}
+@media (min-width:992px){.nav-mobile{display:none !important;}}
+@media (prefers-reduced-motion: reduce){
+.dropdown-list{animation:none;}
+.nav-mobile,.nav-burger-line{transition:none;}
+}
+
+
+
+@keyframes massnFloatA{0%,100%{transform:translate3d(0,0,0);}50%{transform:translate3d(-42px,46px,0);}}
+@keyframes massnFloatB{0%,100%{transform:translate3d(0,0,0);}50%{transform:translate3d(46px,-42px,0);}}
+@keyframes massnPulse{0%,100%{transform:scale(1);box-shadow:0 18px 40px -12px rgba(13,42,74,0.28);}50%{transform:scale(1.06);box-shadow:0 22px 48px -10px rgba(91,184,232,0.4);}}
+.massn-hero::before{animation:massnFloatA 8s ease-in-out infinite;}
+.massn-hero::after{animation:massnFloatB 9.5s ease-in-out infinite;}
+/* Hero: Text linksbuendig + weicher Uebergang links am Foto (wie Weiterbildung) */
+.massn-hero-textcol h1,.massn-hero-textcol p{text-align:left;}
+.massn-hero-wrap::after{content:"";position:absolute;top:0;bottom:0;left:0;width:24%;background-image:linear-gradient(90deg,#EAF3FA,rgba(234,243,250,0));pointer-events:none;z-index:1;}
+.massn-hero-wrap :is(.hero-photo-badge, .massn-badge-glow-foto-plakette){z-index:3;}
+@media (max-width:991px){.massn-hero-wrap::after{width:0;}}
+.massn-grid-3::before{animation:massnFloatB 8.5s ease-in-out infinite;}
+.massn-grid-3::after{animation:massnFloatA 10s ease-in-out infinite;}
+.massn-grid-vorteile::before{animation:massnFloatA 9s ease-in-out infinite;}
+.massn-grid-vorteile::after{animation:massnFloatB 7.5s ease-in-out infinite;}
+.massn-grid-4::before{animation:massnFloatB 8.5s ease-in-out infinite;}
+.massn-grid-4::after{animation:massnFloatA 9.5s ease-in-out infinite;}
+.massn-karte:hover :is(.card-icon, .massn-karten-symbol){transform:scale(1.08) rotate(-4deg);}
+.massn-vorteil:hover :is(.card-icon, .massn-karten-symbol){transform:scale(1.08) rotate(-4deg);}
+:is(.cta-band, .massn-cta-band)::before{display:none;}
+@media (prefers-reduced-motion:reduce){.massn-hero::before,.massn-hero::after,.massn-badge-glow{animation:none !important;}}
+
+
+
+/* Normaler Zustand */
+.email-hover-icon {
+  display: inline-block;
+  width: 32px;            /* Breite des Icons */
+  height: 32px;           /* Höhe des Icons */
+  color: #f5f7fa;         /* Hellgrau */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover-Zustand (Maus fährt drüber) */
+.email-hover-icon:hover {
+  color: #5bb8e8;         /* Blau beim Hover */
+  transform: scale(1.15); /* Icon wird um 15 % größer */
+}
+
+
+
+.phone-hover-icon {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  color: #f5f7fa;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.phone-hover-icon:hover,
+.phone-hover-icon:focus-visible {
+  color: #5bb8e8;          /* gleiches Blau wie beim Mail-Icon */
+  transform: scale(1.15);
+}
+.phone-hover-icon:focus-visible {
+  outline: 2px solid #5bb8e8;
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .phone-hover-icon { transition: none; }
+  .phone-hover-icon:hover { transform: none; }
+}
+
+
+
+html,body{max-width:100%;}
+@supports (overflow-x:clip){html,body{overflow-x:clip;}}
+@supports not (overflow-x:clip){html{overflow-x:hidden;}}
+@media (max-width:767px){h1,h2,h3,h4,h5,h6,p,li,a,span{overflow-wrap:anywhere;}}
+[data-reveal]{opacity:0;transition:opacity 1.4s cubic-bezier(.16,.8,.24,1),transform 1.4s cubic-bezier(.16,.8,.24,1);will-change:opacity,transform;}
+[data-reveal="up"]{transform:translateY(48px);}
+[data-reveal="down"]{transform:translateY(-48px);}
+[data-reveal="left"]{transform:translateX(-60px);}
+[data-reveal="right"]{transform:translateX(60px);}
+[data-reveal="fade"]{transform:translateY(18px);}
+[data-reveal].reveal-visible{opacity:1;transform:translate(0,0);}
+@media (prefers-reduced-motion: reduce){
+[data-reveal]{transition:none!important;opacity:1!important;transform:none!important;}
+}
+
+
+
+.faq-item .faq-question{cursor:pointer;}

@@ -1,0 +1,102 @@
+html,
+body {
+  max-width: 100%;
+}
+
+@supports (overflow-x: clip) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+}
+
+@supports not (overflow-x: clip) {
+  html {
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 767px) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  li,
+  a,
+  span {
+    overflow-wrap: anywhere;
+  }
+}
+
+[data-reveal] {
+  opacity: 0;
+  transition:
+    opacity 1.4s cubic-bezier(0.16, 0.8, 0.24, 1),
+    transform 1.4s cubic-bezier(0.16, 0.8, 0.24, 1);
+  will-change: opacity, transform;
+}
+
+[data-reveal="up"] {
+  transform: translateY(48px);
+}
+
+[data-reveal="down"] {
+  transform: translateY(-48px);
+}
+
+[data-reveal="left"] {
+  transform: translateX(-60px);
+}
+
+[data-reveal="right"] {
+  transform: translateX(60px);
+}
+
+[data-reveal="fade"] {
+  transform: translateY(18px);
+}
+
+[data-reveal].reveal-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+.faq-item .faq-question {
+  cursor: pointer;
+}
+
+.nav-wrap.is-open .nav-mobile {
+  display: flex;
+}
+
+.nav_dropdown_menu.w-dropdown-toggle {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Desktop: open on hover / keyboard focus */
+@media (hover: hover) and (pointer: fine) {
+  .w-dropdown:hover > .w-dropdown-list,
+  .w-dropdown:focus-within > .w-dropdown-list {
+    display: block !important;
+  }
+}
+
+/* Click / tap fallback (also used by touch devices) */
+.w-dropdown.w--open > .w-dropdown-list {
+  display: block !important;
+}
