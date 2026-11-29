@@ -1,6 +1,3 @@
-html.w-mod-js:not(.w-mod-ix3) :is([data-wf-target*='["6a9fe457b593ad732b5b6cd0","20e4ada6-2e9b-8560-cb1a-0ac3bd3d6704"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","20e4ada6-2e9b-8560-cb1a-0ac3bd3d6706"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","20e4ada6-2e9b-8560-cb1a-0ac3bd3d6708"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","20e4ada6-2e9b-8560-cb1a-0ac3bd3d670f"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","20e4ada6-2e9b-8560-cb1a-0ac3bd3d6714"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","caa520fc-dc39-643f-ffe1-078280dcc2d9"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","aec1b7d8-8b07-8771-4122-c6f8d923483c"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","aec1b7d8-8b07-8771-4122-c6f8d923480f"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","aec1b7d8-8b07-8771-4122-c6f8d9234811"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","45792b4e-72d8-8b5f-2b31-cff75b3efd01"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","45792b4e-72d8-8b5f-2b31-cff75b3efd03"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","8e762af4-3e40-81b8-f38d-379d00f1f43d"]'], [data-wf-target*='["6a9fe457b593ad732b5b6cd0","8e762af4-3e40-81b8-f38d-379d00f1f43f"]'], .steindamm-umgebung-karte) {visibility: hidden !important;}
-
-
 @keyframes bakNavDropdownIn{
 from{opacity:0;transform:translateY(-6px);}
 to{opacity:1;transform:translateY(0);}

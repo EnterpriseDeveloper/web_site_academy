@@ -84,19 +84,28 @@ body {
   border: 0;
   background: transparent;
   font: inherit;
-  color: inherit;
+  color: var(--_brand---text--primary, #0d2a4a);
   cursor: pointer;
 }
 
-/* Desktop: open on hover / keyboard focus */
-@media (hover: hover) and (pointer: fine) {
-  .w-dropdown:hover > .w-dropdown-list,
-  .w-dropdown:focus-within > .w-dropdown-list {
-    display: block !important;
-  }
+/* Prevent parent hover from recoloring every dropdown label */
+.nav-links:hover {
+  color: inherit;
 }
 
-/* Click / tap fallback (also used by touch devices) */
+.nav_dropdown_menu.w-dropdown-toggle:hover,
+.nav_dropdown_menu.w-dropdown-toggle.is-active,
+.nav_dropdown_menu.w-dropdown-toggle[aria-expanded="true"] {
+  color: var(--_brand---secondary--sky-blue, #5bb8e8);
+}
+
+.nav_dropdown_menu.w-dropdown-toggle:hover .text-block-2,
+.nav_dropdown_menu.w-dropdown-toggle.is-active .text-block-2,
+.nav_dropdown_menu.w-dropdown-toggle[aria-expanded="true"] .text-block-2 {
+  color: inherit;
+}
+
+/* Open state is controlled by React (hover + click) */
 .w-dropdown.w--open > .w-dropdown-list {
   display: block !important;
 }

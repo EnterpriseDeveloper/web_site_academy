@@ -11,19 +11,50 @@ function isActive(pathname: string, href: string) {
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
+function dropdownHasActive(
+  pathname: string,
+  items: { href: string }[],
+) {
+  return items.some((item) => isActive(pathname, item.href));
+}
+
 export function Header() {
   const pathname = usePathname();
   const baseId = useId();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
 
   useEffect(() => {
     setMobileOpen(false);
+    setOpenDropdown(null);
   }, [pathname]);
 
   useEffect(() => {
     document.body.classList.toggle("nav-open", mobileOpen);
     return () => document.body.classList.remove("nav-open");
   }, [mobileOpen]);
+
+  useEffect(() => {
+    if (!openDropdown) return;
+
+    function onPointerDown(event: PointerEvent) {
+      const target = event.target as Element | null;
+      if (!target?.closest(".w-dropdown")) {
+        setOpenDropdown(null);
+      }
+    }
+
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") setOpenDropdown(null);
+    }
+
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [openDropdown]);
 
   return (
     <div className={`nav-wrap${mobileOpen ? " is-open" : ""}`}>
@@ -57,49 +88,38 @@ export function Header() {
               }
 
               const dropdownId = `${baseId}-${item.label}`;
+              const isOpen = openDropdown === item.label;
+              const active = dropdownHasActive(pathname, item.items);
 
               return (
                 <div
                   key={item.label}
                   data-hover="true"
-                  className="w-dropdown"
+                  className={`w-dropdown${isOpen ? " w--open" : ""}`}
+                  onMouseEnter={() => {
+                    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+                      setOpenDropdown(item.label);
+                    }
+                  }}
+                  onMouseLeave={() => {
+                    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+                      setOpenDropdown((current) =>
+                        current === item.label ? null : current,
+                      );
+                    }
+                  }}
                 >
                   <button
                     type="button"
-                    className="nav_dropdown_menu w-dropdown-toggle"
-                    aria-expanded="false"
+                    className={`nav_dropdown_menu w-dropdown-toggle${active ? " is-active" : ""}`}
+                    aria-expanded={isOpen}
                     aria-haspopup="true"
                     aria-controls={dropdownId}
-                    onClick={(event) => {
-                      // Touch / keyboard: toggle open class on the parent.
-                      const root = event.currentTarget.closest(".w-dropdown");
-                      if (!root) return;
-                      const willOpen = !root.classList.contains("w--open");
-                      document
-                        .querySelectorAll(".w-dropdown.w--open")
-                        .forEach((node) => {
-                          if (node !== root) node.classList.remove("w--open");
-                        });
-                      root.classList.toggle("w--open", willOpen);
-                      event.currentTarget.setAttribute(
-                        "aria-expanded",
-                        willOpen ? "true" : "false",
-                      );
-                    }}
-                    onBlur={(event) => {
-                      const root = event.currentTarget.closest(".w-dropdown");
-                      // Close when focus leaves the whole dropdown.
-                      requestAnimationFrame(() => {
-                        if (!root || root.contains(document.activeElement)) {
-                          return;
-                        }
-                        root.classList.remove("w--open");
-                        event.currentTarget.setAttribute(
-                          "aria-expanded",
-                          "false",
-                        );
-                      });
-                    }}
+                    onClick={() =>
+                      setOpenDropdown((current) =>
+                        current === item.label ? null : item.label,
+                      )
+                    }
                   >
                     <div className="icon-2 w-icon-dropdown-toggle" />
                     <div className="text-block-2">{item.label}</div>
@@ -112,7 +132,10 @@ export function Header() {
                       <Link
                         key={sub.href}
                         href={sub.href}
-                        className="dropdown-link w-dropdown-link"
+                        className={`dropdown-link w-dropdown-link${
+                          isActive(pathname, sub.href) ? " w--current" : ""
+                        }`}
+                        onClick={() => setOpenDropdown(null)}
                       >
                         <div className="nav-dropdown-link-icon w-embed">
                           <NavIcon name={sub.icon} />
@@ -172,7 +195,9 @@ export function Header() {
                 <Link
                   key={`m-${sub.href}`}
                   href={sub.href}
-                  className="nav-mobile-link nav-mobile-sub"
+                  className={`nav-mobile-link nav-mobile-sub${
+                    isActive(pathname, sub.href) ? " w--current" : ""
+                  }`}
                 >
                   {sub.label}
                 </Link>

@@ -1,6 +1,3 @@
-html.w-mod-js:not(.w-mod-ix3) :is([data-wf-target*='["6a9fe413b072bb55b760f2cd","aed11ba5-d344-7168-e151-0445f8b14a9b"]'], [data-wf-target*='["6a9fe413b072bb55b760f2cd","de3cf53b-ba69-60e7-b81d-8e9fb40c69f8"]'], [data-wf-target*='["6a9fe413b072bb55b760f2cd","284778a7-53b1-c7c2-232a-341cbb2a3e58"]'], [data-wf-target*='["6a9fe413b072bb55b760f2cd","34bdad81-7546-b0e4-6ed6-34e6930565c4"]'], [data-wf-target*='["6a9fe413b072bb55b760f2cd","6ad74839-ac72-0b49-7205-f39e1aaf937c"]'], [data-wf-target*='["6a9fe413b072bb55b760f2cd","b24fd487-20f0-6b71-df40-061e720f2839"]'], [data-wf-target*='["6a9fe413b072bb55b760f2cd","bda67562-d4c6-c119-0ac4-34703b8959c8"]'], [data-wf-target*='["6a9fe413b072bb55b760f2cd","415ea11d-3bd2-5606-0a5c-c32c3c5cd6c1"]'], [data-wf-target*='["6a9fe413b072bb55b760f2cd","4b70c12b-b21d-4d0e-03f4-602862d98e2a"]'], .zentrum-umgebung-karte) {visibility: hidden !important;}
-
-
 @keyframes bakNavDropdownIn{
 from{opacity:0;transform:translateY(-6px);}
 to{opacity:1;transform:translateY(0);}

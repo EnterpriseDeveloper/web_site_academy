@@ -95,7 +95,9 @@ export function SiteEffects() {
 
   useEffect(() => {
     const root = document.documentElement;
-    root.classList.add("w-mod-js");
+    // Webflow IX CSS hides elements until .w-mod-ix3 is present.
+    // We don't run Webflow interactions, so mark IX as ready immediately.
+    root.classList.add("w-mod-js", "w-mod-ix3");
     const cleanups = [initReveal(), initFaq(), initForms()];
     return () => {
       cleanups.forEach((fn) => fn?.());
