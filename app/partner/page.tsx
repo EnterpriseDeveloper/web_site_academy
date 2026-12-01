@@ -30,12 +30,12 @@ export default function PartnerPage() {
       <div className="w-layout-blockcontainer ptr-container--beruns w-container">
       <h2 data-reveal="fade" className="ptr-h2">Wer wir sind & warum uns Partnerschaften wichtig sind</h2>
       <div className="grid-partner-1">
-      <div data-reveal="left" id="w-node-_71042d23-f7c9-db6d-55f0-59d2cd1cccf4-b6ef05f7" className="partner-logo">
+      <a href="/ueber-uns" data-reveal="left" id="w-node-_71042d23-f7c9-db6d-55f0-59d2cd1cccf4-b6ef05f7" className="partner-logo ptr-about-card">
       <h3 className="ptr-h5">Über uns</h3>
       <h3 data-reveal="fade" className="ptr--berunsh3">Die Bildungsakademie Kiel</h3>
       <p className="partner-text-klein-ptr-logo-name">Die Bildungsakademie Kiel begleitet Menschen in Kiel und Hamburg auf dem Weg in Sprache, Ausbildung und Arbeit – persönlich, praxisnah und AZAV-zertifiziert. Unser Anspruch: Jede Weiterbildung soll spürbar weiterbringen, nicht nur ein Zertifikat sein.</p>
-      <a href="/ueber-uns" target="_blank" className="link">Mehr über uns →</a></div>
-      <div data-reveal="left" id="w-node-_71042d23-f7c9-db6d-55f0-59d2cd1ccd05-b6ef05f7" className="partner-logo">
+      <span className="link">Mehr über uns →</span></a>
+      <div data-reveal="left" id="w-node-_71042d23-f7c9-db6d-55f0-59d2cd1ccd05-b6ef05f7" className="partner-logo ptr-static-card">
       <h4 className="ptr-h5">Unsere Partner</h4>
       <h3 className="ptr--berunsh3">Gemeinsam mehr erreichen: Ausbildung, Praktika & Jobs</h3>
       <p className="partner-text-klein-ptr-logo-name">Über unsere Partnerbetriebe vermitteln wir Teilnehmenden echte Praktika, Ausbildungsplätze und Jobs in Kiel und Hamburg – von Handwerk und Pflege bis Personaldienstleistung. So wird aus einer Weiterbildung ein konkreter nächster Schritt ins Berufsleben.</p></div></div></div></div>

@@ -14,8 +14,42 @@ to{opacity:1;transform:translateY(0);}
 .dropdown-list{animation:none;}
 .nav-mobile,.nav-burger-line{transition:none;}
 }
+/* Hero CTA buttons — no underline */
+.steindamm-knopfreihe a,
+.steindamm-knopfreihe a:hover,
+.steindamm-knopfreihe a:focus,
+.steindamm-knopfreihe a:visited,
+a.steindamm-knopf-haupt-knopf-primaer,
+a.steindamm-knopf-zweit-knopf-sekundaer {
+  text-decoration: none !important;
+}
 
+/* Hero chips are labels only — no hover / click affordance */
+.steindamm-merkmale .steindamm-merkmal,
+.steindamm-merkmale .steindamm-merkmal:hover,
+.steindamm-merkmale .steindamm-merkmal:focus,
+.steindamm-merkmale .steindamm-merkmal:active {
+  cursor: default !important;
+  transform: none !important;
+  background-color: #ffffff21 !important;
+  border-color: #ffffff4d !important;
+  box-shadow: none !important;
+  transition: none !important;
+  filter: none !important;
+}
 
+/* St. Georg surroundings cards — no hover / click affordance */
+.steindamm-umgebung .steindamm-umgebung-karte,
+.steindamm-umgebung .steindamm-umgebung-karte:hover,
+.steindamm-umgebung .steindamm-umgebung-karte:focus,
+.steindamm-umgebung .steindamm-umgebung-karte:active {
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: none !important;
+  border-color: #e1e7ee !important;
+  filter: none !important;
+  transition: none !important;
+}
 
 /* Normaler Zustand */
 .email-hover-icon {

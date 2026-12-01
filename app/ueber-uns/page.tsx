@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { HeroScrollHint } from "@/components/HeroScrollHint";
 import "@/styles/pages/ueber-uns.css";
 import { pageMeta } from "@/lib/site";
 
@@ -24,16 +25,21 @@ export default function UeberUnsPage() {
       <h1 className="ueber-hero-titel-haupttitel">Bildungsakademie Kiel: Menschen, die zuhören – und weiterhelfen</h1>
       <p className="ueber-hero-text">Wir begleiten Menschen in Kiel und Hamburg auf ihrem Weg zu Sprache, Weiterbildung und Arbeit – persönlich, mehrsprachig und AZAV-zertifiziert. Jede Beratung beginnt bei uns mit Zuhören, nicht mit einem Formular.</p>
       <div className="ueber-hero-merkmale">
-      <p className="ueber-hero-merkmal">Individuelle Begleitung statt Formular</p>
-      <p className="ueber-hero-merkmal">Beratung in deiner Sprache</p>
-      <p className="ueber-hero-merkmal">Drei Standorte in Kiel & Hamburg</p></div>
+      <a href="/kontakt" className="ueber-hero-merkmal">Individuelle Begleitung statt Formular</a>
+      <a href="/deutschkurse" className="ueber-hero-merkmal">Beratung in deiner Sprache</a>
+      <a href="/kontakt" className="ueber-hero-merkmal">Drei Standorte in Kiel & Hamburg</a></div>
       <div className="ueber-hero-knopfreihe">
       <a href="/kontakt" className="ueber-hero-knopf-haupt-knopf-primaer">Kostenlos beraten lassen</a>
       <a href="/standorte" className="ueber-hero-knopf-zweit-knopf-sekundaer">Unsere Standorte</a></div></div></div>
-      <div className="ueber-hero-scrollhinweis">
-      <p>Mehr über uns</p>
-      <p className="ueber-hero-pfeil">⌄</p></div></section>
-      <section className="ueber-abschnitt-hell">
+      <HeroScrollHint
+        targetId="unser-leitbild"
+        label="Mehr über uns"
+        className="ueber-hero-scrollhinweis"
+        labelClassName="ueber-hero-scroll-label"
+        chevronClassName="ueber-hero-pfeil"
+        ariaLabel="Mehr über uns: zu Unser Leitbild scrollen"
+      /></section>
+      <section id="unser-leitbild" className="ueber-abschnitt-hell">
       <div className="w-layout-blockcontainer ueber-container w-container">
       <div className="grid-2col">
       <img className="image-4" src="/assets/6a9feb70d24f60e68d780fa9_Gemini_Generated_Image_u6ur6ou6ur6ou6ur.jpg" alt="Ein Bild eines Sprachkursen, wo viele Personen gemeinsam lernen " data-reveal="left" sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" loading="lazy" srcSet="/assets/6a9feb70d24f60e68d780fa9_Gemini_Generated_Image_u6ur6ou6ur6ou6ur-p-500.jpg 500w, /assets/6a9feb70d24f60e68d780fa9_Gemini_Generated_Image_u6ur6ou6ur6ou6ur-p-800.jpg 800w, /assets/6a9feb70d24f60e68d780fa9_Gemini_Generated_Image_u6ur6ou6ur6ou6ur-p-1080.jpg 1080w, /assets/6a9feb70d24f60e68d780fa9_Gemini_Generated_Image_u6ur6ou6ur6ou6ur.jpg 1376w" />

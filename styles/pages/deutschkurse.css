@@ -19,7 +19,36 @@ to{opacity:1;transform:translateY(0);}
 }
 
 
-@keyframes kursFloatA{0%,100%{transform:translate3d(0,0,0);}50%{transform:translate3d(-12px,16px,0);}}@keyframes kursFloatB{0%,100%{transform:translate3d(0,0,0);}50%{transform:translate3d(14px,-12px,0);}}.kurs-hero-grid::before{animation:kursFloatA 9s ease-in-out infinite;}.kurs-hero-grid::after{animation:kursFloatB 11s ease-in-out infinite;}.fuerwen-grid::before{animation:kursFloatB 10s ease-in-out infinite;}.fuerwen-grid::after{animation:kursFloatA 12s ease-in-out infinite;}:is(.cta-band, .deutsch-cta-band)::before{animation:kursFloatA 13s ease-in-out infinite;}.niveau-kreis{transition:transform 0.35s ease;}.niveau-karte:hover .niveau-kreis{transform:scale(1.1) rotate(-6deg);}
+@keyframes kursFloatA{0%,100%{transform:translate3d(0,0,0);}50%{transform:translate3d(-12px,16px,0);}}@keyframes kursFloatB{0%,100%{transform:translate3d(0,0,0);}50%{transform:translate3d(14px,-12px,0);}}.kurs-hero-grid::before{animation:kursFloatA 9s ease-in-out infinite;}.kurs-hero-grid::after{animation:kursFloatB 11s ease-in-out infinite;}.fuerwen-grid::before{animation:kursFloatB 10s ease-in-out infinite;}.fuerwen-grid::after{animation:kursFloatA 12s ease-in-out infinite;}:is(.cta-band, .deutsch-cta-band)::before{animation:kursFloatA 13s ease-in-out infinite;}.niveau-kreis{transition:none;}
+
+/* Hero chips are labels only — no hover / click affordance */
+.deutschkurs-chips .deutschkurs-chip,
+.deutschkurs-chips .deutschkurs-chip:hover,
+.deutschkurs-chips .deutschkurs-chip:focus,
+.deutschkurs-chips .deutschkurs-chip:active {
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: 0 4px 14px -8px #0d2a4a40 !important;
+  transition: none !important;
+  filter: none !important;
+}
+
+/* Kursniveaus cards — no hover / click affordance */
+.niveau-karte,
+.niveau-karte:hover,
+.niveau-karte:focus,
+.niveau-karte:active {
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: 0 4px 16px #0f2a450f !important;
+  border-color: var(--_brand---border--light, #e3e1dc) !important;
+  transition: none !important;
+  filter: none !important;
+}
+.niveau-karte:hover .niveau-kreis,
+.niveau-karte:focus .niveau-kreis {
+  transform: none !important;
+}
 
 
 /* Normaler Zustand */

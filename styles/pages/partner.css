@@ -17,8 +17,39 @@ to{opacity:1;transform:translateY(0);}
 .dropdown-list{animation:none;}
 .nav-mobile,.nav-burger-line{transition:none;}
 }
+/* Hero chips are labels only — no hover / click affordance */
+.partner-chips .partner-chip,
+.partner-chips .partner-chip:hover,
+.partner-chips .partner-chip:focus,
+.partner-chips .partner-chip:active {
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: 0 4px 14px -8px #0d2a4a40 !important;
+  transition: none !important;
+  filter: none !important;
+}
 
-
+/* Intro cards: Über uns is a link; Unsere Partner is static */
+a.partner-logo.ptr-about-card {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+a.partner-logo.ptr-about-card:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.partner-logo.ptr-static-card,
+.partner-logo.ptr-static-card:hover,
+.partner-logo.ptr-static-card:focus,
+.partner-logo.ptr-static-card:active {
+  cursor: default !important;
+  transform: none !important;
+  border-color: #0d2a4a14 !important;
+  box-shadow: 0 20px 45px -20px #0d2a4a59, 0 4px 14px -6px #0d2a4a2e !important;
+  transition: none !important;
+  filter: none !important;
+}
 
 /* Normaler Zustand */
 .email-hover-icon {

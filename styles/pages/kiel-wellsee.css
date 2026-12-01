@@ -14,8 +14,32 @@ to{opacity:1;transform:translateY(0);}
 .dropdown-list{animation:none;}
 .nav-mobile,.nav-burger-line{transition:none;}
 }
+/* Hero chips are labels only — no hover / click affordance */
+.wellsee-merkmale .wellsee-merkmal,
+.wellsee-merkmale .wellsee-merkmal:hover,
+.wellsee-merkmale .wellsee-merkmal:focus,
+.wellsee-merkmale .wellsee-merkmal:active {
+  cursor: default !important;
+  transform: none !important;
+  background-color: #ffffff21 !important;
+  border-color: #ffffff4d !important;
+  box-shadow: none !important;
+  transition: none !important;
+  filter: none !important;
+}
 
-
+/* Wellsee surroundings cards — no hover / click affordance */
+.wellsee-umgebung .wellsee-umgebung-karte,
+.wellsee-umgebung .wellsee-umgebung-karte:hover,
+.wellsee-umgebung .wellsee-umgebung-karte:focus,
+.wellsee-umgebung .wellsee-umgebung-karte:active {
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: none !important;
+  border-color: #e1e7ee !important;
+  filter: none !important;
+  transition: none !important;
+}
 
 /* Normaler Zustand */
 .email-hover-icon {

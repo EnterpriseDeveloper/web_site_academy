@@ -47,7 +47,11 @@ export default function HomePage() {
       <path d="M4 4L30 32L4 60" stroke="rgb(13,42,74)" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"></path>
       <path d="M27 4L53 32L27 60" stroke="rgb(91,184,232)" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" opacity="0.7"></path>
       <path d="M50 4L76 32L50 60" stroke="rgb(91,184,232)" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" opacity="0.4"></path></svg></div></div></div></div>
-      <HeroScrollHint /></section>
+      <HeroScrollHint
+        targetId="wie-wir-dich-unterstuetzen"
+        label="Mehr entdecken"
+        ariaLabel="Mehr entdecken: zu Wie wir dich unterstützen scrollen"
+      /></section>
       <section id="Flaggen-mit-Flyer" className="start-abschnitt">
       <div id="Flaggen" className="w-layout-blockcontainer container_startseite1 w-container">
       <div data-reveal="fade" className="section-header">

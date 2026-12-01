@@ -43,10 +43,43 @@ to{opacity:1;transform:translateY(0);}
 .ueber-hero-bereich :is(.btn-primary, .ueber-hero-knopf-haupt-knopf-primaer):hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,0.3)}
 .ueber-hero-bereich :is(.btn-secondary, .ueber-hero-knopf-zweit-knopf-sekundaer):hover{transform:translateY(-2px);background-color:rgba(255,255,255,0.2);border-color:#ffffff}
 .ueber-hero-bereich a{text-decoration:none}
+a.ueber-hero-merkmal{color:#fff;cursor:pointer;text-decoration:none}
+a.ueber-hero-merkmal:hover{color:#fff;text-decoration:none}
 
-.ueber-hero-scrollhinweis{opacity:0;animation:ueberHeroAuf 0.8s ease 0.9s forwards}
-.ueber-hero-scrollhinweis p{margin:0;color:rgba(255,255,255,0.78)}
-.ueber-hero-pfeil{animation:ueberHeroWippe 2.2s ease-in-out infinite}
+/* Wofür wir stehen — cards are info only, no click affordance */
+.grid---massnahmen .ueber-vorteil-karte,
+.grid---massnahmen .ueber-vorteil-karte:hover,
+.grid---massnahmen .ueber-vorteil-karte:focus,
+.grid---massnahmen .ueber-vorteil-karte:active {
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: 0 4px 20px #0f2a4514 !important;
+  border-color: var(--_brand---border--light, #e5eaf0) !important;
+  transition: none !important;
+  filter: none !important;
+}
+
+.ueber-hero-scrollhinweis{
+  opacity:0;
+  animation:ueberHeroAuf 0.8s ease 0.9s forwards;
+  pointer-events:auto !important;
+  cursor:pointer !important;
+  z-index:5;
+  text-decoration:none;
+  color:inherit;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:10px 20px;
+}
+.ueber-hero-scrollhinweis,
+.ueber-hero-scrollhinweis *{cursor:pointer !important;}
+.ueber-hero-scroll-label{margin:0;color:rgba(255,255,255,0.78)}
+.ueber-hero-pfeil{animation:ueberHeroWippe 2.2s ease-in-out infinite;display:block;margin-top:6px}
+.ueber-hero-scrollhinweis:hover .ueber-hero-scroll-label,
+.ueber-hero-scrollhinweis:hover .ueber-hero-pfeil{color:#fff}
+#unser-leitbild{scroll-margin-top:96px}
 
 @media screen and (max-width:991px){
   .ueber-hero-bereich{min-height:560px;padding-top:104px;padding-bottom:84px}

@@ -1,20 +1,36 @@
 "use client";
 
-export function HeroScrollHint() {
+type HeroScrollHintProps = {
+  targetId: string;
+  label: string;
+  className?: string;
+  labelClassName?: string;
+  chevronClassName?: string;
+  ariaLabel?: string;
+};
+
+export function HeroScrollHint({
+  targetId,
+  label,
+  className = "start-hero-scroll",
+  labelClassName = "start-hero-scroll-label",
+  chevronClassName = "start-hero-chevron",
+  ariaLabel,
+}: HeroScrollHintProps) {
   return (
     <a
-      href="#wie-wir-dich-unterstuetzen"
-      className="start-hero-scroll"
-      aria-label="Mehr entdecken: zu Wie wir dich unterstützen scrollen"
+      href={`#${targetId}`}
+      className={className}
+      aria-label={ariaLabel ?? `${label}: nach unten scrollen`}
       onClick={(event) => {
         event.preventDefault();
         document
-          .getElementById("wie-wir-dich-unterstuetzen")
+          .getElementById(targetId)
           ?.scrollIntoView({ behavior: "smooth", block: "start" });
       }}
     >
-      <span className="start-hero-scroll-label">Mehr entdecken</span>
-      <span className="start-hero-chevron">⌄</span>
+      <span className={labelClassName}>{label}</span>
+      <span className={chevronClassName}>⌄</span>
     </a>
   );
 }

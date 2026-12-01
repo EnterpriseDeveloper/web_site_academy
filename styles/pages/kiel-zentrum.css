@@ -14,8 +14,32 @@ to{opacity:1;transform:translateY(0);}
 .dropdown-list{animation:none;}
 .nav-mobile,.nav-burger-line{transition:none;}
 }
+/* Hero chips are labels only — no hover / click affordance */
+.zentrum-merkmale .zentrum-merkmal,
+.zentrum-merkmale .zentrum-merkmal:hover,
+.zentrum-merkmale .zentrum-merkmal:focus,
+.zentrum-merkmale .zentrum-merkmal:active {
+  cursor: default !important;
+  transform: none !important;
+  background-color: #ffffff21 !important;
+  border-color: #ffffff4d !important;
+  box-shadow: none !important;
+  transition: none !important;
+  filter: none !important;
+}
 
-
+/* Damperhof surroundings cards — no hover / click affordance */
+.zentrum-umgebung .zentrum-umgebung-karte,
+.zentrum-umgebung .zentrum-umgebung-karte:hover,
+.zentrum-umgebung .zentrum-umgebung-karte:focus,
+.zentrum-umgebung .zentrum-umgebung-karte:active {
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: none !important;
+  border-color: var(--_brand---border--light, #e5eaf0) !important;
+  filter: none !important;
+  transition: none !important;
+}
 
 /* Normaler Zustand */
 .email-hover-icon {
