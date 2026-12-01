@@ -68,7 +68,7 @@ html,body{max-width:100%;}
 [data-reveal="left"]{transform:translateX(-60px);}
 [data-reveal="right"]{transform:translateX(60px);}
 [data-reveal="fade"]{transform:translateY(18px);}
-[data-reveal][data-revealed]{opacity:1;transform:translate(0,0);}
+[data-reveal].is-revealed{opacity:1;transform:translate(0,0);}
 @media (prefers-reduced-motion: reduce){
 [data-reveal]{transition:none!important;opacity:1!important;transform:none!important;}
 }

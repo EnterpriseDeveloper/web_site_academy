@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { HeroScrollHint } from "@/components/HeroScrollHint";
 import "@/styles/pages/home.css";
 import { pageMeta } from "@/lib/site";
 
@@ -35,10 +36,10 @@ export default function HomePage() {
       <h1 className="start-haupttitel">Deutsch lernen, weiterbilden, Arbeit finden – in Kiel und Hamburg</h1>
       <p className="text-startseite-hero">Ob neue Arbeit, neue Kompetenzen oder besseres Deutsch – wir begleiten dich persönlich, von der ersten Beratung bis zum Abschluss. AZAV-zertifiziert, Angebote kostenfrei über Bildungsgutschein oder Jobcenter.</p>
       <div className="start-hero-chip-row">
-      <p className="start-hero-chip">Über 600 Weiterbildungen</p>
-      <p className="start-hero-chip">Deutschkurse </p>
-      <p className="start-hero-chip">AZAV-zertifiziert</p>
-      <p className="start-hero-chip">Kiel & Hamburg</p></div>
+      <a href="/massnahmen" className="start-hero-chip">Über 600 Weiterbildungen</a>
+      <a href="/deutschkurse" className="start-hero-chip">Deutschkurse</a>
+      <a href="/massnahmen" className="start-hero-chip">AZAV-zertifiziert</a>
+      <a href="/kontakt" className="start-hero-chip">Kiel & Hamburg</a></div>
       <div data-hero-actions="true" className="hero-ma-nahmen">
       <a href="/massnahmen" target="_blank" className="start-knopf-primaer w-button">Unsere Kurse entdecken</a>
       <a href="/kontakt" target="_blank" className="start-knopf-sekundaer w-button">Jetzt beraten lassen</a></div>
@@ -46,9 +47,7 @@ export default function HomePage() {
       <path d="M4 4L30 32L4 60" stroke="rgb(13,42,74)" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"></path>
       <path d="M27 4L53 32L27 60" stroke="rgb(91,184,232)" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" opacity="0.7"></path>
       <path d="M50 4L76 32L50 60" stroke="rgb(91,184,232)" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" opacity="0.4"></path></svg></div></div></div></div>
-      <div className="start-hero-scroll">
-      <p className="start-hero-scroll-label">Mehr entdecken</p>
-      <p className="start-hero-chevron">⌄</p></div></section>
+      <HeroScrollHint /></section>
       <section id="Flaggen-mit-Flyer" className="start-abschnitt">
       <div id="Flaggen" className="w-layout-blockcontainer container_startseite1 w-container">
       <div data-reveal="fade" className="section-header">
@@ -85,7 +84,7 @@ export default function HomePage() {
       <a href="/assets/6aa32c90f84c2fa61ff810f2_bildungsakademie-kiel-infoflyer-armenisch..pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
       <img src="/assets/6aa328ec2f0bb69c1fdd8bd0_gemini-svg-2.svg" loading="lazy" width={50} height={50} alt="Flagge Armenien Icon Rot, Blau und Gelb" />
       <p className="lang-card-native">Armenisch</p></a></div></div></section>
-      <section className="start-abschnitt-hell">
+      <section id="wie-wir-dich-unterstuetzen" className="start-abschnitt-hell">
       <div className="w-layout-blockcontainer startseite-unterst-tz w-container">
       <h2 data-reveal="fade" className="start-abschnittstitel">Wie wir dich unterstützen</h2>
       <div className="grid_startseite1">

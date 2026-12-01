@@ -3,21 +3,31 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
-function initReveal() {
-  const els = document.querySelectorAll<HTMLElement>(
-    "[data-reveal]:not([data-revealed])",
-  );
-  if (!els.length) return;
+function clearRevealMarks(root: ParentNode = document) {
+  root.querySelectorAll<HTMLElement>("[data-reveal]").forEach((el) => {
+    el.classList.remove("is-revealed", "reveal-visible");
+    el.removeAttribute("data-revealed");
+  });
+}
 
-  // Use a data-attribute (not a class) so React className updates
-  // don't wipe the revealed state and hide the element again.
+function initReveal() {
+  // Always start from a clean DOM so React remounts / Strict Mode
+  // don't see leftover reveal marks as hydration mismatches.
+  clearRevealMarks();
+
+  const els = document.querySelectorAll<HTMLElement>(
+    "[data-reveal]:not(.is-revealed)",
+  );
+  if (!els.length) return () => clearRevealMarks();
+
+  // Prefer a class React doesn't own in props; still clear it on cleanup.
   const markRevealed = (el: Element) => {
-    el.setAttribute("data-revealed", "true");
+    el.classList.add("is-revealed");
   };
 
   if (!("IntersectionObserver" in window)) {
     els.forEach(markRevealed);
-    return;
+    return () => clearRevealMarks();
   }
 
   const io = new IntersectionObserver(
@@ -32,8 +42,18 @@ function initReveal() {
     { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
   );
 
-  els.forEach((el) => io.observe(el));
-  return () => io.disconnect();
+  // Defer past hydration / Strict Mode remount paint.
+  const startId = window.setTimeout(() => {
+    els.forEach((el) => {
+      if (el.isConnected) io.observe(el);
+    });
+  }, 0);
+
+  return () => {
+    window.clearTimeout(startId);
+    io.disconnect();
+    clearRevealMarks();
+  };
 }
 
 function initFaq() {

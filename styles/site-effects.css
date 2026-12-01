@@ -59,7 +59,7 @@ body {
   transform: translateY(18px);
 }
 
-[data-reveal][data-revealed] {
+[data-reveal].is-revealed {
   opacity: 1;
   transform: translate(0, 0);
 }
@@ -108,4 +108,12 @@ body {
 /* Open state is controlled by React (hover + click) */
 .w-dropdown.w--open > .w-dropdown-list {
   display: block !important;
+}
+
+/* Icon + label always in one row (Webflow only sets flex on .w--current) */
+.dropdown-link.w-dropdown-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
 }
