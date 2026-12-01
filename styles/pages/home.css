@@ -1,3 +1,25 @@
+/* FAQ accordion: open state needs an explicit height (closed uses max-height: 0) */
+.start-text-klein-faq-antwort.is-open {
+  max-height: 640px;
+}
+
+.start-kartentitel-faq-frage {
+  display: block;
+  width: 100%;
+  background: none;
+  border: 0;
+  padding-left: 0;
+  text-align: left;
+}
+
+.faq-antwort-knopf {
+  display: inline-flex;
+  width: fit-content;
+  margin-top: 16px;
+  padding: 12px 24px;
+  text-decoration: none;
+  color: var(--_brand---surface--white, #fff);
+}
 
 @keyframes bakNavDropdownIn{
 from{opacity:0;transform:translateY(-6px);}
@@ -173,7 +195,7 @@ html,body{max-width:100%;}
 [data-reveal="left"]{transform:translateX(-60px);}
 [data-reveal="right"]{transform:translateX(60px);}
 [data-reveal="fade"]{transform:translateY(18px);}
-[data-reveal].reveal-visible{opacity:1;transform:translate(0,0);}
+[data-reveal][data-revealed]{opacity:1;transform:translate(0,0);}
 @media (prefers-reduced-motion: reduce){
 [data-reveal]{transition:none!important;opacity:1!important;transform:none!important;}
 }

@@ -4,11 +4,19 @@ import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
 function initReveal() {
-  const els = document.querySelectorAll<HTMLElement>("[data-reveal]");
+  const els = document.querySelectorAll<HTMLElement>(
+    "[data-reveal]:not([data-revealed])",
+  );
   if (!els.length) return;
 
+  // Use a data-attribute (not a class) so React className updates
+  // don't wipe the revealed state and hide the element again.
+  const markRevealed = (el: Element) => {
+    el.setAttribute("data-revealed", "true");
+  };
+
   if (!("IntersectionObserver" in window)) {
-    els.forEach((el) => el.classList.add("reveal-visible"));
+    els.forEach(markRevealed);
     return;
   }
 
@@ -16,7 +24,7 @@ function initReveal() {
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("reveal-visible");
+          markRevealed(entry.target);
           io.unobserve(entry.target);
         }
       });
@@ -29,30 +37,56 @@ function initReveal() {
 }
 
 function initFaq() {
-  const items = document.querySelectorAll<HTMLElement>(".faq-item");
+  const items = document.querySelectorAll<HTMLElement>(
+    ".faq-item:not([data-faq-managed]), .start-karte-faq-karte:not([data-faq-managed])",
+  );
   const cleanups: Array<() => void> = [];
 
   items.forEach((item) => {
-    const question = item.querySelector<HTMLElement>(".faq-question");
+    const question = item.querySelector<HTMLElement>(
+      ".faq-question, .start-kartentitel-faq-frage",
+    );
     const answer =
       item.querySelector<HTMLElement>(".antwort-wrapper") ||
       item.querySelector<HTMLElement>(".answer_wrapper") ||
+      item.querySelector<HTMLElement>(".start-text-klein-faq-antwort") ||
       item.querySelector<HTMLElement>(".faq-answer");
     if (!question || !answer) return;
 
-    const onClick = () => {
-      const open = item.classList.toggle("is-open");
+    const setOpen = (open: boolean) => {
+      item.classList.toggle("is-open", open);
+      question.classList.toggle("is-open", open);
+      answer.classList.toggle("is-open", open);
       question.setAttribute("aria-expanded", open ? "true" : "false");
-      answer.style.display = open ? "block" : "none";
+
+      if (answer.classList.contains("start-text-klein-faq-antwort")) {
+        answer.style.maxHeight = open ? `${Math.max(answer.scrollHeight, 1)}px` : "0px";
+        answer.style.display = "";
+      } else {
+        answer.style.display = open ? "block" : "none";
+      }
     };
 
-    // closed by default
-    item.classList.remove("is-open");
-    question.setAttribute("aria-expanded", "false");
-    answer.style.display = "none";
+    const onClick = () => {
+      setOpen(!item.classList.contains("is-open"));
+    };
+
+    setOpen(false);
     question.style.cursor = "pointer";
+    question.setAttribute("role", "button");
+    question.setAttribute("tabindex", "0");
     question.addEventListener("click", onClick);
-    cleanups.push(() => question.removeEventListener("click", onClick));
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        onClick();
+      }
+    };
+    question.addEventListener("keydown", onKey);
+    cleanups.push(() => {
+      question.removeEventListener("click", onClick);
+      question.removeEventListener("keydown", onKey);
+    });
   });
 
   return () => cleanups.forEach((fn) => fn());

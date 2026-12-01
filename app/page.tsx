@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { FaqAccordion } from "@/components/FaqAccordion";
 import "@/styles/pages/home.css";
 import { pageMeta } from "@/lib/site";
 
@@ -177,25 +178,7 @@ export default function HomePage() {
       <section className="start-abschnitt">
       <div className="w-layout-blockcontainer g-container_startseite1 w-container">
       <h2 data-reveal="fade" className="start-abschnittstitel-mittig">Häufige Fragen</h2>
-      <div className="faq-list">
-      <div data-reveal="up" className="card-base-start1 faq-item">
-      <h3 className="start-kartentitel-faq-frage">Welche Sprachkurse und Weiterbildung bietet die Bildungsakademie Kiel an?</h3>
-      <p className="start-text-klein-faq-antwort">Wir bieten Deutschkurse sowie über 600 Weiterbildungen in unserer Kursdatenbank an – von Sprachkursen bis zu berufsbezogenen Qualifizierungen. Die passende Weiterbildung findest du in unserer Kursdatenbank oder nach persönlicher Beratung.</p></div>
-      <div data-reveal-delay="80" data-reveal="up" className="start-karte-faq-karte">
-      <h3 className="start-kartentitel-faq-frage">Wo finden die Kurse statt?</h3>
-      <p className="start-text-klein-faq-antwort">An unseren drei Standorten in Kiel (Dahlmannstraße und Segeberger Landstraße) und Hamburg (Steindamm). Die genauen Adressen findest du auf unserer Standorte-Seite.</p></div>
-      <div data-reveal-delay="160" data-reveal="up" className="start-karte-faq-karte">
-      <h3 className="start-kartentitel-faq-frage">Sind die Kurse AZAV-zertifiziert und förderfähig?</h3>
-      <p className="start-text-klein-faq-antwort">Ja, wir sind AZAV-zertifiziert. Viele unserer Weiterbildungen können über den Bildungsgutschein gefördert werden. Die genauen Fördermöglichkeiten klären wir gerne in einem persönlichen Beratungsgespräch.</p></div>
-      <div data-reveal-delay="240" data-reveal="up" className="start-karte-faq-karte">
-      <h3 className="start-kartentitel-faq-frage">Kann ich mich vorab beraten lassen?</h3>
-      <p className="start-text-klein-faq-antwort">Ja, gerne – kontaktiere uns über unser Kontaktformular oder per E-Mail an info@bildungsakademie-kiel.de. Wir beraten dich individuell zu passenden Kursen und Fördermöglichkeiten.</p></div>
-      <div data-reveal-delay="320" data-reveal="up" className="start-karte-faq-karte">
-      <h3 className="start-kartentitel-faq-frage">Welche Sprachen werden unterstützt?</h3>
-      <p className="start-text-klein-faq-antwort">Unter anderem Deutsch, Englisch, Ukrainisch, Arabisch, Persisch, Russisch, Türkisch, Kurdisch, Französisch und Armenisch. </p></div>
-      <div data-reveal-delay="400" data-reveal="up" className="start-karte-faq-karte">
-      <h3 className="start-kartentitel-faq-frage">Wie melde ich mich für einen Kurs an?</h3>
-      <p className="start-text-klein-faq-antwort">Du meldest dich ganz einfach bei der Bildungsakademie Kiel – telefonisch, per E-Mail an info@bildungsakademie-kiel.de oder über unser Kontaktformular. In einem persönlichen Beratungsgespräch nehmen wir deine Daten auf, besprechen gemeinsam deine Wünsche und Möglichkeiten und planen mit dir den weiteren Ablauf bis zum Kursstart – individuell abgestimmt auf deine Situation.</p></div></div></div></section>
+      <FaqAccordion /></div></section>
       <section className="start-abschnitt-hell">
       <div className="w-layout-blockcontainer start-container w-container">
       <h2 data-reveal="fade" className="start-abschnittstitel">Bildung in deiner Nähe.</h2>
