@@ -35,13 +35,13 @@ export default function MassnahmenPage() {
       <div className="massn-hero-wrap">
       <div className="massn-hero-photo">
       <img src="/assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs.jpg" loading="lazy" sizes="(max-width: 1200px) 100vw, 1200px" srcSet="/assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs-p-500.jpg 500w, /assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs-p-800.jpg 800w, /assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs-p-1080.jpg 1080w, /assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs.jpg 1200w" alt="Persönliche Arbeitsmarktberatung im Rahmen einer Aktivierungsmaßnahme bei der Bildungsakademie Kiel" className="massn-hero-img" /></div>
-      <div className="massn-badge-glow-foto-plakette">
+      <a href="/kontakt" className="massn-badge-glow-foto-plakette">
       <div className="massn-foto-plakette-symbol">
       <div className="w-embed"><svg width={20} height={20} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M4 20 L10 6 L14 14 L17 9 L20 20" stroke="#0D2A4A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"></path><circle cx="19" cy="6" r="2" fill="#0D2A4A"></circle></svg></div></div>
       <div>
       <p className="massn-plakette-titel">Persönliche Begleitung</p>
-      <p className="massn-plakette-untertitel">Von der Orientierung bis zur Vermittlung</p></div></div></div></section>
+      <p className="massn-plakette-untertitel">Von der Orientierung bis zur Vermittlung</p></div></a></div></section>
       <section id="aktivierungsmassnahmen" className="massn-abschnitt-hell">
       <div className="w-layout-blockcontainer massn-container w-container">
       <h2 data-reveal="fade" className="massn-abschnittstitel-mittig">Unsere Aktivierungsmaßnahmen</h2>

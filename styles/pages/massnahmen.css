@@ -29,6 +29,23 @@ to{opacity:1;transform:translateY(0);}
 .massn-hero-textcol h1,.massn-hero-textcol p{text-align:left;}
 .massn-hero-wrap::after{content:"";position:absolute;top:0;bottom:0;left:0;width:24%;background-image:linear-gradient(90deg,#EAF3FA,rgba(234,243,250,0));pointer-events:none;z-index:1;}
 .massn-hero-wrap :is(.hero-photo-badge, .massn-badge-glow-foto-plakette){z-index:3;}
+a.massn-badge-glow-foto-plakette{text-decoration:none;color:inherit;cursor:pointer;}
+a.massn-badge-glow-foto-plakette:hover{color:inherit;text-decoration:none;}
+
+/* Trust chips are labels only — no hover / click affordance */
+.massn-hero .massn-vertrauens-chip,
+.massn-hero .massn-vertrauens-chip:hover,
+.massn-hero .massn-vertrauens-chip:focus,
+.massn-hero .massn-vertrauens-chip:active {
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  transition: none !important;
+}
+.massn-hero .massn-vertrauens-chip .trust-chip-text {
+  cursor: default !important;
+}
 @media (max-width:991px){.massn-hero-wrap::after{width:0;}}
 .massn-grid-3::before{animation:massnFloatB 8.5s ease-in-out infinite;}
 .massn-grid-3::after{animation:massnFloatA 10s ease-in-out infinite;}
@@ -38,6 +55,23 @@ to{opacity:1;transform:translateY(0);}
 .massn-grid-4::after{animation:massnFloatA 9.5s ease-in-out infinite;}
 .massn-karte:hover :is(.card-icon, .massn-karten-symbol){transform:scale(1.08) rotate(-4deg);}
 .massn-vorteil:hover :is(.card-icon, .massn-karten-symbol){transform:scale(1.08) rotate(-4deg);}
+
+/* Vorteile cards are info only — no hover / click affordance */
+.massn-grid-vorteile :is(.massn-vorteil-vorteil-karte, .massn-vorteil-karte),
+.massn-grid-vorteile :is(.massn-vorteil-vorteil-karte, .massn-vorteil-karte):hover,
+.massn-grid-vorteile :is(.massn-vorteil-vorteil-karte, .massn-vorteil-karte):focus,
+.massn-grid-vorteile :is(.massn-vorteil-vorteil-karte, .massn-vorteil-karte):active {
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: 0 4px 20px #0f2a4514 !important;
+  border-color: var(--_brand---border--light, #e5eaf0) !important;
+  transition: none !important;
+  filter: none !important;
+}
+.massn-grid-vorteile :is(.massn-vorteil-vorteil-karte, .massn-vorteil-karte):hover :is(.card-icon, .massn-karten-symbol) {
+  transform: none !important;
+}
+
 :is(.cta-band, .massn-cta-band)::before{display:none;}
 @media (prefers-reduced-motion:reduce){.massn-hero::before,.massn-hero::after,.massn-badge-glow{animation:none !important;}}
 
