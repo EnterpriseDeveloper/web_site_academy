@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import "@/styles/pages/kiel-wellsee.css";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function KielWellseePage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="wellsee-hero">
       <img src="/assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang.jpeg" loading="lazy" sizes="(max-width: 1448px) 100vw, 1448px" alt="Haupteingang der Bildungsakademie Kiel am Standort Kiel-Wellsee, Segeberger Landstraße 1A" srcSet="/assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang-p-500.jpeg 500w, /assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang-p-800.jpeg 800w, /assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang-p-1080.jpeg 1080w, /assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang.jpeg 1448w" className="wellsee-hero-bild" />
       <div className="wellsee-hero-schleier"></div>
@@ -87,6 +88,6 @@ export default function KielWellseePage() {
       <h2 data-reveal="fade" className="wellsee-cta-titel">Noch Fragen zum Standort Kiel-Wellsee?</h2>
       <p className="wellsee-cta-text">Ruf uns an oder schreib uns – wir sagen dir, welches Angebot in der Segeberger Landstraße zu dir passt.</p>
       <a href="/kontakt" className="wellsee-knopf-primaer w-button">Kontakt aufnehmen</a></div></section>
-    </>
+    </LocalizedContent>
   );
 }

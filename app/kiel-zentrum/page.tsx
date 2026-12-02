@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import "@/styles/pages/kiel-zentrum.css";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function KielZentrumPage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="zentrum-hero">
       <img src="/assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak.jpeg" loading="lazy" sizes="(max-width: 1448px) 100vw, 1448px" srcSet="/assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak-p-500.jpeg 500w, /assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak-p-800.jpeg 800w, /assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak-p-1080.jpeg 1080w, /assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak.jpeg 1448w" alt="Außenansicht der Bildungsakademie Kiel in der Dahlmannstraße 5 in Kiel-Zentrum" className="zentrum-hero-bild" />
       <div className="zentrum-hero-schleier"></div>
@@ -92,6 +93,6 @@ export default function KielZentrumPage() {
       <h2 data-reveal="fade" className="zentrum-cta-titel">Noch Fragen zum Standort Kiel-Zentrum?</h2>
       <p className="zentrum-cta-text">Ruf uns an oder schreib uns – wir sagen dir, welches Angebot in der Dahlmannstraße zu dir passt.</p>
       <a href="/kontakt" target="_blank" className="zentrum-knopf-primaer w-button">Kontakt aufnehmen</a></div></section>
-    </>
+    </LocalizedContent>
   );
 }

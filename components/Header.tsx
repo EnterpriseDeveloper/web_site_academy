@@ -1,5 +1,7 @@
 "use client";
 
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { LocalizedContent } from "@/components/SiteTranslation";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useState } from "react";
@@ -57,6 +59,7 @@ export function Header() {
   }, [openDropdown]);
 
   return (
+    <LocalizedContent>
     <div className={`nav-wrap${mobileOpen ? " is-open" : ""}`}>
       <div className="w-layout-blockcontainer g-container w-container">
         <div className="nav-inner">
@@ -147,6 +150,7 @@ export function Header() {
                 </div>
               );
             })}
+            <LanguageSwitcher />
           </div>
 
           <Link href="/kontakt" className="btn-primary w-button">
@@ -205,10 +209,12 @@ export function Header() {
             </div>
           );
         })}
+        <LanguageSwitcher />
         <Link href="/kontakt" className="nav-mobile-cta">
           Beratung anfragen
         </Link>
       </nav>
     </div>
+    </LocalizedContent>
   );
 }

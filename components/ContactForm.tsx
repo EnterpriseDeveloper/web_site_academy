@@ -1,5 +1,6 @@
 "use client";
 
+import { LocalizedContent } from "@/components/SiteTranslation";
 import { FormEvent, useState } from "react";
 
 type Props = {
@@ -40,6 +41,7 @@ export function ContactForm({ id, className }: Props) {
   }
 
   return (
+    <LocalizedContent>
     <div className={className}>
       <form id={id} className="form" onSubmit={onSubmit}>
         <label htmlFor={`${id}-name`} className="field-label">
@@ -103,5 +105,6 @@ export function ContactForm({ id, className }: Props) {
         </div>
       ) : null}
     </div>
+    </LocalizedContent>
   );
 }

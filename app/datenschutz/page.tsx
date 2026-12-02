@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import "@/styles/pages/datenschutz.css";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function DatenschutzPage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="datenschutz-abschnitt">
       <div className="w-layout-blockcontainer container_datenschutz w-container">
       <h1 className="datenschutz-haupttitel">Datenschutzerklärung</h1>
@@ -37,6 +38,6 @@ export default function DatenschutzPage() {
       <p className="datenschutz-text">Die Dauer der Speicherung von personenbezogenen Daten bemisst sich anhand der jeweiligen Rechtsgrundlage, am Verarbeitungszweck und – sofern einschlägig – zusätzlich anhand der jeweiligen gesetzlichen Aufbewahrungsfrist (z.B. handels- und steuerrechtliche Aufbewahrungsfristen).Bei der Verarbeitung von personenbezogenen Daten auf Grundlage einer ausdrücklichen Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO werden diese Daten so lange gespeichert, bis der Betroffene seine Einwilligung widerruft.Existieren gesetzliche Aufbewahrungsfristen für Daten, die im Rahmen rechtsgeschäftlicher bzw. rechtsgeschäftsähnlicher Verpflichtungen auf der Grundlage von Art. 6 Abs. 1 lit. b DSGVO verarbeitet werden, werden diese Daten nach Ablauf der Aufbewahrungsfristen routinemäßig gelöscht, sofern sie nicht mehr zur Vertragserfüllung oder Vertragsanbahnung erforderlich sind und/oder unsererseits kein berechtigtes Interesse an der Weiterspeicherung fortbesteht.Bei der Verarbeitung von personenbezogenen Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO werden diese Daten so lange gespeichert, bis der Betroffene sein Widerspruchsrecht nach Art. 21 Abs. 1 DSGVO ausübt, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die die Interessen, Rechte und Freiheiten der betroffenen Person überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.Bei der Verarbeitung von personenbezogenen Daten zum Zwecke der Direktwerbung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO werden diese Daten so lange gespeichert, bis der Betroffene sein Widerspruchsrecht nach Art. 21 Abs. 2 DSGVO ausübt.Sofern sich aus den sonstigen Informationen dieser Erklärung über spezifische Verarbeitungssituationen nichts anderes ergibt, werden gespeicherte personenbezogene Daten im Übrigen dann gelöscht, wenn sie für die Zwecke, für die sie erhoben oder auf sonstige Weise verarbeitet wurden, nicht mehr notwendig sind.</p>
       <h2 className="datenschutz-abschnittstitel">9. Geltungsbereich dieser Datenschutzerklärung</h2>
       <p className="datenschutz-text">Diese Datenschutzerklärung gilt nicht nur für den Besuch unserer Website, sondern gleichermaßen für sämtliche weiteren von uns eingesetzten digitalen Kommunikations- und Informationskanäle, über die personenbezogene Daten verarbeitet werden. Dies umfasst insbesondere auch elektronische Kommunikationsdienste und Online-Präsenzen, die wir zur Information, Kontaktaufnahme und Interaktion mit Interessierten, Kunden und Geschäftspartnern nutzen.Die in dieser Erklärung beschriebenen Grundsätze zur Verarbeitung personenbezogener Daten, zu Rechten der betroffenen Personen sowie zu Speicher- und Löschfristen finden entsprechend Anwendung, unabhängig davon, über welchen Kommunikationsweg Sie mit uns in Kontakt treten.</p></div></section>
-    </>
+    </LocalizedContent>
   );
 }

@@ -10551,12 +10551,6 @@ body {
   box-shadow: 0 4px 20px #0f2a4514;
 }
 
-.massn-karte-karte:hover {
-  border-color: #5bb8e880;
-  transform: translate(0, -6px);
-  box-shadow: 0 24px 48px -18px #0d2a4a33;
-}
-
 .massn-foto-plakette-symbol {
   background-color: var(--_brand---accent--sky-blue);
   border-radius: 50%;

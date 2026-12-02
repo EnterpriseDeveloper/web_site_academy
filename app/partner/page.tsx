@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import "@/styles/pages/partner.css";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function PartnerPage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="partner-hero">
       <div className="partner-textcol">
       <p className="partner-eyebrow">Partner</p>
@@ -302,6 +303,6 @@ export default function PartnerPage() {
       <h2 data-reveal="fade" className="ptr-h2">Partner werden</h2>
       <p className="ptr-cta-text">Du möchtest mit der Bildungsakademie Kiel kooperieren? Wir freuen uns über den Austausch mit Institutionen, Unternehmen und Bildungsträgern, die unsere Werte teilen.</p>
       <a href="/kontakt" target="_blank" className="ptr-btn w-button">Kontakt aufnehmen</a></div></section>
-    </>
+    </LocalizedContent>
   );
 }

@@ -12,3 +12,66 @@ body {
 main#inhalt {
   display: block;
 }
+
+.site-language-switcher {
+  position: relative;
+  flex: none;
+}
+
+.site-language-switcher select {
+  max-inline-size: 7rem;
+  padding: 6px;
+  border: 1px solid var(--_brand---border--light);
+  border-radius: 8px;
+  background: var(--_brand---surface--white);
+  color: var(--_brand---primary--navy);
+}
+
+.site-language-label {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.site-language-status:not(:empty) {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-end: 0;
+  inline-size: max-content;
+  max-inline-size: 14rem;
+  padding: 8px;
+  border-radius: 8px;
+  background: var(--_brand---surface--white);
+  box-shadow: 0 4px 20px #0f2a4514;
+}
+
+.nav-mobile .site-language-switcher {
+  padding: 14px 8px;
+}
+
+.nav-mobile .site-language-switcher select {
+  inline-size: 100%;
+  max-inline-size: none;
+  min-block-size: 44px;
+}
+
+.nav-mobile .site-language-status:not(:empty) {
+  position: static;
+  display: block;
+  box-shadow: none;
+}
+
+button.start-karte-sprachkarte:enabled {
+  cursor: pointer;
+}
+
+button.start-karte-sprachkarte:disabled {
+  opacity: 0.6;
+  transform: none;
+}
+
+button.start-karte-sprachkarte[aria-pressed="true"] {
+  border: 1px solid var(--_brand---secondary--sky-blue);
+}

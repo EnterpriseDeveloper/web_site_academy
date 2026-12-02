@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import "@/styles/pages/deutschkurse.css";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function DeutschkursePage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="deutschkurs-hero">
       <div className="deutschkurs-textcol">
       <p className="deutschkurs-eyebrow">Deutschkurse</p>
@@ -96,6 +97,6 @@ export default function DeutschkursePage() {
       <h2 data-reveal="fade" className="deutsch-cta-titel">Bereit für deinen nächsten Schritt?</h2>
       <p className="deutsch-cta-text">Schreib uns — wir beraten dich zum passenden Kurs.</p>
       <a href="/kontakt" target="_blank" className="deutsch-knopf-primaer w-button">Kurs anfragen</a></div></section>
-    </>
+    </LocalizedContent>
   );
 }

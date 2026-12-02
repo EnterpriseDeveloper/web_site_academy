@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import "@/styles/pages/weiterbildung.css";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function WeiterbildungPage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="weiterbildung-hero">
       <div className="w-layout-blockcontainer weiterbildung-hero-text w-container">
       <p className="weiterb-eyebrow-glow-hero-text">Weiterbildung</p>
@@ -284,6 +285,6 @@ export default function WeiterbildungPage() {
       <h2 className="weiterb-cta-titel">Finde die Weiterbildung, die zu dir passt.</h2>
       <p className="weiterb-abschluss-hinweis-cta-text">Eine Finanzierung über einen Bildungsgutschein kann bei Vorliegen der individuellen Voraussetzungen möglich sein.</p>
       <a href="/kontakt" target="_blank" className="btn-primary-copy w-button">Jetzt beraten lassen</a></div></section>
-    </>
+    </LocalizedContent>
   );
 }

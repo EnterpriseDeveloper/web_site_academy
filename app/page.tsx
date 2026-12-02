@@ -1,6 +1,8 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { LanguageCards } from "@/components/LanguageSwitcher";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HeroScrollHint } from "@/components/HeroScrollHint";
 import "@/styles/pages/home.css";
@@ -17,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="hero-section start-hero-voll">
       <img src="/assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd.jpg" loading="lazy" sizes="100vw" srcSet="/assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd-p-500.jpg 500w, /assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd-p-800.jpg 800w, /assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd-p-1080.jpg 1080w, /assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd.jpg 1259w" alt="Stadtansicht von Kiel mit Rathausturm am Wasser – Bildungsakademie Kiel mit Deutschkursen und Weiterbildungen in Kiel und Hamburg" className="start-hero-bg" />
       <div className="start-hero-overlay"></div>
@@ -53,42 +55,12 @@ export default function HomePage() {
         label="Mehr entdecken"
         ariaLabel="Mehr entdecken: zu Wie wir dich unterstützen scrollen"
       /></section>
-      <section id="Flaggen-mit-Flyer" className="start-abschnitt">
+      <section id="sprachen" className="start-abschnitt">
       <div id="Flaggen" className="w-layout-blockcontainer container_startseite1 w-container">
       <div data-reveal="fade" className="section-header">
       <h2 className="start-abschnittstitel">Viele Sprachen. Eine gemeinsame Zukunft.</h2>
       <p className="text-flagge">Ob neue Arbeit, mehr Kompetenzen oder besseres Deutsch – bei der Bildungsakademie Kiel bist du richtig. Wir beraten dich persönlich, begleiten dich Schritt für Schritt und finden gemeinsam die Weiterbildung, den Kurs oder die Maßnahme, die zu dir passt.</p></div>
-      <div className="grid-4coll_2">
-      <a href="/assets/6aa32bf54ac2198a16112b38_bildungsakademie-kiel-infoflyer-deutsch.pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6aa326e1917c8ba260361240_bildungsakademie-kiel-flagge-deutschland-rund.svg" loading="lazy" width={50} height={50} alt="Flagge von Deutschland, rundes Icon" />
-      <p className="lang-card-native">Deutsch</p></a>
-      <a href="/assets/6aa32cc14d1ee4172893ccaf_bildungsakademie-kiel-infoflyer-englisch.pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6a90aa29d67a3dc510540819_englisch-uk.png" loading="lazy" width={50} height={50} alt="Englischen Info-Flyer der Bildungsakademie Kiel herunterladen – Flagge Großbritannien" srcSet="/assets/6a90aa29d67a3dc510540819_englisch-uk-p-500.png 500w, /assets/6a90aa29d67a3dc510540819_englisch-uk.png 512w" sizes="50px" />
-      <p className="lang-card-native">Englisch</p></a>
-      <a href="/assets/6aa32d1c4ac2198a1611916b_bildungsakademie-kiel-infoflyer-ukrainisch.pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6aa326e1386684f5dcca9300_bildungsakademie-kiel-flagge-ukraine-rund.svg" loading="lazy" width={50} height={50} alt="Flagge der Ukraine, rundes Icon" />
-      <p className="lang-card-native">Ukrainisch</p></a>
-      <a href="/assets/6aa32bde98279c97f1f519f1_bildungsakademie-kiel-infoflyer-arabisch.pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6aa326e172bc93cd4ece770e_bildungsakademie-kiel-flagge-aegypten-rund.svg" loading="lazy" width={50} height={50} alt="	Flagge von Ägypten, rundes Icon" />
-      <p className="lang-card-native">Arabisch</p></a>
-      <a href="/assets/6aa32c523508e4436c0a4434_bildungsakademie-kiel-infoflyer-farsi.pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6aa326e1d6babe334ab53b86_bildungsakademie-kiel-flagge-afghanistan-rund.svg" loading="lazy" width={50} height={50} alt="	Flagge von Afghanistan, rundes Icon" />
-      <p className="lang-card-native">Farsi/Dari</p></a>
-      <a href="/assets/6aa32c6751e8aa4b9aca7c12_bildungsakademie-kiel-infoflyer-russisch.pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6aa326e1b1f9e4df6664d085_bildungsakademie-kiel-flagge-russland-rund.svg" loading="lazy" width={50} height={50} alt="Flagge von Russland, rundes Icon" />
-      <p className="lang-card-native">Russisch</p></a>
-      <a href="/assets/6aa32de4734d3343bed61edf_bildungsakademie-kiel-infoflyer-tuerkisch.pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6aa326e1715372a3eed20662_bildungsakademie-kiel-flagge-tuerkei-rund.svg" loading="lazy" width={50} height={50} alt="	Flagge der Türkei, rundes Icon" />
-      <p className="lang-card-native">Türkisch</p></a>
-      <a href="/assets/6aa32c7ff80069ff53bb07ca_bildungsakademie-kiel-infoflyer-kurdisch.pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6aa32892c92f8ead947270ce_gemini-svg.svg" loading="lazy" width={50} height={50} alt="Flagge Kurdistans, rundes Icon" />
-      <p className="lang-card-native">Kurdisch</p></a>
-      <a href="/assets/6aa32cab9c122ff8b65a0096_bildungsakademie-kiel-infoflyer-franzoesisch.pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6aa329c7a5da4b1c9b14c1b6_gemini-svg-3.svg" loading="lazy" width={50} height={50} alt="Französischen Info-Flyer der Bildungsakademie Kiel herunterladen – Flagge Frankreich" />
-      <p className="lang-card-native">Französisch</p></a>
-      <a href="/assets/6aa32c90f84c2fa61ff810f2_bildungsakademie-kiel-infoflyer-armenisch..pdf" target="_blank" className="start-karte-sprachkarte w-inline-block">
-      <img src="/assets/6aa328ec2f0bb69c1fdd8bd0_gemini-svg-2.svg" loading="lazy" width={50} height={50} alt="Flagge Armenien Icon Rot, Blau und Gelb" />
-      <p className="lang-card-native">Armenisch</p></a></div></div></section>
+      <LanguageCards /></div></section>
       <section id="wie-wir-dich-unterstuetzen" className="start-abschnitt-hell">
       <div className="w-layout-blockcontainer startseite-unterst-tz w-container">
       <h2 data-reveal="fade" className="start-abschnittstitel">Wie wir dich unterstützen</h2>
@@ -214,6 +186,6 @@ export default function HomePage() {
       <h2 data-reveal="fade" className="start-cta-titel">Du Hast Fragen? Wir sind für dich da.</h2>
       <p className="start-cta-text">Ob Sprachkurs, Weiterbildung oder persönliche Beratung — unser Team hilft dir gerne weiter.</p>
       <a href="/kontakt" target="_blank" className="btn-primary_2 w-button">Kontakt aufnehmen</a></div></section>
-    </>
+    </LocalizedContent>
   );
 }

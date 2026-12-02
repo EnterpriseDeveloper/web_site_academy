@@ -1,5 +1,6 @@
 "use client";
 
+import { LocalizedContent } from "@/components/SiteTranslation";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -52,6 +53,7 @@ export function FaqAccordion() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
+    <LocalizedContent>
     <div className="faq-list">
       {FAQ_ITEMS.map((item, index) => {
         const open = openIndex === index;
@@ -92,5 +94,6 @@ export function FaqAccordion() {
         );
       })}
     </div>
+    </LocalizedContent>
   );
 }

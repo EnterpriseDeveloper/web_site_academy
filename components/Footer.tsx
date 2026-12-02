@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import Link from "next/link";
 import {
   EmailIcon,
@@ -15,6 +16,7 @@ import {
 
 export function Footer() {
   return (
+    <LocalizedContent>
     <div className="footer-wrap">
       <div className="w-layout-blockcontainer container-footer w-container">
         <div className="footer-grid">
@@ -37,7 +39,7 @@ export function Footer() {
                 <a
                   href={`mailto:${site.email}`}
                   className="email-hover-icon"
-                  aria-label={`E-Mail an ${site.email} senden`}
+                  aria-label="E-Mail senden"
                 >
                   <EmailIcon />
                 </a>
@@ -52,8 +54,8 @@ export function Footer() {
                 <a
                   href={`tel:${site.phoneTel}`}
                   className="phone-hover-icon"
-                  aria-label={`${site.name} anrufen: ${site.phoneDisplay}`}
-                  title={`Jetzt anrufen: ${site.phoneDisplay}`}
+                  aria-label="Bildungsakademie Kiel anrufen"
+                  title="Jetzt anrufen"
                 >
                   <PhoneIcon />
                 </a>
@@ -126,24 +128,18 @@ export function Footer() {
           </div>
 
           <div className="footer-col">
-            <p className="footer-heading">Weitere Flyer </p>
-            {moreFlyerLinks.map((item) =>
-              item.href === "#" ? (
-                <a key={item.label} href="#" className="footer-link footer-link-btn">
-                  {item.label}
-                </a>
-              ) : (
-                <a
-                  key={item.href}
-                  href={item.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="footer-link footer-link-btn"
-                >
-                  {item.label}
-                </a>
-              ),
-            )}
+            <p className="footer-heading">Weitere Flyer</p>
+            {moreFlyerLinks.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                target="_blank"
+                rel="noreferrer"
+                className="footer-link footer-link-btn"
+              >
+                {item.label}
+              </a>
+            ))}
             <img
               src={site.azavSeal}
               loading="lazy"
@@ -157,5 +153,6 @@ export function Footer() {
         </p>
       </div>
     </div>
+    </LocalizedContent>
   );
 }

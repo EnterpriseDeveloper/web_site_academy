@@ -1,3 +1,4 @@
+import { SiteTranslation } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -29,14 +30,16 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="de">
+    <html lang="de" dir="ltr">
       <head>
         <link rel="stylesheet" href={site.css} />
       </head>
       <body className="body" suppressHydrationWarning>
-        <Header />
-        <main id="inhalt">{children}</main>
-        <Footer />
+        <SiteTranslation>
+          <Header />
+          <main id="inhalt">{children}</main>
+          <Footer />
+        </SiteTranslation>
         <SiteEffects />
       </body>
     </html>

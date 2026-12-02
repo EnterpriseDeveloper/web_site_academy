@@ -50,7 +50,6 @@ export const mainNav: NavItem[] = [
       },
     ],
   },
-  { type: "link", href: "/kontakt", label: "Kontakt" },
 ];
 
 export const footerNav = [
@@ -116,7 +115,6 @@ export const moreFlyerLinks = [
     href: "/assets/6aad5302422e257774709f12_Flyer%20alle%20Ma%C3%9Fnahmen.pdf",
     label: "→ Flyer Maßnahmen",
   },
-  { href: "#", label: "→ Flyer Weiterbildung" },
 ] as const;
 
 export const pageMeta: Record<

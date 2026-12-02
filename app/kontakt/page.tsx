@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import "@/styles/pages/kontakt.css";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function KontaktPage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="kontakt-hero-abschnitt">
       <div className="w-layout-blockcontainer kontakt-container w-container">
       <div className="kontakt-hero-grid">
@@ -109,6 +110,6 @@ export default function KontaktPage() {
       <p className="kontakt-text-klein">Steindamm 91, 20099 Hamburg<br />‍</p>
       <div className="kontakt-knopfreihe">
       <a href="https://www.google.com/maps/search/?api=1&query=Steindamm+91%2C+20099+Hamburg" className="kontakt-knopf-schlicht">Route planen →</a></div></div></div></div></section>
-    </>
+    </LocalizedContent>
   );
 }

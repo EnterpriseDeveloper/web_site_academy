@@ -35,6 +35,22 @@ scripts/              # import + HTML→JSX helpers
 
 Contact forms post to `POST /api/contact`. Wire email/CRM inside `app/api/contact/route.ts`.
 
+## Site languages
+
+German copy lives in the pages and shared components. The English, Ukrainian,
+Arabic, Dari, Russian, Turkish, French, and Armenian dictionaries are stored in
+`public/translations/` and served with the site.
+The Kurmanji dictionary covers the home, German courses, and contact pages, plus
+shared navigation and form text. Missing translations fall back to German.
+No API key is required to display them. Add a language to `availableLanguages` in
+`lib/languages.ts` after its dictionary is ready.
+
+Run `npm run --silent translate:site -- --list` with Node.js 24 to extract the
+current German strings. To generate dictionaries with the optional Azure script,
+configure `AZURE_TRANSLATOR_KEY` and, for a regional resource,
+`AZURE_TRANSLATOR_REGION` in `.env.local`, then run `npm run translate:site`.
+Existing translations of unchanged strings are kept.
+
 ## Design CSS
 
 Visual styles come from the migrated Webflow stylesheet:

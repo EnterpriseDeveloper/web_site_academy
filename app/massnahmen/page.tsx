@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import "@/styles/pages/massnahmen.css";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function MassnahmenPage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="massn-hero">
       <div className="massn-hero-textcol">
       <p className="massn-eyebrow">Maßnahmen</p>
@@ -31,7 +32,7 @@ export default function MassnahmenPage() {
       <p className="trust-chip-text">✓ AZAV-zertifiziert</p></div></div>
       <div className="massn-hero-actions">
       <a href="/kontakt" target="_blank" className="massn-knopf-primaer w-button">Beratung anfragen</a>
-      <a href="/assets/6aad5302422e257774709f12_Flyer%20alle%20Ma%C3%9Fnahmen.pdf" target="_blank" className="massn-knopf-sekundaer w-button">Unsere Maßnahmen ansehen</a></div></div>
+      <a href="#aktivierungsmassnahmen" className="massn-knopf-sekundaer w-button">Unsere Maßnahmen ansehen</a></div></div>
       <div className="massn-hero-wrap">
       <div className="massn-hero-photo">
       <img src="/assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs.jpg" loading="lazy" sizes="(max-width: 1200px) 100vw, 1200px" srcSet="/assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs-p-500.jpg 500w, /assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs-p-800.jpg 800w, /assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs-p-1080.jpg 1080w, /assets/6aab1c131cb4064ba27d42f3_Gemini_Generated_Image_d9gsm6d9gsm6d9gs.jpg 1200w" alt="Persönliche Arbeitsmarktberatung im Rahmen einer Aktivierungsmaßnahme bei der Bildungsakademie Kiel" className="massn-hero-img" /></div>
@@ -47,48 +48,48 @@ export default function MassnahmenPage() {
       <h2 data-reveal="fade" className="massn-abschnittstitel-mittig">Unsere Aktivierungsmaßnahmen</h2>
       <p data-reveal="fade" className="massn-intro-links">Vier Maßnahmen, die dich je nach Ausgangslage gezielt beim Einstieg in Arbeit oder Ausbildung unterstützen — von der ersten Orientierung bis zur erfolgreichen Vermittlung.</p>
       <div className="massn-grid-4">
-      <a href="/assets/6ab3b2f6de7079bc5da26734_Vorstellung%20Arbeitgeberkontakt%20und%20Vermittlung.pdf" target="_blank" className="massn-karte-karte w-inline-block">
+      <div className="massn-karte-karte">
       <p className="massn-karten-symbol">▣</p>
       <h3 className="massn-kartentitel">Arbeitgeberkontakt & Vermittlung</h3>
       <p className="massn-karte-tag">40 UE · 5 Wochen</p>
-      <p className="massn-text-klein">Für Menschen, die bereits wissen, in welche berufliche Richtung sie gehen möchten und schon erste Unterlagen oder Erfahrungen mitbringen. Wir unterstützen gezielt bei der Stellensuche, optimieren den Bewerbungsprozess und begleiten aktiv bis zur erfolgreichen Vermittlung.</p></a>
-      <a href="/assets/6ab3a7bbab2acd4247c11ebf_BAK_Arbeitgeberkontakt_und_Vermittlung_PLUS_Flyer.pdf" target="_blank" className="massn-karte-karte w-inline-block">
+      <p className="massn-text-klein">Für Menschen, die bereits wissen, in welche berufliche Richtung sie gehen möchten und schon erste Unterlagen oder Erfahrungen mitbringen. Wir unterstützen gezielt bei der Stellensuche, optimieren den Bewerbungsprozess und begleiten aktiv bis zur erfolgreichen Vermittlung.</p></div>
+      <div className="massn-karte-karte">
       <p className="massn-karten-symbol">◐</p>
       <p className="massn-plus-tag">PLUS</p>
       <h3 className="massn-kartentitel">Arbeitgeberkontakt & Vermittlung PLUS</h3>
       <p className="massn-karte-tag">60 UE · 10 Wochen</p>
-      <p className="massn-text-klein">Für Menschen mit wenig Erfahrung, lückenhaften Unterlagen oder größerem Unterstützungsbedarf. Wir helfen Schritt für Schritt beim Aufbau aussagekräftiger Bewerbungsunterlagen, bei der Orientierung und bei der Vermittlung in den Arbeitsmarkt.</p></a>
-      <a href="/assets/6ab3b078f3f81f835e1edbaa_Vorstellung%20Orientierung%20und%20Heranfu%CC%88hrung.pdf" target="_blank" className="massn-karte-karte w-inline-block">
+      <p className="massn-text-klein">Für Menschen mit wenig Erfahrung, lückenhaften Unterlagen oder größerem Unterstützungsbedarf. Wir helfen Schritt für Schritt beim Aufbau aussagekräftiger Bewerbungsunterlagen, bei der Orientierung und bei der Vermittlung in den Arbeitsmarkt.</p></div>
+      <div className="massn-karte-karte">
       <p className="massn-karten-symbol">✦</p>
       <h3 className="massn-kartentitel">Orientierung & Heranführung</h3>
       <p className="massn-karte-tag">55 UE · 4 Wochen</p>
-      <p className="massn-text-klein">Für Menschen, die bereits eine ungefähre Richtung haben, aber noch mehr Klarheit und Struktur brauchen. Gemeinsam erkennen wir Stärken, entwickeln berufliche Ziele und bereiten den nächsten Schritt in Arbeit oder Ausbildung vor.</p></a>
-      <a href="/assets/6ab3b078f1cf3912145186d9_Vorstellung%20Orientierung%20und%20Heranfu%CC%88hrung%20PLUS.pdf" target="_blank" className="massn-karte-karte w-inline-block">
+      <p className="massn-text-klein">Für Menschen, die bereits eine ungefähre Richtung haben, aber noch mehr Klarheit und Struktur brauchen. Gemeinsam erkennen wir Stärken, entwickeln berufliche Ziele und bereiten den nächsten Schritt in Arbeit oder Ausbildung vor.</p></div>
+      <div className="massn-karte-karte">
       <p className="massn-karten-symbol">▲</p>
       <p className="massn-plus-tag">PLUS</p>
       <h3 className="massn-kartentitel">Orientierung & Heranführung PLUS</h3>
       <p className="massn-karte-tag">80 UE · 10 Wochen</p>
-      <p className="massn-text-klein">Für Menschen, die noch ganz am Anfang stehen, sich unsicher fühlen oder akute Unterstützung benötigen. Intensive Orientierung, Aufbau von Perspektiven und Begleitung bei den ersten Schritten in Richtung Arbeitsmarkt.</p></a></div></div></section>
+      <p className="massn-text-klein">Für Menschen, die noch ganz am Anfang stehen, sich unsicher fühlen oder akute Unterstützung benötigen. Intensive Orientierung, Aufbau von Perspektiven und Begleitung bei den ersten Schritten in Richtung Arbeitsmarkt.</p></div></div></div></section>
       <section className="massn-abschnitt">
       <div className="w-layout-blockcontainer g-container-massnahme w-container">
       <h2 data-reveal="fade" className="massn-h2-links">Unsere weiteren Maßnahmen</h2>
       <div className="text-body-massnahmen">Neben der klassischen Aktivierung bieten wir spezialisierte Maßnahmen für unterschiedliche Lebens- und Berufssituationen.</div>
       <div className="massn-grid-3">
-      <a href="/assets/6ab3b078072137ab5d50a5e0_Vorstellung%20GoBusiness.pdf" target="_blank" className="massn-karte-karte w-inline-block">
+      <div className="massn-karte-karte">
       <p className="massn-karten-symbol">◆</p>
       <h3 className="massn-kartentitel">GoBusiness</h3>
       <p className="massn-karte-tag">100 UE 8 Wochen</p>
-      <p className="massn-text-klein">Für Menschen mit Interesse an Selbstständigkeit oder unternehmerischen Perspektiven. Wir begleiten bei der Entwicklung einer Geschäftsidee, der Strukturierung erster Schritte, der Planung und der Vorbereitung auf dem Weg in die Selbstständigkeit.</p></a>
-      <a href="/assets/6ae0ae4ae7c8758eb81b422d_BIldungsakademie-kiel-ganzeinheitlichebetreuung-coaching.pdf" target="_blank" className="massn-karte-karte w-inline-block">
+      <p className="massn-text-klein">Für Menschen mit Interesse an Selbstständigkeit oder unternehmerischen Perspektiven. Wir begleiten bei der Entwicklung einer Geschäftsidee, der Strukturierung erster Schritte, der Planung und der Vorbereitung auf dem Weg in die Selbstständigkeit.</p></div>
+      <div className="massn-karte-karte">
       <p className="massn-karten-symbol">✎</p>
       <h3 className="massn-kartentitel">Ganzheitliche Betreuung</h3>
       <p className="massn-karte-tag">140 UE 16K · ab 25 Jahren</p>
-      <p className="massn-text-klein">Richtet sich an Menschen ab 25 Jahren im Bereich Alltagsbetreuung. Wir unterstützen individuell bei persönlichen Herausforderungen, bei der Stabilisierung des Alltags und bei Themen, die eine berufliche Integration erschweren — mit dem Ziel, Orientierung, Selbstständigkeit und Teilhabe nachhaltig zu stärken.</p></a>
-      <a href="/assets/6ab3b4119bc8acd65c8f0cd2_Vorstellung%20JobStabil%202.pdf" target="_blank" className="massn-karte-karte w-inline-block">
+      <p className="massn-text-klein">Richtet sich an Menschen ab 25 Jahren im Bereich Alltagsbetreuung. Wir unterstützen individuell bei persönlichen Herausforderungen, bei der Stabilisierung des Alltags und bei Themen, die eine berufliche Integration erschweren — mit dem Ziel, Orientierung, Selbstständigkeit und Teilhabe nachhaltig zu stärken.</p></div>
+      <div className="massn-karte-karte">
       <p className="massn-karten-symbol">⌂</p>
       <h3 className="massn-kartentitel">Jobstabil</h3>
       <p className="massn-karte-tag">56 UE · 16 Wochen</p>
-      <p className="massn-text-klein">Begleitet Menschen direkt im bestehenden Arbeitsverhältnis. Wir unterstützen im Arbeitsalltag, helfen bei Herausforderungen am Arbeitsplatz, beraten bei Veränderungen oder Konflikten und tragen dazu bei, Beschäftigung langfristig zu sichern.</p></a></div>
+      <p className="massn-text-klein">Begleitet Menschen direkt im bestehenden Arbeitsverhältnis. Wir unterstützen im Arbeitsalltag, helfen bei Herausforderungen am Arbeitsplatz, beraten bei Veränderungen oder Konflikten und tragen dazu bei, Beschäftigung langfristig zu sichern.</p></div></div>
       <div data-reveal="fade" className="massn-info-box">
       <p className="massn-karten-symbol">ⓘ</p>
       <div>
@@ -127,6 +128,6 @@ export default function MassnahmenPage() {
       <h2 data-reveal="fade" className="massn-cta-titel">Bereit für deinen nächsten Schritt?</h2>
       <p className="massn-cta-text">Sprich mit uns — wir beraten dich persönlich und finden gemeinsam die passende Maßnahme für dich. Mit AVGS/Bildungsgutschein 100 % kostenfrei.</p>
       <a href="/kontakt" className="massn-knopf-primaer-2 w-button">Kontakt aufnehmen</a></div></section>
-    </>
+    </LocalizedContent>
   );
 }

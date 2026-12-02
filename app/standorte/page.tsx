@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import "@/styles/pages/standorte.css";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function StandortePage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="standorte-abschnitt">
       <div className="w-layout-blockcontainer standorte-container w-container">
       <p id="standorte-seite-Standorte" className="standorte-hero-text">Standorte</p>
@@ -87,6 +88,6 @@ export default function StandortePage() {
       <h2 data-reveal="fade" className="standorte-cta-titel">Noch Fragen zu unseren Standorten?</h2>
       <p className="standorte-cta-text">Wir helfen dir gerne, den passenden Standort für dich zu finden.</p>
       <a href="#" className="standorte-knopf-primaer w-button">Kontakt aufnehmen</a></div></section>
-    </>
+    </LocalizedContent>
   );
 }

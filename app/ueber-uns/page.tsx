@@ -1,3 +1,4 @@
+import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
 import { HeroScrollHint } from "@/components/HeroScrollHint";
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function UeberUnsPage() {
   return (
-    <>
+    <LocalizedContent>
       <section className="ueber-hero-bereich">
       <img src="/assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336.jpg" loading="lazy" width={3000} height={420} alt="Beleuchtete Stadtansicht mit Turm am Wasser bei Nacht – Bildungsakademie Kiel in Kiel und Hamburg" srcSet="/assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-500.jpg 500w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-800.jpg 800w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-1080.jpg 1080w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-1600.jpg 1600w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-2000.jpg 2000w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336.jpg 2551w" sizes="100vw" className="ueber-hero-bild" />
       <div className="ueber-hero-schleier"></div>
@@ -94,6 +95,6 @@ export default function UeberUnsPage() {
       <h2 data-reveal="fade" className="ueber-cta-titel">Du möchtest uns kennenlernen?</h2>
       <p className="ueber-cta-text">Ob Frage zu einem Kurs oder persönliches Gespräch — wir sind für dich da.</p>
       <a href="/kontakt" target="_blank" className="ueber-knopf-primaer w-button">Kontakt aufnehmen</a></div></section>
-    </>
+    </LocalizedContent>
   );
 }
