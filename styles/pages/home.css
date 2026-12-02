@@ -1,15 +1,83 @@
-/* FAQ accordion: open state needs an explicit height (closed uses max-height: 0) */
-.start-text-klein-faq-antwort.is-open {
-  max-height: 640px;
+.grid_startseite1 a.start-karte {
+  color: inherit;
 }
 
-.start-kartentitel-faq-frage {
-  display: block;
+.grid_startseite1 a.start-karte:focus-visible {
+  outline: 2px solid var(--_brand---primary--navy);
+  outline-offset: 4px;
+}
+
+.grid_startseite1 .start-karte .start-knopf-schlicht {
+  text-decoration: underline;
+}
+
+.grid_startseite1 .start-karte:is(:hover, :focus-visible) .start-knopf-schlicht {
+  color: var(--_brand---secondary--sky-blue);
+}
+
+.start-karte-faq-karte[data-faq-managed] {
+  padding: 0;
+}
+
+.faq-heading {
+  margin: 0;
+}
+
+.faq-trigger {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
   width: 100%;
   background: none;
   border: 0;
-  padding-left: 0;
+  border-radius: 20px;
+  padding: 32px;
+  color: var(--_brand---text--primary);
+  font-family: var(--_brand---font--body);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.35;
   text-align: left;
+  cursor: pointer;
+}
+
+.faq-indicator {
+  flex: none;
+  color: var(--_brand---accent--sky-blue);
+  font-size: 24px;
+  line-height: 1;
+  transition: transform .25s;
+}
+
+.faq-trigger:focus-visible {
+  outline: 2px solid var(--_brand---primary--navy);
+  outline-offset: -4px;
+}
+
+.faq-trigger[aria-expanded="true"] {
+  padding-bottom: 14px;
+  color: var(--_brand---accent--sky-blue);
+}
+
+.faq-trigger[aria-expanded="true"] .faq-indicator {
+  transform: rotate(45deg);
+}
+
+@media (max-width: 767px) {
+  .faq-trigger {
+    font-size: 22px;
+  }
+}
+
+.start-karte-faq-karte[data-faq-managed] .faq-answer {
+  margin-inline: 32px;
+}
+
+.start-karte-faq-karte[data-faq-managed] .faq-answer.is-open {
+  max-height: 640px;
+  margin-top: 0;
+  padding-bottom: 32px;
 }
 
 .faq-antwort-knopf {

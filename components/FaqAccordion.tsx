@@ -61,22 +61,21 @@ export function FaqAccordion() {
             data-faq-managed="true"
             className={`start-karte-faq-karte faq-item${open ? " is-open" : ""}`}
           >
-            <h3
-              role="button"
-              tabIndex={0}
-              className={`start-kartentitel-faq-frage faq-question${open ? " is-open" : ""}`}
-              aria-expanded={open}
-              onClick={() => setOpenIndex(open ? null : index)}
-              onKeyDown={(event) => {
-                if (event.key === "Enter" || event.key === " ") {
-                  event.preventDefault();
-                  setOpenIndex(open ? null : index);
-                }
-              }}
-            >
-              {item.question}
+            <h3 className="faq-heading">
+              <button
+                type="button"
+                className="faq-trigger"
+                aria-expanded={open}
+                aria-controls={`faq-answer-${index}`}
+                onClick={() => setOpenIndex(open ? null : index)}
+              >
+                <span>{item.question}</span>
+                <span className="faq-indicator" aria-hidden="true">+</span>
+              </button>
             </h3>
             <div
+              id={`faq-answer-${index}`}
+              inert={!open}
               className={`start-text-klein-faq-antwort faq-answer${open ? " is-open" : ""}`}
             >
               <p>{item.answer}</p>

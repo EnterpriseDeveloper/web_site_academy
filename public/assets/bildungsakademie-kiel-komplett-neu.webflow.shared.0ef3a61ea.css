@@ -4262,7 +4262,7 @@ body {
   box-shadow: 0 4px 20px #0f2a4514;
 }
 
-.ptr-card-2:hover {
+.ptr-card-2:not(.start-partner-logo):hover {
   transform: translate(0, -3px);
 }
 
@@ -4304,11 +4304,6 @@ body {
   justify-content: center;
   align-items: center;
   display: flex;
-}
-
-.ptr-card-2.start-partner-logo:hover {
-  transform: translate3d(0, -6px, 0);
-  box-shadow: 0 16px 36px #0f2a4529;
 }
 
 .image-8 {
@@ -11322,10 +11317,6 @@ body {
   transition-timing-function: ease;
   display: flex;
   box-shadow: 0 4px 20px #0f2a4514;
-}
-
-.start-vorteil-karte:hover {
-  transform: translateY(-4px);
 }
 
 .start-formular-feld {
