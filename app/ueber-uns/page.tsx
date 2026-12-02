@@ -52,13 +52,9 @@ export default function UeberUnsPage() {
       <p className="ueber-plakette-text">Unsere Haltung</p></div>
       <h2 className="h2-leitbild">Unser Leitbild</h2>
       <p className="text-leitbild">Unsere Vision und Mission<br />Die Bildungsakademie Kiel verfolgt die Vision, arbeitsuchenden Menschen – unabhängig von Herkunft, Alter, Bildungsstand oder Sprachkenntnissen – eine echte Chance auf nachhaltige Integration in den ersten Arbeitsmarkt oder in die schulische Bildung zu ermöglichen. Unsere Mission ist es, mit modernen Bildungsangeboten, individueller Betreuung und praxisorientierter Qualifizierung Menschen zu befähigen, ihr berufliches und gesellschaftliches Leben eigenständig und erfolgreich zu gestalten.<br />Wir glauben daran, dass jeder Mensch Stärken und Potenziale besitzt, die erkannt, gefördert und entfaltet werden können. Wir geben den Raum, um ihre Kompetenzen zu erweitern – unabhängig von äußeren und sozialen Umständen.</p>
-      <div className="tab-row">
-      <p data-tab="mission" role="button" tabIndex={0} className="tab-pill">Unsere Mission</p>
-      <p data-tab="vision" role="button" tabIndex={0} className="tab-pill">Unsere Vision</p>
-      <p data-tab="ziel" role="button" tabIndex={0} className="tab-pill">Unser Anspruch</p></div>
-      <p data-panel="mission" className="tab-panel is-active">Wir schaffen echten Zugang zu Sprache und Bildung — persönlich, praxisnah und auf Augenhöhe. Jede Beratung beginnt bei uns mit Zuhören, nicht mit einem Formular.</p>
-      <p data-panel="vision" className="tab-panel">Wir wünschen uns eine Zukunft, in der Herkunft oder Sprache nie über die berufliche Chance eines Menschen entscheiden. Bildung soll ein Weg sein, den wirklich jede und jeder gehen kann.</p>
-      <p data-panel="ziel" className="tab-panel">Unser Anspruch: Jede Teilnehmerin und jeder Teilnehmer verlässt uns mit einer klaren nächsten Perspektive — ob Kursabschluss, Weiterbildung oder der nächste Schritt Richtung Arbeit.</p></div></div></div></section>
+      <p className="text-leitbild">Wir schaffen echten Zugang zu Sprache und Bildung — persönlich, praxisnah und auf Augenhöhe. Jede Beratung beginnt bei uns mit Zuhören, nicht mit einem Formular.</p>
+      <p className="text-leitbild">Wir wünschen uns eine Zukunft, in der Herkunft oder Sprache nie über die berufliche Chance eines Menschen entscheiden. Bildung soll ein Weg sein, den wirklich jede und jeder gehen kann.</p>
+      <p className="text-leitbild">Unser Anspruch: Jede Teilnehmerin und jeder Teilnehmer verlässt uns mit einer klaren nächsten Perspektive — ob Kursabschluss, Weiterbildung oder der nächste Schritt Richtung Arbeit.</p></div></div></div></section>
       <section className="ueber-abschnitt">
       <div className="w-layout-blockcontainer ueber-container w-container">
       <h2 data-reveal="fade" className="ueber-abschnittstitel-mittig">Wofür wir stehen</h2>

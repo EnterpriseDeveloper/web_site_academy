@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HeroScrollHint } from "@/components/HeroScrollHint";
@@ -92,26 +93,26 @@ export default function HomePage() {
       <div className="w-layout-blockcontainer startseite-unterst-tz w-container">
       <h2 data-reveal="fade" className="start-abschnittstitel">Wie wir dich unterstützen</h2>
       <div className="grid_startseite1">
-      <div data-reveal="up" className="start-karte">
+      <Link href="/deutschkurse" aria-labelledby="support-deutschkurse" data-reveal="up" className="start-karte">
       <p className="start-karten-symbol">DE</p>
       <h3 className="start-kartentitel">Deutsch lernen</h3>
       <p className="start-text-klein">Sprachkurse für jedes Niveau — vom ersten Wort bis zur Prüfungsvorbereitung.<br />‍</p>
-      <a href="/deutschkurse" target="_blank" className="start-knopf-schlicht">Deutschkurse entdecken →</a></div>
-      <div data-reveal-delay="90" data-reveal="up" className="start-karte">
+      <span id="support-deutschkurse" className="start-knopf-schlicht">Deutschkurse entdecken →</span></Link>
+      <Link href="/massnahmen" aria-labelledby="support-massnahmen" data-reveal-delay="90" data-reveal="up" className="start-karte">
       <p className="start-karten-symbol">✓</p>
       <h3 className="start-kartentitel">Maßnahmen</h3>
       <p className="start-text-klein">AZAV-zertifizierte Aktivierungs- und Vermittlungsmaßnahmen — kostenfrei mit AVGS<br />‍</p>
-      <a href="/massnahmen" target="_blank" className="start-knopf-schlicht">Maßnahmen entdecken →</a></div>
-      <div data-reveal-delay="180" data-reveal="up" className="start-karte">
+      <span id="support-massnahmen" className="start-knopf-schlicht">Maßnahmen entdecken →</span></Link>
+      <Link href="/weiterbildung" aria-labelledby="support-weiterbildung" data-reveal-delay="180" data-reveal="up" className="start-karte">
       <p className="start-karten-symbol">↗</p>
       <h3 className="start-kartentitel">Weiterbildung</h3>
       <p className="start-text-klein">Neue Kompetenzen für deine persönliche und berufliche Entwicklung.<br />‍<br />‍</p>
-      <a href="#" className="start-knopf-schlicht">Weiterbildungen entdecken →</a></div>
-      <div data-reveal-delay="270" data-reveal="up" className="start-karte">
+      <span id="support-weiterbildung" className="start-knopf-schlicht">Weiterbildungen entdecken →</span></Link>
+      <Link href="/kontakt" aria-labelledby="support-kontakt" data-reveal-delay="270" data-reveal="up" className="start-karte">
       <p className="start-karten-symbol">❤</p>
       <h3 className="start-kartentitel">Beratung</h3>
       <p className="start-text-klein">Individuelle Beratung — wir finden gemeinsam den passenden Weg für dich.<br /><br />‍</p>
-      <a href="/kontakt" target="_blank" className="start-knopf-schlicht">Beratung anfragen →</a></div></div></div></section>
+      <span id="support-kontakt" className="start-knopf-schlicht">Beratung anfragen →</span></Link></div></div></section>
       <section className="start-abschnitt-hell">
       <div className="w-layout-blockcontainer container_warum w-container">
       <h2 data-reveal="fade" className="start-abschnittstitel-mittig">Warum Bildungsakademie Kiel?</h2>
