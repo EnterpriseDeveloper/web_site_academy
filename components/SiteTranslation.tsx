@@ -108,13 +108,12 @@ const textAttributes = ["alt", "title", "aria-label", "placeholder", "label", "a
 
 function localize(node: ReactNode, dictionary: Dictionary): ReactNode {
   if (typeof node === "string") return translate(node, dictionary);
-  if (Array.isArray(node)) return node.map((child) => localize(child, dictionary));
+  if (Array.isArray(node)) return Children.map(node, (child) => localize(child, dictionary));
   if (!isValidElement<Record<string, unknown>>(node)) {
     if (!node || typeof node !== "object") return node;
     // React can defer parts of the server JSX tree during streaming.
-    const children: ReactNode[] = [];
-    Children.forEach(node, (child) => children.push(child === node ? child : localize(child, dictionary)));
-    return children.length === 1 ? children[0] : children;
+    const children = Children.map(node, (child) => child === node ? child : localize(child, dictionary));
+    return children?.length === 1 ? children[0] : children;
   }
   const { props } = node;
   if (props.translate === "no") return node;
@@ -139,5 +138,6 @@ function localize(node: ReactNode, dictionary: Dictionary): ReactNode {
 
 export function LocalizedContent({ children }: { children: ReactNode }) {
   const { selection } = useSiteTranslation();
-  return selection.code === "de" ? children : localize(children, selection.dictionary);
+  // Use the same keys with the empty German dictionary and translated dictionaries.
+  return localize(children, selection.dictionary);
 }
