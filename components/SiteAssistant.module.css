@@ -1,0 +1,311 @@
+.widget {
+  --navy: #0d2a4a;
+  --blue: #0051d5;
+  --surface: #f8f9ff;
+  --border: #c4c6cf;
+  position: fixed;
+  z-index: 1100;
+  right: max(1.5rem, env(safe-area-inset-right));
+  bottom: max(1.5rem, env(safe-area-inset-bottom));
+  display: flex;
+  width: min(25rem, calc(100vw - 3rem));
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+  color: #0d1c2e;
+  font: 400 0.875rem/1.45 Lato, system-ui, sans-serif;
+  pointer-events: none;
+}
+
+.widget p,
+.widget h2 {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.widget button,
+.widget a,
+.widget input {
+  font: inherit;
+}
+
+.widget :where(button, a, input):focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.widget button:enabled { cursor: pointer; }
+.widget button:disabled { opacity: 0.6; }
+
+.panel {
+  display: flex;
+  width: 100%;
+  max-height: min(36rem, calc(100dvh - 6.25rem));
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 16px 42px #0d2a4a33;
+  pointer-events: auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--navy);
+  color: white;
+}
+
+.logo {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  place-items: center;
+  border-radius: 12px;
+  background: white;
+}
+
+.logo img { object-fit: contain; }
+.heading { min-width: 0; flex: 1; }
+
+.title,
+.subtitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.title h2 { font-size: 1rem; font-weight: 700; }
+.subtitle { color: #eaf1ff !important; }
+.subtitle span,
+.launcherDot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: #afc8f0;
+}
+
+.badge {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #2563eb;
+  font: 700 0.7rem/1.45 ui-monospace, monospace;
+}
+
+.close,
+.send {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--navy);
+  color: white;
+}
+
+.widget .close {
+  background: #233144;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.messages {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  gap: 12px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 16px;
+  background: var(--surface);
+}
+
+.turn { display: grid; gap: 12px; }
+.assistantRow { display: flex; align-items: flex-start; gap: 10px; }
+.userRow { display: flex; justify-content: flex-end; }
+
+.avatar {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: none;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--navy);
+  color: white;
+}
+
+.assistantBubble,
+.userBubble {
+  max-width: 86%;
+  padding: 10px 14px;
+  overflow-wrap: anywhere;
+  border: 1px solid #e0e2eb;
+  border-radius: 20px 20px 20px 6px;
+  background: white;
+}
+
+.widget .userBubble {
+  border-color: var(--navy);
+  border-radius: 20px 6px 20px 20px;
+  background: var(--navy);
+  color: white;
+}
+
+.widget .source {
+  display: inline-block;
+  margin-top: 5px;
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.waiting { padding-left: 38px; }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 16px 12px;
+  border-bottom: 1px solid #e0e2eb;
+  background: var(--surface);
+}
+
+.actions button,
+.actions a {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: white;
+  color: var(--navy);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.handoff {
+  padding-top: 10px;
+  border-top: 1px solid #e0e2eb;
+  background: var(--surface);
+}
+
+.handoff p { padding: 0 16px 8px; }
+.actions .call { border-color: var(--navy); background: var(--navy); color: white; }
+
+.form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+}
+
+.form input {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: inherit;
+}
+
+.widget .launcher {
+  position: relative;
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border: 2px solid #afc8f0;
+  border-radius: 999px;
+  background: var(--navy);
+  box-shadow: 0 0 0 1px var(--navy), 0 8px 22px #0d2a4a33;
+  color: white;
+  font-weight: 700;
+  pointer-events: auto;
+}
+
+.launcher svg { color: #afc8f0; }
+.launcherDot { background: #6094ff; }
+
+.helpPrompt {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 10px);
+  width: max-content;
+  max-width: min(16rem, calc(100vw - 3rem));
+  padding: 6px 12px;
+  border: 1px solid #afc8f0;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 14px #0d2a4a26;
+  color: var(--navy);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.helpPrompt::after {
+  position: absolute;
+  right: 20px;
+  bottom: -5px;
+  width: 8px;
+  height: 8px;
+  border-right: 1px solid #afc8f0;
+  border-bottom: 1px solid #afc8f0;
+  background: white;
+  content: "";
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .launcher[aria-expanded="false"] {
+    animation: launcherBounce 24s 6s infinite;
+  }
+
+  .launcher:is(:hover, :focus-within) {
+    transform: none !important;
+  }
+
+  .helpPrompt {
+    animation: showHelpPrompt 24s 6s infinite;
+  }
+}
+
+@keyframes launcherBounce {
+  0%, 3%, 100% { transform: translateY(0); }
+  1.25% { transform: translateY(-8px); }
+}
+
+@keyframes showHelpPrompt {
+  0%, 16%, 100% { opacity: 0; }
+  1.25%, 14% { opacity: 1; }
+}
+
+.widget :is(.launcher, .close, .send):hover:enabled { background: var(--blue); }
+.actions :is(button:enabled, a):hover { border-color: var(--blue); }
+.actions .call:hover { background: var(--blue); }
+
+@media (max-width: 480px) {
+  .widget {
+    right: max(0.75rem, env(safe-area-inset-right));
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    width: calc(100vw - 1.5rem);
+    max-width: 25rem;
+  }
+
+  .panel { max-height: calc(100dvh - 5.25rem); }
+  .form input { font-size: 1rem; }
+}

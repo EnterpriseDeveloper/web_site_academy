@@ -51,6 +51,20 @@ configure `AZURE_TRANSLATOR_KEY` and, for a regional resource,
 `AZURE_TRANSLATOR_REGION` in `.env.local`, then run `npm run translate:site`.
 Existing translations of unchanged strings are kept.
 
+## Site assistant
+
+Create a secret key in [OpenAI Platform](https://platform.openai.com/api-keys).
+Add it to `.env.local` in the project root and restart `npm run dev`.
+
+```dotenv
+OPENAI_API_KEY=your_openai_project_key
+```
+
+The key is server-only. For a Vercel deployment, add the same variable to the
+deployment environment and redeploy. The default model is `gpt-6-luna`.
+The search index is generated from the site pages and FAQ when development
+starts and before production builds.
+
 ## Design CSS
 
 Visual styles come from the migrated Webflow stylesheet:

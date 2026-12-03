@@ -151,7 +151,7 @@ export default function HomePage() {
       <img src="/assets/6a8ef2d42416d147d6c7e4e1_Partner.BAK.Bildungsakademie-kiel.Jobcenter.svg" loading="lazy" alt="Ein Logo vom Jobcenter, welches ein Partner von Bildungsakademie Kiel ist" className="image-8" /></div>
       <div id="w-node-_48eb030e-29a8-92d8-0bd8-26e6e2d8aa4d-2c057fe4" className="ptr-card-2 start-partner-logo">
       <img src="/assets/6aa326fbca80b6c7ff369bac_bildungsakademie-kiel-partner-logo-bundesagentur-fuer-arbeit.svg" loading="lazy" alt="Einen Logo von der Bundesagentur für Arbeit, welches ein Partner von der Bildungsakademie Kiel ist" className="image-6" /></div></div></div></section>
-      <section className="start-abschnitt">
+      <section id="faq" className="start-abschnitt">
       <div className="w-layout-blockcontainer g-container_startseite1 w-container">
       <h2 data-reveal="fade" className="start-abschnittstitel-mittig">Häufige Fragen</h2>
       <FaqAccordion /></div></section>
