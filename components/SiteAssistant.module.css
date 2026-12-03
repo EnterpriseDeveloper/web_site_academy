@@ -196,13 +196,48 @@
 }
 
 .handoff {
-  padding-top: 10px;
-  border-top: 1px solid #e0e2eb;
+  display: grid;
+  gap: 8px;
+  padding: 12px 16px;
+  border-block: 1px solid #e0e2eb;
   background: var(--surface);
 }
 
-.handoff p { padding: 0 16px 8px; }
-.actions .call { border-color: var(--navy); background: var(--navy); color: white; }
+.handoffPhone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.handoffPhone svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: var(--navy);
+}
+
+.widget .handoffPhone a {
+  display: inline-block;
+  color: var(--navy);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.widget .handoffForm {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.widget .handoffForm:hover { background: var(--blue); }
 
 .form {
   display: flex;
@@ -296,7 +331,6 @@
 
 .widget :is(.launcher, .close, .send):hover:enabled { background: var(--blue); }
 .actions :is(button:enabled, a):hover { border-color: var(--blue); }
-.actions .call:hover { background: var(--blue); }
 
 @media (max-width: 480px) {
   .widget {

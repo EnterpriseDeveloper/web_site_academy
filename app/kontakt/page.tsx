@@ -41,7 +41,7 @@ export default function KontaktPage() {
       <div className="kontakt-hero-card-line-3"></div>
       <div className="kontakt-hero-chip">
       <p className="paragraph">Wir melden uns schnell</p></div></div></div></div></div></section>
-      <section className="kontakt-abschnitt-hell">
+      <section id="kontaktformular" className="kontakt-abschnitt-hell">
       <div className="w-layout-blockcontainer kontakt-container w-container">
       <h1 data-reveal="fade" className="kontakt-banner-title-haupttitel">Kontaktformular</h1>
       <p className="text-body-kontakt section-lead-copy">Du hast Fragen zu unseren Kursen, möchtest dich beraten lassen oder suchst das passende Bildungsangebot?<br />Schreib uns, unser Team hilft dir gerne weiter.</p>

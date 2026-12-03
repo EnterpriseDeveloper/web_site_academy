@@ -6,6 +6,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { assistantCopy, assistantHelpPrompt } from "@/lib/assistant-copy";
 import type { Language } from "@/lib/languages";
 import { site } from "@/lib/site";
+import { PhoneIcon } from "./icons";
 import { useSiteTranslation } from "./SiteTranslation";
 import styles from "./SiteAssistant.module.css";
 
@@ -32,8 +33,8 @@ function AssistantIcon({ size = 17 }: { size?: number }) {
 export function SiteAssistant() {
   const { selection, showLanguagePrompt } = useSiteTranslation();
   const language = selection.code;
-  const [title, subtitle, greeting, placeholder, send, close, courses, locations, consultation,
-    source, phone, contact, handoff, , , waiting] = assistantCopy[language];
+  const [title, subtitle, greeting, placeholder, send, close, programs, locations, consultation,
+    source, phoneLabel, contact, handoff, , , waiting, feedbackForm] = assistantCopy[language];
   const [open, setOpen] = useState(false);
   const [draft, setDraft] = useState("");
   const [turns, setTurns] = useState<Turn[]>([]);
@@ -125,7 +126,7 @@ export function SiteAssistant() {
                         <p dir="auto">{reply === "unavailable" ? unavailable : reply.status === "contact" ? noAnswer : reply.answer}</p>
                         {reply !== "unavailable" && (
                           <Link className={styles.source} href={reply.href} onNavigate={minimize}>
-                            {reply.status === "contact" ? contact : source} →
+                            {reply.status === "contact" ? contact : reply.href === "/massnahmen" ? programs : source} →
                           </Link>
                         )}
                       </div>
@@ -140,14 +141,18 @@ export function SiteAssistant() {
           {showContact ? (
             <div className={styles.handoff}>
               <p dir="auto">{handoff}</p>
-              <div className={styles.actions}>
-                <a className={styles.call} href={`tel:${site.phoneTel}`}>{phone}</a>
-                <Link href="/kontakt" onNavigate={minimize}>{contact} →</Link>
-              </div>
+              <p className={styles.handoffPhone}>
+                <PhoneIcon />
+                <span>{phoneLabel}{": "}<a href={`tel:${site.phoneTel}`} dir="ltr">{site.phoneDisplay}</a></span>
+              </p>
+              <Link className={styles.handoffForm} href="/kontakt#kontaktformular" onNavigate={minimize}>
+                <span dir="auto">{feedbackForm}</span>
+                <span aria-hidden="true">→</span>
+              </Link>
             </div>
           ) : (
             <div className={styles.actions}>
-              <button type="button" disabled={loading} onClick={() => void ask(courses)}>{courses}</button>
+              <Link href="/massnahmen" onNavigate={minimize}>{programs}</Link>
               <button type="button" disabled={loading} onClick={() => void ask(locations)}>{locations}</button>
               <Link href="/kontakt" onNavigate={minimize}>{consultation}</Link>
             </div>
