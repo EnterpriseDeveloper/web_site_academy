@@ -153,7 +153,7 @@ export function SiteAssistant() {
           ) : (
             <div className={styles.actions}>
               <Link href="/massnahmen" onNavigate={minimize}>{programs}</Link>
-              <button type="button" disabled={loading} onClick={() => void ask(locations)}>{locations}</button>
+              <Link href="/#standorte" onNavigate={minimize}>{locations}</Link>
               <Link href="/kontakt" onNavigate={minimize}>{consultation}</Link>
             </div>
           )}

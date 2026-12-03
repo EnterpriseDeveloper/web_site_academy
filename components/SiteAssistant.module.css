@@ -180,7 +180,6 @@
   background: var(--surface);
 }
 
-.actions button,
 .actions a {
   display: inline-flex;
   min-height: 32px;
@@ -330,7 +329,7 @@
 }
 
 .widget :is(.launcher, .close, .send):hover:enabled { background: var(--blue); }
-.actions :is(button:enabled, a):hover { border-color: var(--blue); }
+.actions a:hover { border-color: var(--blue); }
 
 @media (max-width: 480px) {
   .widget {
