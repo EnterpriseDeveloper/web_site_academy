@@ -13,17 +13,20 @@ import {
   type ReactNode,
 } from "react";
 import { usePathname } from "next/navigation";
-import { availableLanguages, languages, messageKey, type Dictionary, type Language } from "@/lib/languages";
+import { availableLanguages, messageKey, type Dictionary, type Language } from "@/lib/languages";
 import { pageMeta } from "@/lib/site";
 
 const storageKey = "bak-language";
+const promptSeenKey = "bak-language-prompt-seen";
 type Selection = { code: Language; dictionary: Dictionary };
 
 const TranslationContext = createContext<{
   selection: Selection;
   pending: Language | null;
   failed: boolean;
-  selectLanguage: (code: Language) => Promise<void>;
+  selectLanguage: (code: Language) => Promise<boolean>;
+  showLanguagePrompt: boolean;
+  dismissLanguagePrompt: () => void;
 } | null>(null);
 
 export function SiteTranslation({ children }: { children: ReactNode }) {
@@ -31,11 +34,12 @@ export function SiteTranslation({ children }: { children: ReactNode }) {
   const [selection, setSelection] = useState<Selection>({ code: "de", dictionary: {} });
   const [pending, setPending] = useState<Language | null>(null);
   const [failed, setFailed] = useState(false);
+  const [showLanguagePrompt, setShowLanguagePrompt] = useState(false);
   const sequence = useRef(0);
   const catalogs = useRef<Partial<Record<Language, Dictionary>>>({ de: {} });
 
   const selectLanguage = useCallback(async (code: Language) => {
-    if (!availableLanguages.includes(code)) return;
+    if (!availableLanguages.includes(code)) return false;
     const request = ++sequence.current;
     setFailed(false);
     setPending(code);
@@ -48,33 +52,40 @@ export function SiteTranslation({ children }: { children: ReactNode }) {
         dictionary = await response.json() as Dictionary;
         catalogs.current[code] = dictionary;
       }
-      if (request !== sequence.current) return;
+      if (request !== sequence.current) return false;
       setSelection({ code, dictionary });
       try {
         localStorage.setItem(storageKey, code);
       } catch {
         // A blocked browser storage does not prevent changing languages.
       }
+      return true;
     } catch {
       if (request === sequence.current) setFailed(true);
+      return false;
     } finally {
       if (request === sequence.current) setPending(null);
     }
   }, []);
 
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem(storageKey);
-      const language = languages.find(({ code }) => code === saved);
-      if (language && language.code !== "de") {
-        const timer = window.setTimeout(() => {
-          if (sequence.current === 0) void selectLanguage(language.code);
-        }, 0);
-        return () => window.clearTimeout(timer);
+    const timer = window.setTimeout(() => {
+      if (sequence.current !== 0) return;
+      try {
+        const saved = localStorage.getItem(storageKey);
+        const language = availableLanguages.find((code) => code === saved);
+        if (language) {
+          if (language !== "de") void selectLanguage(language);
+          return;
+        }
+        if (localStorage.getItem(promptSeenKey)) return;
+        localStorage.setItem(promptSeenKey, "1");
+      } catch {
+        // The prompt still works when browser storage is unavailable.
       }
-    } catch {
-      // German is the default when browser storage is unavailable.
-    }
+      setShowLanguagePrompt(true);
+    }, 0);
+    return () => window.clearTimeout(timer);
   }, [selectLanguage]);
 
   useEffect(() => {
@@ -84,7 +95,14 @@ export function SiteTranslation({ children }: { children: ReactNode }) {
   }, [selection, pathname]);
 
   return (
-    <TranslationContext.Provider value={{ selection, pending, failed, selectLanguage }}>
+    <TranslationContext.Provider value={{
+      selection,
+      pending,
+      failed,
+      selectLanguage,
+      showLanguagePrompt,
+      dismissLanguagePrompt: () => setShowLanguagePrompt(false),
+    }}>
       {children}
     </TranslationContext.Provider>
   );

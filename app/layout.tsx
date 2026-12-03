@@ -2,6 +2,7 @@ import { SiteTranslation } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { LanguageWelcome } from "@/components/LanguageWelcome";
 import { SiteEffects } from "@/components/SiteEffects";
 import { site } from "@/lib/site";
 import "@/styles/site-effects.css";
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Header />
           <main id="inhalt">{children}</main>
           <Footer />
+          <LanguageWelcome />
         </SiteTranslation>
         <SiteEffects />
       </body>
