@@ -2,7 +2,7 @@ import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { LanguageCards } from "@/components/LanguageSwitcher";
+import { FlyerCards } from "@/components/LanguageSwitcher";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HeroScrollHint } from "@/components/HeroScrollHint";
 import "@/styles/pages/home.css";
@@ -60,7 +60,7 @@ export default function HomePage() {
       <div data-reveal="fade" className="section-header">
       <h2 className="start-abschnittstitel">Viele Sprachen. Eine gemeinsame Zukunft.</h2>
       <p className="text-flagge">Ob neue Arbeit, mehr Kompetenzen oder besseres Deutsch – bei der Bildungsakademie Kiel bist du richtig. Wir beraten dich persönlich, begleiten dich Schritt für Schritt und finden gemeinsam die Weiterbildung, den Kurs oder die Maßnahme, die zu dir passt.</p></div>
-      <LanguageCards /></div></section>
+      <FlyerCards /></div></section>
       <section id="wie-wir-dich-unterstuetzen" className="start-abschnitt-hell">
       <div className="w-layout-blockcontainer startseite-unterst-tz w-container">
       <h2 data-reveal="fade" className="start-abschnittstitel">Wie wir dich unterstützen</h2>

@@ -63,15 +63,6 @@ main#inhalt {
   box-shadow: none;
 }
 
-button.start-karte-sprachkarte:enabled {
+a.start-karte-sprachkarte {
   cursor: pointer;
-}
-
-button.start-karte-sprachkarte:disabled {
-  opacity: 0.6;
-  transform: none;
-}
-
-button.start-karte-sprachkarte[aria-pressed="true"] {
-  border: 1px solid var(--_brand---secondary--sky-blue);
 }

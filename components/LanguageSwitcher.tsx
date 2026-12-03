@@ -3,26 +3,30 @@
 import Image from "next/image";
 import { useId } from "react";
 import { availableLanguages, languages, type Language } from "@/lib/languages";
+import { flyerLinks } from "@/lib/site";
 import { LocalizedContent, useSiteTranslation } from "./SiteTranslation";
 
-export function LanguageCards() {
-  const { selection, selectLanguage, pending } = useSiteTranslation();
-
+export function FlyerCards() {
   return (
-    <div className="grid-4coll_2" aria-busy={pending !== null} translate="no">
-      {languages.map(({ code, label, flag }) => (
-        <button
-          key={code}
-          type="button"
-          className="start-karte-sprachkarte"
-          disabled={!availableLanguages.includes(code)}
-          aria-pressed={selection.code === code}
-          onClick={() => void selectLanguage(code)}
-        >
-          <Image src={flag} width={50} height={50} alt="" unoptimized />
-          <span className="lang-card-native">{label}</span>
-        </button>
-      ))}
+    <div className="grid-4coll_2" translate="no">
+      {languages.map(({ code, label, flag }) => {
+        const flyer = flyerLinks.find((item) => item.code === code);
+        if (!flyer) return null;
+
+        return (
+          <a
+            key={code}
+            href={flyer.href}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`${label} (PDF)`}
+            className="start-karte-sprachkarte"
+          >
+            <Image src={flag} width={50} height={50} alt="" unoptimized />
+            <span className="lang-card-native">{label}</span>
+          </a>
+        );
+      })}
     </div>
   );
 }

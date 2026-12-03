@@ -69,42 +69,52 @@ export const legalNav = [
 
 export const flyerLinks = [
   {
+    code: "de",
     href: "/assets/6aa32bf54ac2198a16112b38_bildungsakademie-kiel-infoflyer-deutsch.pdf",
     label: "→ Flyer Deutsch",
   },
   {
+    code: "en",
     href: "/assets/6aa32cc14d1ee4172893ccaf_bildungsakademie-kiel-infoflyer-englisch.pdf",
     label: "→ Flyer Englisch",
   },
   {
+    code: "uk",
     href: "/assets/6aa32d1c4ac2198a1611916b_bildungsakademie-kiel-infoflyer-ukrainisch.pdf",
     label: "→ Flyer Ukrainisch",
   },
   {
+    code: "ar",
     href: "/assets/6aa32bde98279c97f1f519f1_bildungsakademie-kiel-infoflyer-arabisch.pdf",
     label: "→ Flyer Arabisch",
   },
   {
+    code: "prs",
     href: "/assets/6aa32c523508e4436c0a4434_bildungsakademie-kiel-infoflyer-farsi.pdf",
     label: "→ Flyer Persisch",
   },
   {
+    code: "ru",
     href: "/assets/6aa32c6751e8aa4b9aca7c12_bildungsakademie-kiel-infoflyer-russisch.pdf",
     label: "→ Flyer Russisch",
   },
   {
+    code: "tr",
     href: "/assets/6aa32de4734d3343bed61edf_bildungsakademie-kiel-infoflyer-tuerkisch.pdf",
     label: "→ Flyer Türkisch",
   },
   {
+    code: "kmr",
     href: "/assets/6aa32c7ff80069ff53bb07ca_bildungsakademie-kiel-infoflyer-kurdisch.pdf",
     label: "→ Flyer Kurdisch",
   },
   {
+    code: "fr",
     href: "/assets/6aa32cab9c122ff8b65a0096_bildungsakademie-kiel-infoflyer-franzoesisch.pdf",
     label: "→ Flyer Französisch",
   },
   {
+    code: "hy",
     href: "/assets/6aa32c90f84c2fa61ff810f2_bildungsakademie-kiel-infoflyer-armenisch..pdf",
     label: "→ Flyer Armenisch",
   },
