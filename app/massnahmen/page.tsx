@@ -48,48 +48,55 @@ export default function MassnahmenPage() {
       <h2 data-reveal="fade" className="massn-abschnittstitel-mittig">Unsere Aktivierungsmaßnahmen</h2>
       <p data-reveal="fade" className="massn-intro-links">Vier Maßnahmen, die dich je nach Ausgangslage gezielt beim Einstieg in Arbeit oder Ausbildung unterstützen — von der ersten Orientierung bis zur erfolgreichen Vermittlung.</p>
       <div className="massn-grid-4">
-      <div className="massn-karte-karte">
+      <a className="massn-karte-karte massn-flyer-card" href="/assets/massnahmen/arbeitgeberkontakt-vermittlung.pdf" target="_blank" rel="noopener noreferrer">
+      <span className="massn-flyer-label">PDF <span aria-hidden="true">↗</span></span>
       <p className="massn-karten-symbol">▣</p>
       <h3 className="massn-kartentitel">Arbeitgeberkontakt & Vermittlung</h3>
       <p className="massn-karte-tag">40 UE · 5 Wochen</p>
-      <p className="massn-text-klein">Für Menschen, die bereits wissen, in welche berufliche Richtung sie gehen möchten und schon erste Unterlagen oder Erfahrungen mitbringen. Wir unterstützen gezielt bei der Stellensuche, optimieren den Bewerbungsprozess und begleiten aktiv bis zur erfolgreichen Vermittlung.</p></div>
-      <div className="massn-karte-karte">
+      <p className="massn-text-klein">Für Menschen, die bereits wissen, in welche berufliche Richtung sie gehen möchten und schon erste Unterlagen oder Erfahrungen mitbringen. Wir unterstützen gezielt bei der Stellensuche, optimieren den Bewerbungsprozess und begleiten aktiv bis zur erfolgreichen Vermittlung.</p></a>
+      <a className="massn-karte-karte massn-flyer-card" href="/assets/massnahmen/arbeitgeberkontakt-vermittlung-plus.pdf" target="_blank" rel="noopener noreferrer">
+      <span className="massn-flyer-label">PDF <span aria-hidden="true">↗</span></span>
       <p className="massn-karten-symbol">◐</p>
       <p className="massn-plus-tag">PLUS</p>
       <h3 className="massn-kartentitel">Arbeitgeberkontakt & Vermittlung PLUS</h3>
       <p className="massn-karte-tag">60 UE · 10 Wochen</p>
-      <p className="massn-text-klein">Für Menschen mit wenig Erfahrung, lückenhaften Unterlagen oder größerem Unterstützungsbedarf. Wir helfen Schritt für Schritt beim Aufbau aussagekräftiger Bewerbungsunterlagen, bei der Orientierung und bei der Vermittlung in den Arbeitsmarkt.</p></div>
-      <div className="massn-karte-karte">
+      <p className="massn-text-klein">Für Menschen mit wenig Erfahrung, lückenhaften Unterlagen oder größerem Unterstützungsbedarf. Wir helfen Schritt für Schritt beim Aufbau aussagekräftiger Bewerbungsunterlagen, bei der Orientierung und bei der Vermittlung in den Arbeitsmarkt.</p></a>
+      <a className="massn-karte-karte massn-flyer-card" href="/assets/massnahmen/orientierung-heranfuehrung.pdf" target="_blank" rel="noopener noreferrer">
+      <span className="massn-flyer-label">PDF <span aria-hidden="true">↗</span></span>
       <p className="massn-karten-symbol">✦</p>
       <h3 className="massn-kartentitel">Orientierung & Heranführung</h3>
       <p className="massn-karte-tag">55 UE · 4 Wochen</p>
-      <p className="massn-text-klein">Für Menschen, die bereits eine ungefähre Richtung haben, aber noch mehr Klarheit und Struktur brauchen. Gemeinsam erkennen wir Stärken, entwickeln berufliche Ziele und bereiten den nächsten Schritt in Arbeit oder Ausbildung vor.</p></div>
-      <div className="massn-karte-karte">
+      <p className="massn-text-klein">Für Menschen, die bereits eine ungefähre Richtung haben, aber noch mehr Klarheit und Struktur brauchen. Gemeinsam erkennen wir Stärken, entwickeln berufliche Ziele und bereiten den nächsten Schritt in Arbeit oder Ausbildung vor.</p></a>
+      <a className="massn-karte-karte massn-flyer-card" href="/assets/massnahmen/orientierung-heranfuehrung-plus.pdf" target="_blank" rel="noopener noreferrer">
+      <span className="massn-flyer-label">PDF <span aria-hidden="true">↗</span></span>
       <p className="massn-karten-symbol">▲</p>
       <p className="massn-plus-tag">PLUS</p>
       <h3 className="massn-kartentitel">Orientierung & Heranführung PLUS</h3>
       <p className="massn-karte-tag">80 UE · 10 Wochen</p>
-      <p className="massn-text-klein">Für Menschen, die noch ganz am Anfang stehen, sich unsicher fühlen oder akute Unterstützung benötigen. Intensive Orientierung, Aufbau von Perspektiven und Begleitung bei den ersten Schritten in Richtung Arbeitsmarkt.</p></div></div></div></section>
+      <p className="massn-text-klein">Für Menschen, die noch ganz am Anfang stehen, sich unsicher fühlen oder akute Unterstützung benötigen. Intensive Orientierung, Aufbau von Perspektiven und Begleitung bei den ersten Schritten in Richtung Arbeitsmarkt.</p></a></div></div></section>
       <section className="massn-abschnitt">
       <div className="w-layout-blockcontainer g-container-massnahme w-container">
       <h2 data-reveal="fade" className="massn-h2-links">Unsere weiteren Maßnahmen</h2>
       <div className="text-body-massnahmen">Neben der klassischen Aktivierung bieten wir spezialisierte Maßnahmen für unterschiedliche Lebens- und Berufssituationen.</div>
       <div className="massn-grid-3">
-      <div className="massn-karte-karte">
+      <a className="massn-karte-karte massn-flyer-card" href="/assets/massnahmen/gobusiness.pdf" target="_blank" rel="noopener noreferrer">
+      <span className="massn-flyer-label">PDF <span aria-hidden="true">↗</span></span>
       <p className="massn-karten-symbol">◆</p>
       <h3 className="massn-kartentitel">GoBusiness</h3>
       <p className="massn-karte-tag">100 UE 8 Wochen</p>
-      <p className="massn-text-klein">Für Menschen mit Interesse an Selbstständigkeit oder unternehmerischen Perspektiven. Wir begleiten bei der Entwicklung einer Geschäftsidee, der Strukturierung erster Schritte, der Planung und der Vorbereitung auf dem Weg in die Selbstständigkeit.</p></div>
-      <div className="massn-karte-karte">
+      <p className="massn-text-klein">Für Menschen mit Interesse an Selbstständigkeit oder unternehmerischen Perspektiven. Wir begleiten bei der Entwicklung einer Geschäftsidee, der Strukturierung erster Schritte, der Planung und der Vorbereitung auf dem Weg in die Selbstständigkeit.</p></a>
+      <a className="massn-karte-karte massn-flyer-card" href="/assets/massnahmen/ganzheitliche-betreuung.pdf" target="_blank" rel="noopener noreferrer">
+      <span className="massn-flyer-label">PDF <span aria-hidden="true">↗</span></span>
       <p className="massn-karten-symbol">✎</p>
       <h3 className="massn-kartentitel">Ganzheitliche Betreuung</h3>
       <p className="massn-karte-tag">140 UE 16K · ab 25 Jahren</p>
-      <p className="massn-text-klein">Richtet sich an Menschen ab 25 Jahren im Bereich Alltagsbetreuung. Wir unterstützen individuell bei persönlichen Herausforderungen, bei der Stabilisierung des Alltags und bei Themen, die eine berufliche Integration erschweren — mit dem Ziel, Orientierung, Selbstständigkeit und Teilhabe nachhaltig zu stärken.</p></div>
-      <div className="massn-karte-karte">
+      <p className="massn-text-klein">Richtet sich an Menschen ab 25 Jahren im Bereich Alltagsbetreuung. Wir unterstützen individuell bei persönlichen Herausforderungen, bei der Stabilisierung des Alltags und bei Themen, die eine berufliche Integration erschweren — mit dem Ziel, Orientierung, Selbstständigkeit und Teilhabe nachhaltig zu stärken.</p></a>
+      <a className="massn-karte-karte massn-flyer-card" href="/assets/massnahmen/jobstabil.pdf" target="_blank" rel="noopener noreferrer">
+      <span className="massn-flyer-label">PDF <span aria-hidden="true">↗</span></span>
       <p className="massn-karten-symbol">⌂</p>
       <h3 className="massn-kartentitel">Jobstabil</h3>
       <p className="massn-karte-tag">56 UE · 16 Wochen</p>
-      <p className="massn-text-klein">Begleitet Menschen direkt im bestehenden Arbeitsverhältnis. Wir unterstützen im Arbeitsalltag, helfen bei Herausforderungen am Arbeitsplatz, beraten bei Veränderungen oder Konflikten und tragen dazu bei, Beschäftigung langfristig zu sichern.</p></div></div>
+      <p className="massn-text-klein">Begleitet Menschen direkt im bestehenden Arbeitsverhältnis. Wir unterstützen im Arbeitsalltag, helfen bei Herausforderungen am Arbeitsplatz, beraten bei Veränderungen oder Konflikten und tragen dazu bei, Beschäftigung langfristig zu sichern.</p></a></div>
       <div data-reveal="fade" className="massn-info-box">
       <p className="massn-karten-symbol">ⓘ</p>
       <div>

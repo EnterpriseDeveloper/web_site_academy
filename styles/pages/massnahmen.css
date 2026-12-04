@@ -53,7 +53,42 @@ a.massn-badge-glow-foto-plakette:hover{color:inherit;text-decoration:none;}
 .massn-grid-vorteile::after{animation:massnFloatB 7.5s ease-in-out infinite;}
 .massn-grid-4::before{animation:massnFloatB 8.5s ease-in-out infinite;}
 .massn-grid-4::after{animation:massnFloatA 9.5s ease-in-out infinite;}
-.massn-karte:hover :is(.card-icon, .massn-karten-symbol){transform:scale(1.08) rotate(-4deg);}
+.massn-karte-karte.massn-flyer-card {
+  cursor: pointer;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.massn-flyer-label {
+  position: absolute;
+  inset-block-start: 32px;
+  inset-inline-end: 32px;
+  color: var(--_brand---primary--navy);
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.massn-flyer-card:focus-visible {
+  outline: 2px solid var(--_brand---primary--navy);
+  outline-offset: -4px;
+}
+
+@media (hover: hover) {
+  .massn-karte-karte.massn-flyer-card:hover {
+    border-color: #a4d8f6;
+    box-shadow: 0 16px 32px #0f2a4529;
+    transform: translateY(-6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .massn-karte-karte.massn-flyer-card {
+    transition: none;
+  }
+
+  .massn-karte-karte.massn-flyer-card:hover {
+    transform: none;
+  }
+}
 .massn-vorteil:hover :is(.card-icon, .massn-karten-symbol){transform:scale(1.08) rotate(-4deg);}
 
 /* Vorteile cards are info only — no hover / click affordance */
