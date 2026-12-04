@@ -29,6 +29,7 @@ function renderedText(node) {
 }
 
 const entries = [];
+const officeCards = await parse("components/OfficeCards.tsx");
 for (const path of ["app/page.tsx", ...(await readdir(new URL("app/", root), { withFileTypes: true }))
   .filter((entry) => entry.isDirectory() && entry.name !== "api")
   .map(({ name }) => `app/${name}/page.tsx`).sort()]) {
@@ -41,6 +42,10 @@ for (const path of ["app/page.tsx", ...(await readdir(new URL("app/", root), { w
   const href = path.slice(3, -"/page.tsx".length) || "/";
   const lines = [];
   function visit(node) {
+    if (ts.isJsxSelfClosingElement(node) && node.tagName.getText() === "OfficeCards") {
+      visit(officeCards);
+      return;
+    }
     if (ts.isJsxElement(node) && blocks.test(node.openingElement.tagName.getText())) {
       const line = normalize(renderedText(node));
       if (line) lines.push({ line, heading: headings.test(node.openingElement.tagName.getText()) });

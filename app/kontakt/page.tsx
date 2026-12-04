@@ -1,3 +1,4 @@
+import { OfficeCards } from "@/components/OfficeCards";
 import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
@@ -89,27 +90,11 @@ export default function KontaktPage() {
       <p className="info-label">Öffnungszeiten</p>
       <p className="info-value">Mo. - Fr. 9:00 - 18:00 Uhr<br />Sam. und Son. Geschlossen</p></div></div></div></div></div></section>
       <section className="kontakt-abschnitt-hell">
-      <div className="w-layout-blockcontainer kontakt-container w-container">
-      <h2 data-reveal="fade" className="kontakt-abschnittstitel">Unsere Standorte</h2>
-      <div className="kontakt-raster">
-      <div data-reveal="up" className="kontakt-karte">
-      <img src="/assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak.jpeg" loading="lazy" sizes="100vw" srcSet="/assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak-p-500.jpeg 500w, /assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak-p-800.jpeg 800w, /assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak-p-1080.jpeg 1080w, /assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak.jpeg 1448w" alt="Eingang von Bildungsakademie Kiel Standort Kiel-Zentrum" className="kontakt-bild-3" />
-      <h3 className="kontakt-kartentitel"><br />Kiel – Zentrum</h3>
-      <p className="kontakt-text-klein">Dahlmannstraße 5, 24103 Kiel</p>
-      <div className="kontakt-knopfreihe">
-      <a href="https://www.google.com/maps/search/?api=1&query=Dahlmannstra%C3%9Fe+5%2C+24103+Kiel" className="kontakt-knopf-schlicht">Route planen →</a></div></div>
-      <div data-reveal-delay="100" data-reveal="up" className="kontakt-karte-2">
-      <img src="/assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang.jpeg" loading="lazy" sizes="100vw" srcSet="/assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang-p-500.jpeg 500w, /assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang-p-800.jpeg 800w, /assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang-p-1080.jpeg 1080w, /assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang.jpeg 1448w" alt="Unser Haupteingang im Standort Kiel-Wellsee\n" className="kontakt-bild" />
-      <h3 className="kontakt-kartentitel"><br />Kiel – Wellsee</h3>
-      <p className="kontakt-text-klein">Segeberger Landstraße 1A, 24145 Kiel</p>
-      <div className="kontakt-knopfreihe">
-      <a href="https://www.google.com/maps/search/?api=1&query=Segeberger+Landstra%C3%9Fe+1A%2C+24145+Kiel" className="kontakt-standort-link">Route planen →</a></div></div>
-      <div data-reveal-delay="200" data-reveal="up" className="kontakt-karte">
-      <img src="/assets/6abf843ce8548dfa2aca94e0_Hamburg-Steindamm-Haupteingang-Bildungsakademie-kiel.jpeg" loading="lazy" sizes="100vw" alt="Haupteingang Bildungsakademie Kiel Standort Hamburg Steindamm" srcSet="/assets/6abf843ce8548dfa2aca94e0_Hamburg-Steindamm-Haupteingang-Bildungsakademie-kiel-p-500.jpeg 500w, /assets/6abf843ce8548dfa2aca94e0_Hamburg-Steindamm-Haupteingang-Bildungsakademie-kiel-p-800.jpeg 800w, /assets/6abf843ce8548dfa2aca94e0_Hamburg-Steindamm-Haupteingang-Bildungsakademie-kiel.jpeg 1024w" className="kontakt-bild-2" />
-      <h3 className="kontakt-kartentitel"><br />Hamburg – Steindamm</h3>
-      <p className="kontakt-text-klein">Steindamm 91, 20099 Hamburg<br />‍</p>
-      <div className="kontakt-knopfreihe">
-      <a href="https://www.google.com/maps/search/?api=1&query=Steindamm+91%2C+20099+Hamburg" className="kontakt-knopf-schlicht">Route planen →</a></div></div></div></div></section>
+        <div className="w-layout-blockcontainer start-container w-container">
+          <h2 data-reveal="fade" className="kontakt-abschnittstitel">Unsere Standorte</h2>
+          <OfficeCards />
+        </div>
+      </section>
     </LocalizedContent>
   );
 }

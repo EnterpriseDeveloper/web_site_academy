@@ -1,3 +1,4 @@
+import { LocationDetail, LocationFinder, LocationPhoto } from "@/components/LocationFinder";
 import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
@@ -27,30 +28,17 @@ export default function HamburgSteindammPage() {
       <div className="steindamm-knopfreihe">
       <a href="https://www.google.com/maps/search/?api=1&query=Steindamm%2091%2C%2020099%20Hamburg" className="steindamm-knopf-haupt-knopf-primaer">Route planen</a>
       <a href="/kontakt" className="steindamm-knopf-zweit-knopf-sekundaer">Kontakt aufnehmen</a></div></div></section>
-      <section className="steindamm-abschnitt-2">
-      <div className="steindamm-container-2">
-      <h2 className="steindamm-abschnittstitel">Hier findest du uns</h2>
-      <p className="steindamm-text">Der Steindamm zählt zu den ältesten Straßen Hamburgs: 1539 wurde er als erste gepflasterte Straße vor den Stadtmauern angelegt. Heute ist er eine lebendige, rund 800 Meter lange Geschäftsstraße im bunten Stadtteil St. Georg – Hauptbahnhof und Zentraler Omnibusbahnhof liegen im selben Stadtteil.</p>
-      <div className="steindamm-raster">
-      <div className="steindamm-standort-karte">
-      <div className="steindamm-standort-karte-inhalt">
-      <img src="/assets/6abf843c5b2be521e7cc85e6_Bildungsakademie-kiel-Hamburg-Steindamm.jpeg" loading="lazy" sizes="(max-width: 767px) 100vw, 768px" srcSet="/assets/6abf843c5b2be521e7cc85e6_Bildungsakademie-kiel-Hamburg-Steindamm-p-500.jpeg 500w, /assets/6abf843c5b2be521e7cc85e6_Bildungsakademie-kiel-Hamburg-Steindamm.jpeg 768w" alt="Heller Beratungsraum mit großem Tisch im Chancen-Campus Hamburg, Bildungsakademie Kiel" className="steindamm-galerie-bild" />
-      <p className="steindamm-standort-zusatz">Hamburg-Steindamm</p>
-      <h3 className="steindamm-kartentitel">Bildungsakademie Kiel – Chancen-Campus Hamburg</h3>
-      <div className="steindamm-standort-meta-zeile">
-      <div className="steindamm-standort-symbol"><svg aria-hidden="true" strokeLinejoin="round" strokeLinecap="round" strokeWidth="1.8" stroke="currentColor" fill="none" viewBox="0 0 24 24" height={18} width={18} xmlns="http://www.w3.org/2000/svg">
-      <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle r="2.5" cy="9.5" cx="12"></circle></svg></div>
-      <p className="steindamm-standort-text">Steindamm 91, 20099 Hamburg</p></div>
-      <div className="steindamm-standort-meta-zeile">
-      <div className="steindamm-standort-symbol"><svg aria-hidden="true" strokeLinejoin="round" strokeLinecap="round" strokeWidth="1.8" stroke="currentColor" fill="none" viewBox="0 0 24 24" height={18} width={18} xmlns="http://www.w3.org/2000/svg"><circle r="9" cy="12" cx="12"></circle>
-      <path d="M12 7v5l3 2"></path></svg></div>
-      <p className="steindamm-standort-text">Mo.–Fr. 9:00–18:00 Uhr, Sa./So. geschlossen</p></div>
-      <div className="steindamm-standort-meta-zeile">
-      <div className="steindamm-standort-symbol"><svg aria-hidden="true" strokeLinejoin="round" strokeLinecap="round" strokeWidth="1.8" stroke="currentColor" fill="none" viewBox="0 0 24 24" height={18} width={18} xmlns="http://www.w3.org/2000/svg"><rect rx="2" height={13} width={16} y="4" x="4"></rect>
-      <path d="M4 11h16M8 21v-4M16 21v-4"></path><circle r="0.6" cy="14" cx="8"></circle><circle r="0.6" cy="14" cx="16"></circle></svg></div>
-      <p className="steindamm-standort-text">Hauptbahnhof und Zentraler Omnibusbahnhof im selben Stadtteil</p></div>
-      <div className="steindamm-standort-aktionen">
-      <a href="https://www.google.com/maps/search/?api=1&query=Steindamm%2091%2C%2020099%20Hamburg" className="steindamm-knopf-sekundaer-klein">Route planen</a></div></div></div></div></div></section>
+      <LocationFinder
+        label="Hamburg-Steindamm · Steindamm 91"
+        description={<p>Der Steindamm zählt zu den ältesten Straßen Hamburgs: 1539 wurde er als erste gepflasterte Straße vor den Stadtmauern angelegt. Heute ist er eine lebendige, rund 800 Meter lange Geschäftsstraße im bunten Stadtteil St. Georg – Hauptbahnhof und Zentraler Omnibusbahnhof liegen im selben Stadtteil.</p>}
+        title={<h3>Bildungsakademie Kiel – Chancen-Campus Hamburg</h3>}
+        directions="https://www.google.com/maps/search/?api=1&query=Steindamm%2091%2C%2020099%20Hamburg"
+        media={<LocationPhoto src="/assets/6abf843c5b2be521e7cc85e6_Bildungsakademie-kiel-Hamburg-Steindamm.jpeg" alt="Heller Beratungsraum mit großem Tisch im Chancen-Campus Hamburg, Bildungsakademie Kiel" />}
+      >
+        <LocationDetail kind="address"><dd>Steindamm 91, 20099 Hamburg</dd></LocationDetail>
+        <LocationDetail kind="hours"><dd>Mo.–Fr. 9:00–18:00 Uhr, Sa./So. geschlossen</dd></LocationDetail>
+        <LocationDetail kind="station"><dd>Hauptbahnhof und Zentraler Omnibusbahnhof im selben Stadtteil</dd></LocationDetail>
+      </LocationFinder>
       <section className="steindamm-abschnitt">
       <div className="steindamm-container">
       <h2 className="steindamm-abschnittstitel">St. Georg – lebendig, bunt und zentral</h2>

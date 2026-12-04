@@ -157,22 +157,6 @@ a.start-hero-chip:hover {
   text-decoration: none;
 }
 
-a.start-standort-karte-link {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-  cursor: pointer;
-}
-a.start-standort-karte-link:hover {
-  color: inherit;
-  text-decoration: none;
-}
-
-.start-standort-hours {
-  margin-top: 6px;
-  line-height: 1.45;
-}
-
 .start-hero-voll :is(.heading-h1, .start-haupttitel) { color: #fff; font-size: 48px; line-height: 1.14; margin-bottom: 20px; text-shadow: 0 2px 30px rgba(13,42,74,0.45); }
 .start-hero-voll :is(.text-body, .start-text) { color: rgba(255,255,255,0.9); font-size: 17px; line-height: 1.6; max-width: 620px; text-shadow: 0 1px 12px rgba(13,42,74,0.4); }
 .start-hero-voll .hero-badge { background-color: rgba(255,255,255,0.16); border-color: rgba(255,255,255,0.34); }

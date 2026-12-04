@@ -1,3 +1,4 @@
+import { LocationDetail, LocationFinder, LocationPhoto } from "@/components/LocationFinder";
 import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
 
@@ -30,36 +31,18 @@ export default function KielWellseePage() {
       <div className="wellsee-knopfreihe">
       <a href="https://www.google.com/maps/search/?api=1&query=Segeberger%20Landstra%C3%9Fe%201A%2C%2024145%20Kiel" className="wellsee-knopf-haupt-knopf-primaer">Route planen</a>
       <a href="/kontakt" className="wellsee-knopf-zweit-knopf-sekundaer">Kontakt aufnehmen</a></div></div></section>
-      <section className="wellsee-abschnitt-2">
-      <div className="wellsee-container-2">
-      <h2 className="wellsee-abschnittstitel">Hier findest du uns</h2>
-      <p className="wellsee-text">Unser Standort liegt an der Segeberger Landstraße im Kieler Stadtteil Wellsee – einem gewachsenen Dorf, das seit 1970 zu Kiel gehört und heute Wohnen, Naherholung und Gewerbe verbindet.</p>
-      <div className="wellsee-raster">
-      <div className="wellsee-standort-karte">
-      <img src="/assets/6abf62d05596162a4d81aa8f_WhatsApp%20Image%202026-09-30%20at%2013.41.25.jpeg" loading="lazy" sizes="(max-width: 1448px) 100vw, 1448px" srcSet="/assets/6abf62d05596162a4d81aa8f_WhatsApp%20Image%202026-09-30%20at%2013.41.25-p-500.jpeg 500w, /assets/6abf62d05596162a4d81aa8f_WhatsApp%20Image%202026-09-30%20at%2013.41.25-p-800.jpeg 800w, /assets/6abf62d05596162a4d81aa8f_WhatsApp%20Image%202026-09-30%20at%2013.41.25-p-1080.jpeg 1080w, /assets/6abf62d05596162a4d81aa8f_WhatsApp%20Image%202026-09-30%20at%2013.41.25.jpeg 1448w" alt="Empfangs- und Wartebereich der Bildungsakademie Kiel am Standort Kiel-Wellsee" className="wellsee-foto" />
-      <div className="wellsee-standort-karte-inhalt">
-      <p className="wellsee-standort-zusatz">Kiel-Wellsee</p>
-      <h3 className="wellsee-kartentitel">Bildungsakademie Kiel – Kiel-Wellsee</h3>
-      <div className="wellsee-standort-meta-zeile">
-      <div className="wellsee-standort-symbol"><svg aria-hidden="true" strokeLinejoin="round" strokeLinecap="round" strokeWidth="1.8" stroke="currentColor" fill="none" viewBox="0 0 24 24" height={18} width={18} xmlns="http://www.w3.org/2000/svg">
-      <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle r="2.5" cy="9.5" cx="12"></circle></svg></div>
-      <p className="wellsee-standort-text">Segeberger Landstraße 1A, 24145 Kiel</p></div>
-      <div className="wellsee-standort-meta-zeile">
-      <div className="wellsee-standort-symbol"><svg aria-hidden="true" strokeLinejoin="round" strokeLinecap="round" strokeWidth="1.8" stroke="currentColor" fill="none" viewBox="0 0 24 24" height={18} width={18} xmlns="http://www.w3.org/2000/svg"><circle r="9" cy="12" cx="12"></circle>
-      <path d="M12 7v5l3 2"></path></svg></div>
-      <p className="wellsee-standort-text">Mo.–Fr. 9:00–18:00 Uhr, Sa./So. geschlossen</p></div>
-      <div className="wellsee-standort-meta-zeile">
-      <div className="wellsee-standort-symbol"><svg aria-hidden="true" strokeLinejoin="round" strokeLinecap="round" strokeWidth="1.8" stroke="currentColor" fill="none" viewBox="0 0 24 24" height={18} width={18} xmlns="http://www.w3.org/2000/svg"><rect rx="2" height={13} width={16} y="4" x="4"></rect>
-      <path d="M4 11h16M8 21v-4M16 21v-4"></path><circle r="0.6" cy="14" cx="8"></circle><circle r="0.6" cy="14" cx="16"></circle></svg></div>
-      <p className="wellsee-standort-text">Buslinien im Stadtteil u. a.: 8, 41, 900, 901 und 902</p></div>
-      <div className="wellsee-standort-meta-zeile">
-      <div className="wellsee-standort-symbol"><svg aria-hidden="true" strokeLinejoin="round" strokeLinecap="round" strokeWidth="1.8" stroke="currentColor" fill="none" viewBox="0 0 24 24" height={18} width={18} xmlns="http://www.w3.org/2000/svg">
-      <path d="M3 12l9-8 9 8"></path>
-      <path d="M5 10v9h14v-9"></path>
-      <path d="M10 19v-5h4v5"></path></svg></div>
-      <p className="wellsee-standort-text">Parkfläche vor dem Eingang</p></div>
-      <div className="wellsee-standort-aktionen">
-      <a href="https://www.google.com/maps/search/?api=1&query=Segeberger%20Landstra%C3%9Fe%201A%2C%2024145%20Kiel" className="wellsee-knopf-sekundaer-klein">Route planen</a></div></div></div></div></div></section>
+      <LocationFinder
+        label="Kiel-Wellsee · Segeberger Landstraße 1A"
+        description={<p>Unser Standort liegt an der Segeberger Landstraße im Kieler Stadtteil Wellsee – einem gewachsenen Dorf, das seit 1970 zu Kiel gehört und heute Wohnen, Naherholung und Gewerbe verbindet.</p>}
+        title={<h3>Bildungsakademie Kiel – Kiel-Wellsee</h3>}
+        directions="https://www.google.com/maps/search/?api=1&query=Segeberger%20Landstra%C3%9Fe%201A%2C%2024145%20Kiel"
+        media={<LocationPhoto src="/assets/6abf62d05596162a4d81aa8f_WhatsApp%20Image%202026-09-30%20at%2013.41.25.jpeg" alt="Empfangs- und Wartebereich der Bildungsakademie Kiel am Standort Kiel-Wellsee" />}
+      >
+        <LocationDetail kind="address"><dd>Segeberger Landstraße 1A, 24145 Kiel</dd></LocationDetail>
+        <LocationDetail kind="hours"><dd>Mo.–Fr. 9:00–18:00 Uhr, Sa./So. geschlossen</dd></LocationDetail>
+        <LocationDetail kind="bus"><dd>Buslinien im Stadtteil u. a.: 8, 41, 900, 901 und 902</dd></LocationDetail>
+        <LocationDetail kind="parking"><dd>Parkfläche vor dem Eingang</dd></LocationDetail>
+      </LocationFinder>
       <section className="wellsee-abschnitt">
       <div className="wellsee-container">
       <h2 className="wellsee-abschnittstitel">Der Stadtteil Wellsee: Dorf, Natur und Gewerbe</h2>

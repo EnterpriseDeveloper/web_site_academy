@@ -10,7 +10,7 @@ try {
 }
 
 const visibleAttributes = new Set(["alt", "title", "aria-label", "placeholder", "label", "ariaLabel"]);
-const displayProperties = new Set(["question", "answer", "label", "title", "description"]);
+const displayProperties = new Set(["question", "answer", "label", "title", "description", "caption"]);
 const messages = new Set();
 const decoded = { "&amp;": "&", "&nbsp;": " " };
 
@@ -74,6 +74,9 @@ await Promise.all([
   "components/Footer.tsx",
   "components/ContactForm.tsx",
   "components/FaqAccordion.tsx",
+  "components/KielZentrumGallery.tsx",
+  "components/LocationFinder.tsx",
+  "components/OfficeCards.tsx",
   "components/LanguageSwitcher.tsx",
   "lib/site.ts",
 ].map(collect));
