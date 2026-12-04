@@ -61,10 +61,11 @@ type LocationFinderProps = {
   title: ReactNode;
   media: ReactNode;
   directions: string;
+  phone?: { phoneDisplay: string; phoneTel: string };
   children: ReactNode;
 };
 
-export function LocationFinder({ label, description, title, media, directions, children }: LocationFinderProps) {
+export function LocationFinder({ label, description, title, media, directions, phone = site, children }: LocationFinderProps) {
   return (
     <LocalizedContent>
       <section id="find-us" className="location-find" aria-labelledby="location-find-heading">
@@ -94,8 +95,8 @@ export function LocationFinder({ label, description, title, media, directions, c
                 <a className="location-find-route" href={directions}>
                   <span>Route planen</span><span aria-hidden="true">→</span>
                 </a>
-                <a className="location-find-call" href={`tel:${site.phoneTel}`}>
-                  <PhoneIcon /><span dir="ltr">{site.phoneDisplay}</span>
+                <a className="location-find-call" href={`tel:${phone.phoneTel}`}>
+                  <PhoneIcon /><span dir="ltr">{phone.phoneDisplay}</span>
                 </a>
               </div>
             </article>

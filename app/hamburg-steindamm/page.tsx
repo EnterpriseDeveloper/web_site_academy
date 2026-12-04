@@ -33,6 +33,7 @@ export default function HamburgSteindammPage() {
         description={<p>Der Steindamm zählt zu den ältesten Straßen Hamburgs: 1539 wurde er als erste gepflasterte Straße vor den Stadtmauern angelegt. Heute ist er eine lebendige, rund 800 Meter lange Geschäftsstraße im bunten Stadtteil St. Georg – Hauptbahnhof und Zentraler Omnibusbahnhof liegen im selben Stadtteil.</p>}
         title={<h3>Bildungsakademie Kiel – Chancen-Campus Hamburg</h3>}
         directions="https://www.google.com/maps/search/?api=1&query=Steindamm%2091%2C%2020099%20Hamburg"
+        phone={{ phoneDisplay: "040 41911001", phoneTel: "+494041911001" }}
         media={<LocationPhoto src="/assets/6abf843c5b2be521e7cc85e6_Bildungsakademie-kiel-Hamburg-Steindamm.jpeg" alt="Heller Beratungsraum mit großem Tisch im Chancen-Campus Hamburg, Bildungsakademie Kiel" />}
       >
         <LocationDetail kind="address"><dd>Steindamm 91, 20099 Hamburg</dd></LocationDetail>
