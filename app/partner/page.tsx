@@ -1,5 +1,6 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
+import Image from "next/image";
 
 import "@/styles/pages/partner.css";
 import { pageMeta } from "@/lib/site";
@@ -26,7 +27,16 @@ export default function PartnerPage() {
       <a href="/kontakt" target="_blank" className="partner-knopf-haupt-knopf-primaer">Partner werden</a>
       <a href="#partner" className="partner-knopf-zweit-knopf-sekundaer">Alle Partner ansehen</a></div></div>
       <div className="partner-hero-wrap">
-      <img src="/assets/6abfa37637bc7ebecaefafb1_partner-kooperation-bildungsakademie-kiel.jpg" loading="lazy" sizes="100vw" alt="Zwei Geschäftspartner geben sich im modernen Büro der Bildungsakademie Kiel die Hand für eine erfolgreiche Bildungskooperation" srcSet="/assets/6abfa37637bc7ebecaefafb1_partner-kooperation-bildungsakademie-kiel-p-500.jpg 500w, /assets/6abfa37637bc7ebecaefafb1_partner-kooperation-bildungsakademie-kiel-p-800.jpg 800w, /assets/6abfa37637bc7ebecaefafb1_partner-kooperation-bildungsakademie-kiel-p-1080.jpg 1080w, /assets/6abfa37637bc7ebecaefafb1_partner-kooperation-bildungsakademie-kiel.jpg 1195w" className="partner-hero-bild" /></div></section>
+        <Image
+          src="/assets/partner-hero-bildungsakademie-kiel.webp"
+          alt=""
+          fill
+          sizes="(max-width: 991px) 100vw, 50vw"
+          loading="eager"
+          fetchPriority="high"
+          className="partner-hero-bild"
+        />
+      </div></section>
       <div className="ptr--beruns">
       <div className="w-layout-blockcontainer ptr-container--beruns w-container">
       <h2 data-reveal="fade" className="ptr-h2">Wer wir sind & warum uns Partnerschaften wichtig sind</h2>

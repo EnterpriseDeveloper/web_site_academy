@@ -17,6 +17,12 @@ to{opacity:1;transform:translateY(0);}
 .dropdown-list{animation:none;}
 .nav-mobile,.nav-burger-line{transition:none;}
 }
+@media (max-width: 479px) {
+  .partner-hero .partner-hero-wrap {
+    display: block;
+  }
+}
+
 /* Hero chips are labels only — no hover / click affordance */
 .partner-chips .partner-chip,
 .partner-chips .partner-chip:hover,
