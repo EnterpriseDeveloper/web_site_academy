@@ -21,7 +21,7 @@ export default function KielZentrumPage() {
     <LocalizedContent>
       <section className="zentrum-hero">
       <Image
-        src="/assets/kiel-zentrum-hero-4722.webp"
+        src="/assets/kiel-zentrum-eingang-4722-logo-v2.webp"
         alt="Außenansicht der Bildungsakademie Kiel in der Dahlmannstraße 5 in Kiel-Zentrum"
         width={2048}
         height={1536}
