@@ -35,6 +35,10 @@ export function SiteAssistant() {
   const language = selection.code;
   const [title, subtitle, greeting, placeholder, send, close, programs, locations, consultation,
     source, phoneLabel, contact, handoff, , , waiting, feedbackForm] = assistantCopy[language];
+  const sourceLabels: Record<string, string> = {
+    "/massnahmen": programs,
+    "/partner": selection.dictionary.Partner ?? "Partner",
+  };
   const [open, setOpen] = useState(false);
   const [draft, setDraft] = useState("");
   const [turns, setTurns] = useState<Turn[]>([]);
@@ -126,7 +130,7 @@ export function SiteAssistant() {
                         <p dir="auto">{reply === "unavailable" ? unavailable : reply.status === "contact" ? noAnswer : reply.answer}</p>
                         {reply !== "unavailable" && (
                           <Link className={styles.source} href={reply.href} onNavigate={minimize}>
-                            {reply.status === "contact" ? contact : reply.href === "/massnahmen" ? programs : source} →
+                            {reply.status === "contact" ? contact : (sourceLabels[reply.href] ?? source)} →
                           </Link>
                         )}
                       </div>

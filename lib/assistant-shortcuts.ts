@@ -23,14 +23,32 @@ const programOverviews: Record<Language, readonly [answer: string, ...questions:
     "Ի՞նչ դասընթացներ եք առաջարկում։", "Ի՞նչ դասընթացներ կան։"],
 };
 
+const workOverviews: Record<Language, readonly [answer: string, ...questions: string[]]> = {
+  de: ["Auf der Partnerseite findest du unsere Partnerbetriebe für Praktika, Ausbildung und Jobs.", "Arbeit", "Job", "Jobs", "Arbeit finden", "Ich suche Arbeit"],
+  en: ["Find our partner employers for internships, vocational training, and jobs on the Partners page.", "Work", "Job", "Jobs", "Find a job", "I'm looking for work"],
+  uk: ["На сторінці партнерів знайдеш компанії, які пропонують стажування, професійне навчання та роботу.", "Робота", "Шукаю роботу", "Знайти роботу", "Вакансії"],
+  ar: ["تجد في صفحة الشركاء جهات العمل التي توفر فرص التدريب والعمل.", "عمل", "العمل", "وظيفة", "وظائف", "البحث عن عمل"],
+  prs: ["در صفحۀ شرکا می‌توانی کارفرمایان همکار ما برای کارآموزی، آموزش حرفه‌ای و کار را پیدا کنی.", "کار", "وظیفه", "پیدا کردن کار", "دنبال کار هستم"],
+  ru: ["На странице партнёров собраны компании, которые предлагают стажировки, профессиональное обучение и работу.", "Работа", "Ищу работу", "Найти работу", "Вакансии"],
+  tr: ["Staj, mesleki eğitim ve iş fırsatları sunan iş ortaklarımızı bu sayfada bulabilirsin.", "İş", "İş arıyorum", "İş bulmak", "İş ilanları"],
+  kmr: ["Li rûpela hevkaran tu dikarî şîrketên hevkar ji bo staj, perwerdehiya pîşeyî û kar bibînî.", "Kar", "Ez li kar digerim", "Kar peyda kirin"],
+  fr: ["La page Partenaires présente nos entreprises partenaires pour les stages, la formation professionnelle et l’emploi.", "Travail", "Emploi", "Recherche d’emploi", "Je cherche du travail"],
+  hy: ["Գործընկերների էջում կգտնես ընկերություններ, որոնք առաջարկում են պրակտիկա, մասնագիտական ուսուցում և աշխատանք։", "Աշխատանք", "Աշխատանք եմ փնտրում", "Թափուր աշխատատեղեր"],
+};
+
 function normalizeQuestion(question: string) {
-  return question.normalize("NFKC").toLowerCase().replace(/\p{P}/gu, " ").replace(/\s+/gu, " ").trim();
+  return question.normalize("NFKC").toLowerCase().replace(/\u0307/g, "").replace(/\p{P}/gu, " ").replace(/\s+/gu, " ").trim();
 }
 
-export function getProgramOverview(question: string, language: Language) {
-  const [answer] = programOverviews[language];
+const shortcuts = [
+  { href: "/massnahmen", overviews: programOverviews },
+  { href: "/partner", overviews: workOverviews },
+];
+
+export function getAssistantShortcut(question: string, language: Language) {
   const normalized = normalizeQuestion(question);
-  return Object.values(programOverviews).some(([, ...questions]) =>
+  const shortcut = shortcuts.find(({ overviews }) => Object.values(overviews).some(([, ...questions]) =>
     questions.some((example) => normalizeQuestion(example) === normalized),
-  ) ? answer : undefined;
+  ));
+  if (shortcut) return { href: shortcut.href, answer: shortcut.overviews[language][0] };
 }
