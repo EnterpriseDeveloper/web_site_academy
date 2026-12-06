@@ -33,7 +33,14 @@ scripts/              # import + HTML→JSX helpers
 
 ## Forms
 
-Contact forms post to `POST /api/contact`. Wire email/CRM inside `app/api/contact/route.ts`.
+Contact forms post to `POST /api/contact`, which sends the submission to
+`info@bildungsakademie-kiel.de` by SMTP. The visitor's email is used as the
+reply address. Set `CONTACT_SMTP_USER` and `CONTACT_SMTP_PASSWORD` for the
+mailbox in the server environment (`.env.local` for local development and
+Production environment variables on Vercel). The default SMTP host is
+`w0206649.kasserver.com` on port 465 (TLS). Set `CONTACT_SMTP_HOST` and
+`CONTACT_SMTP_PORT` if the mailbox uses a different SMTPS endpoint. The form
+reports success after the SMTP server accepts the message.
 
 ## Site languages
 
