@@ -62,7 +62,7 @@ export async function POST(request: Request) {
   const { name, email, phone, topic, location, message } = submission;
   try {
     const result = await mailer.sendMail({
-      from: { name: "Bildungsakademie Kiel – Website", address: site.email },
+      from: { name: "Bildungsakademie Kiel – Website", address: "website@bildungsakademie-kiel.de" },
       to: site.email,
       replyTo: email,
       subject: "Neue Anfrage über die Website",
