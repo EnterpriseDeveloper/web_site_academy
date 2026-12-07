@@ -1,4 +1,5 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
+import Image from "next/image";
 
 import "@/styles/pages/standorte.css";
 import { PageStructuredData } from "@/components/PageStructuredData";
@@ -23,7 +24,14 @@ export default function StandortePage() {
       <div className="grid-standort1">
       <div data-reveal="up" className="standorte-standort-karte">
       <div className="standort-image-ph">
-      <img src="/assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak.jpeg" loading="lazy" sizes="100vw" srcSet="/assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak-p-500.jpeg 500w, /assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak-p-800.jpeg 800w, /assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak-p-1080.jpeg 1080w, /assets/6abf637d9e0c3304aaf8d2c6_kiel-zentrum-haupteingang-bak.jpeg 1448w" alt="Fassade der Bildungsakademie Kiel mit weißer Außenwand, mehreren Fenstern und einer Tür, darüber ein großer Schriftzug mit dem Text 'Bildungsakademie Kiel Ihr Weg beginnt hier..'." /></div>
+        <Image
+          src="/assets/kiel-zentrum-eingang-4722-logo-v2.webp"
+          alt="Außenansicht der Bildungsakademie Kiel in der Dahlmannstraße 5 in Kiel-Zentrum"
+          fill
+          sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw"
+          style={{ objectFit: "cover" }}
+        />
+      </div>
       <div className="standorte-standort-karte-inhalt">
       <p className="standorte-standort-zusatz">Kiel</p>
       <h2 className="standorte-kartentitel">Kiel – Dahlmannstraße</h2>
