@@ -16,6 +16,12 @@ npm run build
 npm start
 ```
 
+## Vercel deployments
+
+Git integration deploys the `main` and `stage` branches, as configured in
+`vercel.json`. Check the Vercel status on the pushed commit to confirm the
+deployment completed.
+
 ## Structure
 
 ```
