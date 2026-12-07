@@ -13,6 +13,7 @@ import {
   type ReactNode,
 } from "react";
 import { usePathname } from "next/navigation";
+import { RevealOnScroll } from "@/components/RevealOnScroll";
 import { availableLanguages, messageKey, type Dictionary, type Language } from "@/lib/languages";
 import { pageMeta } from "@/lib/site";
 
@@ -151,7 +152,11 @@ function localize(node: ReactNode, dictionary: Dictionary): ReactNode {
     changes.value = props.children;
   }
   if (props.children !== undefined) changes.children = localize(props.children as ReactNode, dictionary);
-  return Object.keys(changes).length ? cloneElement(node, changes) : node;
+  const element = Object.keys(changes).length ? cloneElement(node, changes) : node;
+  if (typeof props["data-reveal"] === "string") {
+    return <RevealOnScroll key={node.key ?? undefined} element={element} />;
+  }
+  return element;
 }
 
 export function LocalizedContent({ children }: { children: ReactNode }) {

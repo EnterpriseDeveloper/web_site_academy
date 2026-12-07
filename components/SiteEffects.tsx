@@ -3,59 +3,6 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
-function clearRevealMarks(root: ParentNode = document) {
-  root.querySelectorAll<HTMLElement>("[data-reveal]").forEach((el) => {
-    el.classList.remove("is-revealed", "reveal-visible");
-    el.removeAttribute("data-revealed");
-  });
-}
-
-function initReveal() {
-  // Always start from a clean DOM so React remounts / Strict Mode
-  // don't see leftover reveal marks as hydration mismatches.
-  clearRevealMarks();
-
-  const els = document.querySelectorAll<HTMLElement>(
-    "[data-reveal]:not(.is-revealed)",
-  );
-  if (!els.length) return () => clearRevealMarks();
-
-  // Prefer a class React doesn't own in props; still clear it on cleanup.
-  const markRevealed = (el: Element) => {
-    el.classList.add("is-revealed");
-  };
-
-  if (!("IntersectionObserver" in window)) {
-    els.forEach(markRevealed);
-    return () => clearRevealMarks();
-  }
-
-  const io = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          markRevealed(entry.target);
-          io.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
-  );
-
-  // Defer past hydration / Strict Mode remount paint.
-  const startId = window.setTimeout(() => {
-    els.forEach((el) => {
-      if (el.isConnected) io.observe(el);
-    });
-  }, 0);
-
-  return () => {
-    window.clearTimeout(startId);
-    io.disconnect();
-    clearRevealMarks();
-  };
-}
-
 function initFaq() {
   const items = document.querySelectorAll<HTMLElement>(
     ".faq-item:not([data-faq-managed]), .start-karte-faq-karte:not([data-faq-managed])",
@@ -152,7 +99,7 @@ export function SiteEffects() {
     // Webflow IX CSS hides elements until .w-mod-ix3 is present.
     // We don't run Webflow interactions, so mark IX as ready immediately.
     root.classList.add("w-mod-js", "w-mod-ix3");
-    const cleanups = [initReveal(), initFaq(), initForms()];
+    const cleanups = [initFaq(), initForms()];
     return () => {
       cleanups.forEach((fn) => fn?.());
     };
