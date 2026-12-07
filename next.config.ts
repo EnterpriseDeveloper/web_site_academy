@@ -4,6 +4,11 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1"],
   cacheComponents: true,
   partialPrefetching: true,
+  async redirects() {
+    return [
+      { source: "/kiel---dahlmannstrasse", destination: "/kiel-zentrum", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

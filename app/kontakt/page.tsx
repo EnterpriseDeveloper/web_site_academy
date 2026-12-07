@@ -1,22 +1,17 @@
 import { OfficeCards } from "@/components/OfficeCards";
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import "@/styles/pages/kontakt.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/kontakt"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/kontakt");
 
 
 export default function KontaktPage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/kontakt" />
       <section className="kontakt-hero-abschnitt">
       <div className="w-layout-blockcontainer kontakt-container w-container">
       <div className="kontakt-hero-grid">

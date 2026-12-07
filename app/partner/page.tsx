@@ -1,22 +1,17 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 import Image from "next/image";
 
 import "@/styles/pages/partner.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/partner"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/partner");
 
 
 export default function PartnerPage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/partner" />
       <section className="partner-hero">
       <div className="partner-textcol">
       <p className="partner-eyebrow">Partner</p>

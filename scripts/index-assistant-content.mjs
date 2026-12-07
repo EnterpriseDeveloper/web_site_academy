@@ -68,7 +68,7 @@ for (const path of ["app/page.tsx", ...(await readdir(new URL("app/", root), { w
   if (chunk) entries.push({ href, section, text: chunk });
 }
 
-const faq = await parse("components/FaqAccordion.tsx");
+const faq = await parse("lib/site-faq.ts");
 function collectFaq(node) {
   if (ts.isObjectLiteralExpression(node)) {
     const fields = new Map(node.properties.flatMap((property) =>

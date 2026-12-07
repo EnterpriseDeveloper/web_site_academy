@@ -1,21 +1,16 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import "@/styles/pages/datenschutz.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/datenschutz"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/datenschutz");
 
 
 export default function DatenschutzPage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/datenschutz" />
       <section className="datenschutz-abschnitt">
       <div className="w-layout-blockcontainer container_datenschutz w-container">
       <h1 className="datenschutz-haupttitel">Datenschutzerklärung</h1>

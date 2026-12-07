@@ -1,21 +1,16 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import "@/styles/pages/weiterbildung.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/weiterbildung"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/weiterbildung");
 
 
 export default function WeiterbildungPage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/weiterbildung" />
       <section className="weiterbildung-hero">
       <div className="w-layout-blockcontainer weiterbildung-hero-text w-container">
       <p className="weiterb-eyebrow-glow-hero-text">Weiterbildung</p>
