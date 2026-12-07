@@ -1,24 +1,19 @@
 import { LocationDetail, LocationFinder } from "@/components/LocationFinder";
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 import Image from "next/image";
 import { KielZentrumGallery } from "@/components/KielZentrumGallery";
 
 import "@/styles/pages/kiel-zentrum.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/kiel-zentrum"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/kiel-zentrum");
 
 
 export default function KielZentrumPage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/kiel-zentrum" />
       <section className="zentrum-hero">
       <Image
         src="/assets/kiel-zentrum-eingang-4722-logo-v2.webp"

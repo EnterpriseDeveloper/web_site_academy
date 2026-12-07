@@ -1,5 +1,4 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 import Link from "next/link";
 
 import { FlyerCards } from "@/components/LanguageSwitcher";
@@ -7,20 +6,16 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { OfficeCards } from "@/components/OfficeCards";
 import { HeroScrollHint } from "@/components/HeroScrollHint";
 import "@/styles/pages/home.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/");
 
 
 export default function HomePage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/" />
       <section className="hero-section start-hero-voll">
       <img src="/assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd.jpg" loading="lazy" sizes="100vw" srcSet="/assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd-p-500.jpg 500w, /assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd-p-800.jpg 800w, /assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd-p-1080.jpg 1080w, /assets/6a9fe2b4d4129dbbc51877e6_Gemini_Generated_Image_mxgdcnmxgdcnmxgd.jpg 1259w" alt="Stadtansicht von Kiel mit Rathausturm am Wasser – Bildungsakademie Kiel mit Deutschkursen und Weiterbildungen in Kiel und Hamburg" className="start-hero-bg" />
       <div className="start-hero-overlay"></div>

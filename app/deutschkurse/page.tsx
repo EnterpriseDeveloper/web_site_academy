@@ -1,21 +1,16 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import "@/styles/pages/deutschkurse.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/deutschkurse"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/deutschkurse");
 
 
 export default function DeutschkursePage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/deutschkurse" />
       <section className="deutschkurs-hero">
       <div className="deutschkurs-textcol">
       <p className="deutschkurs-eyebrow">Deutschkurse</p>

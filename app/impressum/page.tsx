@@ -1,21 +1,16 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import "@/styles/pages/impressum.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/impressum"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/impressum");
 
 
 export default function ImpressumPage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/impressum" />
       <section className="impressum-abschnitt">
       <div className="w-layout-blockcontainer container-impressum w-container">
       <h1 className="heading-h1-impressum">Impressum</h1>

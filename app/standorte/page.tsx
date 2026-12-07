@@ -1,21 +1,16 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import "@/styles/pages/standorte.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/standorte"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/standorte");
 
 
 export default function StandortePage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/standorte" />
       <section className="standorte-abschnitt">
       <div className="w-layout-blockcontainer standorte-container w-container">
       <p id="standorte-seite-Standorte" className="standorte-hero-text">Standorte</p>

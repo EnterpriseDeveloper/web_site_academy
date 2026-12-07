@@ -1,21 +1,16 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import "@/styles/pages/massnahmen.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/massnahmen"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/massnahmen");
 
 
 export default function MassnahmenPage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/massnahmen" />
       <section className="massn-hero">
       <div className="massn-hero-textcol">
       <p className="massn-eyebrow">Maßnahmen</p>

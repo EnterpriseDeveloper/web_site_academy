@@ -79,6 +79,7 @@ await Promise.all([
   "components/OfficeCards.tsx",
   "components/LanguageSwitcher.tsx",
   "lib/site.ts",
+  "lib/site-faq.ts",
 ].map(collect));
 
 const sources = [...messages].sort();

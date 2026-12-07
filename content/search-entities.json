@@ -1,0 +1,103 @@
+{
+  "programs": [
+    {
+      "name": "Arbeitgeberkontakt & Vermittlung",
+      "description": "Für Menschen, die bereits wissen, in welche berufliche Richtung sie gehen möchten und schon erste Unterlagen oder Erfahrungen mitbringen. Wir unterstützen gezielt bei der Stellensuche, optimieren den Bewerbungsprozess und begleiten aktiv bis zur erfolgreichen Vermittlung."
+    },
+    {
+      "name": "Arbeitgeberkontakt & Vermittlung PLUS",
+      "description": "Für Menschen mit wenig Erfahrung, lückenhaften Unterlagen oder größerem Unterstützungsbedarf. Wir helfen Schritt für Schritt beim Aufbau aussagekräftiger Bewerbungsunterlagen, bei der Orientierung und bei der Vermittlung in den Arbeitsmarkt."
+    },
+    {
+      "name": "Orientierung & Heranführung",
+      "description": "Für Menschen, die bereits eine ungefähre Richtung haben, aber noch mehr Klarheit und Struktur brauchen. Gemeinsam erkennen wir Stärken, entwickeln berufliche Ziele und bereiten den nächsten Schritt in Arbeit oder Ausbildung vor."
+    },
+    {
+      "name": "Orientierung & Heranführung PLUS",
+      "description": "Für Menschen, die noch ganz am Anfang stehen, sich unsicher fühlen oder akute Unterstützung benötigen. Intensive Orientierung, Aufbau von Perspektiven und Begleitung bei den ersten Schritten in Richtung Arbeitsmarkt."
+    },
+    {
+      "name": "GoBusiness",
+      "description": "Für Menschen mit Interesse an Selbstständigkeit oder unternehmerischen Perspektiven. Wir begleiten bei der Entwicklung einer Geschäftsidee, der Strukturierung erster Schritte, der Planung und der Vorbereitung auf dem Weg in die Selbstständigkeit."
+    },
+    {
+      "name": "Ganzheitliche Betreuung",
+      "description": "Richtet sich an Menschen ab 25 Jahren im Bereich Alltagsbetreuung. Wir unterstützen individuell bei persönlichen Herausforderungen, bei der Stabilisierung des Alltags und bei Themen, die eine berufliche Integration erschweren — mit dem Ziel, Orientierung, Selbstständigkeit und Teilhabe nachhaltig zu stärken."
+    },
+    {
+      "name": "Jobstabil",
+      "description": "Begleitet Menschen direkt im bestehenden Arbeitsverhältnis. Wir unterstützen im Arbeitsalltag, helfen bei Herausforderungen am Arbeitsplatz, beraten bei Veränderungen oder Konflikten und tragen dazu bei, Beschäftigung langfristig zu sichern."
+    }
+  ],
+  "partners": [
+    {
+      "name": "euromobile333"
+    },
+    {
+      "name": "CrashPro – Sachverständigenbüro Ayoub"
+    },
+    {
+      "name": "Foerdecars"
+    },
+    {
+      "name": "Jimmy Cars"
+    },
+    {
+      "name": "WeNow – Die Alltagshilfe"
+    },
+    {
+      "name": "Pflegedienst Herzensgüte"
+    },
+    {
+      "name": "Elite Kosmetikstudio Kiel"
+    },
+    {
+      "name": "Beauty by Natia"
+    },
+    {
+      "name": "Gebäudereinigung am Hafen"
+    },
+    {
+      "name": "Zeitlimit Personaldienstleistungen"
+    },
+    {
+      "name": "Nazareth Personal"
+    },
+    {
+      "name": "Wonobel"
+    },
+    {
+      "name": "moreforyou24"
+    },
+    {
+      "name": "Rechtsanwalt Dr. Ralf René Weingärtner"
+    },
+    {
+      "name": "LA Bauarbeit"
+    },
+    {
+      "name": "SHK Schollenberger"
+    },
+    {
+      "name": "Simonyan Group"
+    },
+    {
+      "name": "Baltic Smart Home"
+    },
+    {
+      "name": "Wohntraumsanierung Kiel"
+    },
+    {
+      "name": "TEG-Bau"
+    },
+    {
+      "name": "Grigorian Sanierung"
+    },
+    {
+      "name": "Villa Tripaldi"
+    },
+    {
+      "name": "Casa al Porto"
+    }
+  ]
+}

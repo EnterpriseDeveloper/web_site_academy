@@ -1,22 +1,17 @@
 import { LocationDetail, LocationFinder, LocationPhoto } from "@/components/LocationFinder";
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import "@/styles/pages/kiel-wellsee.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/kiel-wellsee"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/kiel-wellsee");
 
 
 export default function KielWellseePage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/kiel-wellsee" />
       <section className="wellsee-hero">
       <img src="/assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang.jpeg" loading="lazy" sizes="(max-width: 1448px) 100vw, 1448px" alt="Haupteingang der Bildungsakademie Kiel am Standort Kiel-Wellsee, Segeberger Landstraße 1A" srcSet="/assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang-p-500.jpeg 500w, /assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang-p-800.jpeg 800w, /assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang-p-1080.jpeg 1080w, /assets/6abf6355aa1690534034d487_Bildungsakademie-kiel-wellsee-haupteingang.jpeg 1448w" className="wellsee-hero-bild" />
       <div className="wellsee-hero-schleier"></div>

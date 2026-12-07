@@ -1,22 +1,17 @@
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import { HeroScrollHint } from "@/components/HeroScrollHint";
 import "@/styles/pages/ueber-uns.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/ueber-uns"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/ueber-uns");
 
 
 export default function UeberUnsPage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/ueber-uns" />
       <section className="ueber-hero-bereich">
       <img src="/assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336.jpg" loading="lazy" width={3000} height={420} alt="Beleuchtete Stadtansicht mit Turm am Wasser bei Nacht – Bildungsakademie Kiel in Kiel und Hamburg" srcSet="/assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-500.jpg 500w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-800.jpg 800w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-1080.jpg 1080w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-1600.jpg 1600w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336-p-2000.jpg 2000w, /assets/6a8ef93ce9cac82268d0a532_Kiel_Rathaus_0336.jpg 2551w" sizes="100vw" className="ueber-hero-bild" />
       <div className="ueber-hero-schleier"></div>

@@ -1,5 +1,6 @@
 export const site = {
   name: "Bildungsakademie Kiel",
+  origin: "https://www.bildungsakademie-kiel.de",
   email: "info@bildungsakademie-kiel.de",
   phoneDisplay: "0431 88860006",
   phoneTel: "+4943188860006",
@@ -141,70 +142,75 @@ export const pageMeta: Record<
     path: "/ueber-uns",
     title: "Über uns – Bildungsakademie Kiel | Sprache, Weiterbildung & Arbeit",
     description:
-      "Wer wir sind und wie die Bildungsakademie Kiel Menschen in Kiel und Hamburg begleitet.",
+      "Wer wir sind und wofür wir stehen: Die Bildungsakademie Kiel begleitet Menschen in Kiel und Hamburg zu Sprache, Weiterbildung und Arbeit – persönlich, mehrsprachig und AZAV-zertifiziert.",
   },
   "/deutschkurse": {
     path: "/deutschkurse",
     title:
-      "Deutschkurse in Kiel & Hamburg – Alle Niveaus A1–C1 | Bildungsakademie Kiel",
+      "Deutschkurse in Kiel & Hamburg – Aufbau- und Mittelstufe A2–B1 | Bildungsakademie Kiel",
     description:
-      "Deutschkurse für alle Niveaus in Kiel und Hamburg – von A1 bis C1.",
+      "Deutschkurse für die Niveaus A2 und B1 in Kiel & Hamburg: persönliche Betreuung, kleine Gruppen, praxisnahe Methoden. Jetzt Kurs anfragen und Sprachniveau finden.",
   },
   "/massnahmen": {
     path: "/massnahmen",
     title: "Aktivierungsmaßnahmen Kiel — Bildungsakademie Kiel",
     description:
-      "AZAV-zertifizierte Aktivierungs- und Vermittlungsmaßnahmen – förderfähig mit AVGS.",
+      "AZAV-zertifizierte Aktivierungs- und Vermittlungsmaßnahmen in Kiel & Hamburg: Arbeitgeberkontakt, Orientierung, Coaching, Jobstabil — bei AVGS kostenfrei.",
   },
   "/weiterbildung": {
     path: "/weiterbildung",
     title: "Weiterbildung Kiel & Hamburg – 600+ Kurse | Bildungsakademie",
     description:
-      "Über 600 Weiterbildungen in Kiel und Hamburg – beruflich und praxisnah.",
+      "Über 600 Weiterbildungen in 16 Themenfeldern – von IT bis Pflege. Beratung in Kiel & Hamburg, AZAV-zertifiziert, Bildungsgutschein möglich.",
   },
   "/standorte": {
     path: "/standorte",
     title: "Standorte in Kiel und Hamburg | Bildungsakademie Kiel",
     description:
-      "Unsere Standorte in Kiel-Zentrum, Kiel-Wellsee und Hamburg-Steindamm.",
+      "Unsere Standorte in Kiel-Zentrum, Kiel-Wellsee und Hamburg-Steindamm im Überblick: Adressen, Kontakt und Anfahrt zur Bildungsakademie Kiel.",
   },
   "/partner": {
     path: "/partner",
     title: "Partner in Kiel & Hamburg — Bildungsakademie Kiel",
     description:
-      "Arbeitgeber- und Kooperationspartner der Bildungsakademie Kiel.",
+      "Partnerbetriebe aus Handwerk, Pflege und Personal in Kiel & Hamburg. Wir vermitteln Praktika, Ausbildungen und Jobs. Lerne unsere Partner kennen.",
   },
   "/kontakt": {
     path: "/kontakt",
     title: "Kontakt aufnehmen & Beratung anfragen | Bildungsakademie Kiel",
     description:
-      "Kontaktiere die Bildungsakademie Kiel für Beratung zu Kursen und Maßnahmen.",
+      "Kontaktieren Sie die Bildungsakademie Kiel: Rufen Sie uns an unter 0431 88860006 oder schreiben Sie an info@bildungsakademie-kiel.de. Wir beraten Sie gern.",
   },
   "/impressum": {
     path: "/impressum",
     title: "Impressum | Bildungsakademie Kiel",
-    description: "Impressum der Bildungsakademie Kiel.",
+    description:
+      "Impressum der Bildungsakademie Kiel: Rechtliche Angaben, Geschäftsführung, Registergericht, Kontaktdaten und Haftungshinweise gemäß gesetzlicher Vorgaben.",
   },
   "/datenschutz": {
     path: "/datenschutz",
     title: "Datenschutzerklärung | Bildungsakademie Kiel",
-    description: "Datenschutzerklärung der Bildungsakademie Kiel.",
+    description:
+      "Datenschutzerklärung der Bildungsakademie Kiel: Informationen zur Erhebung, Verarbeitung und Speicherung personenbezogener Daten gemäß DSGVO.",
   },
   "/kiel-zentrum": {
     path: "/kiel-zentrum",
     title: "Standort Kiel-Zentrum – Bildungsakademie Kiel, Dahlmannstraße 5",
-    description: "Standort Kiel-Zentrum: Dahlmannstraße 5, 24103 Kiel.",
+    description:
+      "Unser Standort mitten in Kiel: Dahlmannstraße 5 im Stadtteil Damperhof, Bushaltestelle Hospitalstraße in 100 m. Öffnungszeiten, Anfahrt und Umgebung.",
   },
   "/kiel-wellsee": {
     path: "/kiel-wellsee",
     title:
       "Standort Kiel-Wellsee – Bildungsakademie Kiel | Segeberger Landstraße 1A",
-    description: "Standort Kiel-Wellsee: Segeberger Landstraße 1A, 24145 Kiel.",
+    description:
+      "Bildungsakademie Kiel in Kiel-Wellsee: Segeberger Landstraße 1A, 24145 Kiel. Persönliche Beratung Mo–Fr 9–18 Uhr – Anfahrt, Umgebung, Kontakt.",
   },
   "/hamburg-steindamm": {
     path: "/hamburg-steindamm",
     title:
       "Standort Hamburg-Steindamm – Bildungsakademie Kiel | Steindamm 91",
-    description: "Standort Hamburg-Steindamm: Steindamm 91, 20099 Hamburg.",
+    description:
+      "Bildungsakademie Kiel in Hamburg St. Georg: Chancen-Campus am Steindamm 91, 20099 Hamburg. Persönliche Beratung Mo–Fr 9–18 Uhr – Anfahrt und Kontakt.",
   },
 };

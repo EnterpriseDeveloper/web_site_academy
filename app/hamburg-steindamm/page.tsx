@@ -1,22 +1,17 @@
 import { LocationDetail, LocationFinder, LocationPhoto } from "@/components/LocationFinder";
 import { LocalizedContent } from "@/components/SiteTranslation";
-import type { Metadata } from "next";
 
 import "@/styles/pages/hamburg-steindamm.css";
-import { pageMeta } from "@/lib/site";
+import { PageStructuredData } from "@/components/PageStructuredData";
+import { getPageMetadata } from "@/lib/seo";
 
-const meta = pageMeta["/hamburg-steindamm"];
-
-export const metadata: Metadata = {
-  title: meta.title,
-  description: meta.description,
-  alternates: { canonical: meta.path },
-};
+export const metadata = getPageMetadata("/hamburg-steindamm");
 
 
 export default function HamburgSteindammPage() {
   return (
     <LocalizedContent>
+      <PageStructuredData path="/hamburg-steindamm" />
       <section className="steindamm-hero">
       <img src="/assets/6abf843ce8548dfa2aca94e0_Hamburg-Steindamm-Haupteingang-Bildungsakademie-kiel.jpeg" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" alt="Eingang der Bildungsakademie Kiel am Steindamm 91 in Hamburg St. Georg" srcSet="/assets/6abf843ce8548dfa2aca94e0_Hamburg-Steindamm-Haupteingang-Bildungsakademie-kiel-p-500.jpeg 500w, /assets/6abf843ce8548dfa2aca94e0_Hamburg-Steindamm-Haupteingang-Bildungsakademie-kiel-p-800.jpeg 800w, /assets/6abf843ce8548dfa2aca94e0_Hamburg-Steindamm-Haupteingang-Bildungsakademie-kiel.jpeg 1024w" className="steindamm-hero-bild" />
       <div className="steindamm-hero-schleier"></div>
