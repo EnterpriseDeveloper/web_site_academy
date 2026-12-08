@@ -145,7 +145,7 @@ to{opacity:1;transform:translateY(0);}
 
 .start-hero-voll :is(.g-container, .start-container) { position: relative; z-index: 2; align-items: flex-start; text-align: left; }
 .start-hero-voll .hero-grid { width: 100%; grid-template-columns: 1fr; }
-.start-hero-voll .hero-text-col { max-width: 720px; }
+.start-hero-voll .hero-text-col { width: min(100%, 1000px); }
 
 a.start-hero-chip {
   text-decoration: none;
