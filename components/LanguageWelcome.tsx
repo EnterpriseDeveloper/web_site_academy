@@ -1,24 +1,57 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { availableLanguages, languages, type Language } from "@/lib/languages";
 import { site } from "@/lib/site";
 import { useSiteTranslation } from "./SiteTranslation";
 import styles from "./LanguageWelcome.module.css";
 
-export function LanguageWelcome() {
+declare global {
+  interface Window {
+    Cookiebot?: { hasResponse: boolean };
+  }
+}
+
+export function LanguageWelcome({ cookieConsentHosts }: { cookieConsentHosts: readonly string[] }) {
   const { showLanguagePrompt, dismissLanguagePrompt, selectLanguage, pending, failed } = useSiteTranslation();
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const [waitingForConsent, setWaitingForConsent] = useState(true);
+  const showWelcome = showLanguagePrompt && !waitingForConsent;
+
+  useEffect(() => {
+    const release = () => setWaitingForConsent(false);
+    if (!cookieConsentHosts.includes(window.location.hostname)) {
+      const timer = window.setTimeout(release, 0);
+      return () => window.clearTimeout(timer);
+    }
+
+    const onConsent = () => {
+      if (window.Cookiebot?.hasResponse) release();
+    };
+    const onBanner = () => setWaitingForConsent(true);
+    window.addEventListener("CookiebotOnConsentReady", onConsent);
+    window.addEventListener("CookiebotOnDialogDisplay", onBanner);
+    const timer = window.setTimeout(() => {
+      const banner = document.getElementById("CybotCookiebotDialog");
+      if (window.Cookiebot?.hasResponse || !banner?.getClientRects().length) release();
+    }, 3500);
+
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("CookiebotOnConsentReady", onConsent);
+      window.removeEventListener("CookiebotOnDialogDisplay", onBanner);
+    };
+  }, [cookieConsentHosts]);
 
   useEffect(() => {
     const dialog = dialogRef.current;
-    if (!showLanguagePrompt || !dialog) return;
+    if (!showWelcome || !dialog) return;
     dialog.showModal();
     return () => dialog.close();
-  }, [showLanguagePrompt]);
+  }, [showWelcome]);
 
-  if (!showLanguagePrompt) return null;
+  if (!showWelcome) return null;
 
   async function chooseLanguage(code: Language) {
     if (await selectLanguage(code)) dismissLanguagePrompt();
