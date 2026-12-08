@@ -1,5 +1,6 @@
 import { SiteTranslation } from "@/components/SiteTranslation";
 import type { Metadata } from "next";
+import { Cookiebot, cookieConsentHosts } from "@/components/Cookiebot";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { LanguageWelcome } from "@/components/LanguageWelcome";
@@ -57,11 +58,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <link rel="stylesheet" href={site.css} />
       </head>
       <body className="body" suppressHydrationWarning>
+        <Cookiebot />
         <SiteTranslation>
           <Header />
           <main id="inhalt">{children}</main>
           <Footer />
-          <LanguageWelcome />
+          <LanguageWelcome cookieConsentHosts={cookieConsentHosts} />
           <SiteAssistant />
         </SiteTranslation>
         <SiteEffects />

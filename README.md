@@ -37,6 +37,14 @@ scripts/              # import + HTML→JSX helpers
 
 `/`, `/ueber-uns`, `/deutschkurse`, `/massnahmen`, `/weiterbildung`, `/standorte`, `/partner`, `/kontakt`, `/impressum`, `/datenschutz`, `/kiel-zentrum`, `/kiel-wellsee`, `/hamburg-steindamm`
 
+## Cookiebot
+
+The official Cookiebot banner and privacy trigger use the academy's existing
+domain group on the canonical `www.bildungsakademie-kiel.de` host. To enable the
+same widget on another host, register it in Cookiebot first, then include it
+in the comma-separated `COOKIEBOT_ADDITIONAL_HOSTS` environment variable.
+Set `COOKIEBOT_DOMAIN_GROUP_ID` if the project moves to a different domain group.
+
 ## Forms
 
 Contact forms post to `POST /api/contact`, which sends the submission from
