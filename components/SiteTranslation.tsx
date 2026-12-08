@@ -10,6 +10,7 @@ import {
   useEffect,
   useRef,
   useState,
+  type ReactElement,
   type ReactNode,
 } from "react";
 import { usePathname } from "next/navigation";
@@ -121,6 +122,15 @@ function translate(source: string, dictionary: Dictionary) {
   const leading = source.match(/^\s*/u)?.[0] ?? "";
   const trailing = source.match(/\s*$/u)?.[0] ?? "";
   return leading + dictionary[key] + trailing;
+}
+
+export function GermanCopy({ children, previousText }: {
+  children: ReactElement<{ children?: ReactNode }>;
+  previousText: string;
+}) {
+  const { selection } = useSiteTranslation();
+  if (selection.code === "de") return children;
+  return cloneElement(children, {}, translate(previousText, selection.dictionary));
 }
 
 const textAttributes = ["alt", "title", "aria-label", "placeholder", "label", "ariaLabel"];
