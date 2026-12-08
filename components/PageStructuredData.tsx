@@ -116,7 +116,7 @@ const extraPageData: Record<string, object> = {
   "/deutschkurse": {
     mainEntity: itemList("Deutschkurs-Niveaus", [
       course("A2 Deutschkurs – Alltag", "Erste Alltagskommunikation – einkaufen, Termine vereinbaren und einfache Gespräche führen."),
-      course("B1 Deutschkurs – Selbstständig", "Sicherer im Alltag und im Beruf – eigene Meinungen äußern und längere Gespräche führen."),
+      course("B1 Deutschkurs – Fortgeschritten", "Sicherer im Alltag und im Beruf – eigene Meinungen äußern und längere Gespräche führen."),
     ]),
   },
   "/massnahmen": { hasPart: programs.map(({ name, description }) => course(name, description)) },

@@ -14,8 +14,8 @@ export default function DeutschkursePage() {
       <section className="deutschkurs-hero">
       <div className="deutschkurs-textcol">
       <p className="deutschkurs-eyebrow">Deutschkurse</p>
-      <h1 className="deutsch-haupttitel">Deutsch lernen — für jedes Niveau, an deiner Seite.</h1>
-      <p className="deutschkurs-hero-text">Deutschkurse in Kiel & Hamburg. Persönliche Betreuung, praxisnahe Methoden und kleine Gruppen – vom ersten Wort bis zur Prüfungsvorbereitung.</p>
+      <h1 className="deutsch-haupttitel">Deutsch lernen - in Kiel und Hamburg – für Alltag und Beruf</h1>
+      <p className="deutschkurs-hero-text">Unser Deutschkurs ist ein kostenloses Zusatzangebot ohne Sprachzertifikat. In kleinen Gruppen übst du Deutsch für den Alltag und für Gespräche am Arbeitsplatz. Ruf uns an – wir besprechen mit dir, welcher Kurs zu dir passt.</p>
       <div className="deutschkurs-chips"><span className="deutschkurs-chip">Kleine Gruppen</span><span className="deutschkurs-chip">Niveaus A2–B1</span><span className="deutschkurs-chip">Standorte Kiel & Hamburg</span></div>
       <div className="deutschkurs-hero-actions">
       <a href="/kontakt" className="deutschkurs-knopf-haupt-knopf-primaer">Kurs anfragen</a>
@@ -38,7 +38,7 @@ export default function DeutschkursePage() {
       <div data-reveal-delay="160" data-reveal="up" className="niveau-karte">
       <div className="niveau-kreis">
       <p className="niveau-kreis-text">B1</p></div>
-      <h3 className="deutsch-kartentitel">Selbstständig</h3>
+      <h3 className="deutsch-kartentitel">Fortgeschritten</h3>
       <p className="niveau-text">Sicherer im Alltag und im Beruf – eigene Meinungen äußern und längere Gespräche führen.<br />‍</p>
       <div className="niveau-tag">
       <p className="niveau-tag-text">Mittelstufe</p></div></div></div></div></section>

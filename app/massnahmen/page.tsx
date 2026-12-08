@@ -15,7 +15,7 @@ export default function MassnahmenPage() {
       <div className="massn-hero-textcol">
       <p className="massn-eyebrow">Maßnahmen</p>
       <h1 className="massn-haupttitel">Deine Maßnahme für den Weg in Arbeit und Ausbildung</h1>
-      <p className="massn-hero-text">Wir begleiten dich persönlich, individuell und praxisnah — von der ersten Orientierung bis zur erfolgreichen Vermittlung in Arbeit oder Ausbildung. AZAV-zertifiziert und bei Vorliegen eines Aktivierungs- und Vermittlungsgutscheins (AVGS) für dich vollständig kostenfrei.</p>
+      <p className="massn-hero-text">Wir begleiten dich persönlich, individuell und praxisnah — von der ersten Orientierung bis zur erfolgreichen Vermittlung in Arbeit oder Ausbildung. AZAV-zertifiziert und bei Vorliegen eines Aktivierungs- und Vermittlungsgutscheins (AVGS) oder Bildungsgutscheins für dich vollständig kostenfrei.</p>
       <div className="massn-trust-row">
       <div className="massn-vertrauens-chip">
       <p className="trust-chip-text">★ Persönlich</p></div>

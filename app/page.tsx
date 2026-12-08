@@ -32,9 +32,7 @@ export default function HomePage() {
       <div className="hero-badge-icon w-embed"><svg width={16} height={16} viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M8 0.5C8 5 8 5 15.5 8C8 8 8 8 8 15.5C8 8 8 8 0.5 8C8 8 8 5 8 0.5Z" fill="rgb(91,184,232)"></path></svg></div>
       <h3 className="start-hero-text-hero-badge-label">Bildungsakademie Kiel</h3></div>
-      <GermanCopy previousText="Integration ohne Deutschkenntnisse. Gleichsprachige Arbeitgeber und Unterstützung bei der Weiterbildung – in Kiel und Hamburg.">
-        <h1 className="start-haupttitel">Du suchst Arbeit, einen Ausbildungsplatz oder eine Weiterbildung?</h1>
-      </GermanCopy>
+      <h1 className="start-haupttitel">Suchst du Arbeit, einen Ausbildungsplatz, eine Weiterbildung oder möchtest Deutsch lernen?</h1>
       <GermanCopy previousText="Ob neue Arbeit, neue Kompetenzen oder besseres Deutsch – wir begleiten dich persönlich, von der ersten Beratung bis zum Abschluss. AZAV-zertifiziert, Angebote kostenfrei über Bildungsgutschein oder Jobcenter.">
         <p className="text-startseite-hero">
           Gemeinsam finden wir heraus, was zu dir passt. In Kiel und Hamburg begleiten wir dich vom ersten Gespräch bis zum Start im Betrieb oder helfen dir bei der Wahl einer Weiterbildung.
@@ -44,7 +42,8 @@ export default function HomePage() {
       </GermanCopy>
       <div className="start-hero-chip-row">
       <a href="/massnahmen" className="start-hero-chip">Über 600 Weiterbildungen</a>
-      <a href="/deutschkurse" className="start-hero-chip">Deutschkurse</a>
+      <a href="/deutschkurse" className="start-hero-chip">kostenlose Deutschkurse</a>
+      <a href="/partner" className="start-hero-chip">Mehrsprachige Arbeitgeber</a>
       <a href="/massnahmen" className="start-hero-chip">AZAV-zertifiziert</a>
       <a href="/kontakt" className="start-hero-chip">Kiel & Hamburg</a></div>
       <div data-hero-actions="true" className="hero-ma-nahmen">
