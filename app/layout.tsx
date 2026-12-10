@@ -6,6 +6,7 @@ import { Header } from "@/components/Header";
 import { LanguageWelcome } from "@/components/LanguageWelcome";
 import { SiteAssistant } from "@/components/SiteAssistant";
 import { SiteEffects } from "@/components/SiteEffects";
+import { Analytics } from "@vercel/analytics/next"
 import { site } from "@/lib/site";
 import "@/styles/site-effects.css";
 import "./globals.css";
