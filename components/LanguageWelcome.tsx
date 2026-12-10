@@ -9,7 +9,10 @@ import styles from "./LanguageWelcome.module.css";
 
 declare global {
   interface Window {
-    Cookiebot?: { hasResponse: boolean };
+    Cookiebot?: {
+      hasResponse: boolean;
+      consent?: { statistics: boolean };
+    };
   }
 }
 
